@@ -71,8 +71,6 @@ body.locked{overflow:hidden;height:100vh}
 .dust i{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffe7b0;box-shadow:0 0 6px 2px rgba(255,200,110,.8);opacity:0}
 #envelope.open .dust i{animation:dust 3s ease-out forwards}
 @keyframes dust{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y))}}
-.bloom{position:fixed;inset:-20%;z-index:8;pointer-events:none;background:radial-gradient(circle at 50% 58%,#fffdf4 0%,#fff6dc 38%,#ffd890 56%,rgba(255,190,100,0) 76%);opacity:0;transform:scale(.3);transition:opacity 1s ease,transform 1.4s cubic-bezier(.5,0,.2,1)}
-#envelope.bloom .bloom{opacity:1;transform:scale(2.2)}
 .seal{position:absolute;left:50%;top:60%;width:108px;height:108px;transform:translate(-50%,-50%);z-index:7;transition:transform .5s cubic-bezier(.5,-0.5,.4,1.6),filter 1.5s ease .6s}
 .seal svg{width:100%;height:100%;filter:drop-shadow(0 8px 12px rgba(0,0,0,.55))}
 #envelope.open .seal{transform:translate(-50%,-72%) scale(.94);filter:drop-shadow(0 0 18px rgba(255,200,110,.9))}
@@ -87,11 +85,27 @@ body.locked{overflow:hidden;height:100vh}
 .env-hint .caps{font-size:.72rem;opacity:.85;animation:blink 2s ease-in-out infinite}
 #envelope.open .env-hint,#envelope.open .env-to{opacity:0}
 @keyframes blink{50%{opacity:.35}}
-#introVid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:9;display:none;background:#000}
-#envelope.video #introVid{display:block}
+/* AI intro video mode */
+#introVid,.vid-ui{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(100vw,56.25svh);height:min(100svh,177.78vw);display:none}
+#introVid{object-fit:cover;z-index:9;background:#14040a}
+.vid-ui{z-index:10;pointer-events:none;color:var(--gold-l);text-align:center;text-shadow:0 2px 12px rgba(0,0,0,.8);transition:opacity .5s}
+.vid-ui .top{position:absolute;left:0;right:0;top:7%}
+.vid-ui .top .caps{font-size:.66rem;opacity:.9}
+.vid-ui .top .script{font-size:2.4rem;line-height:1.1}
+.vid-ui .bottom{position:absolute;left:0;right:0;bottom:7%}
+.vid-ui .bottom .caps{font-size:.72rem;animation:blink 2s ease-in-out infinite}
+.vid-ui .ring{position:absolute;left:50%;top:49%;width:min(34vw,19svh);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(236,213,154,.75);animation:pulse 2.2s ease-out infinite}
+#envelope.video #introVid,#envelope.video .vid-ui{display:block}
+@media (max-aspect-ratio:10/16){#introVid,.vid-ui{width:100vw;height:100svh}}
+#envelope.video .env{visibility:hidden}
+#envelope.open .vid-ui{opacity:0}
+
+/* golden flash between intro and invite */
+#flash{position:fixed;inset:0;z-index:70;pointer-events:none;background:radial-gradient(circle at 50% 50%,#fffdf4 0%,#fff3d2 45%,#ffd890 100%);opacity:0;transition:opacity 1.5s ease}
+#flash.on{opacity:1;transition:opacity .55s ease-in}
 /* hero entrance after the flash */
-body.opened #hero .arch{animation:heroIn 2s cubic-bezier(.2,.8,.2,1) both}
-@keyframes heroIn{from{opacity:0;transform:scale(1.18);filter:blur(8px) brightness(1.8)}to{opacity:1;transform:none;filter:none}}
+body.opened #hero .arch svg.frame{animation:heroIn 2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes heroIn{from{opacity:0;transform:scale(1.15)}to{opacity:1;transform:none}}
 
 /* ============ PAGE ============ */
 main{max-width:520px;margin:0 auto;background:var(--paper);position:relative;box-shadow:0 0 80px rgba(0,0,0,.6)}
@@ -255,10 +269,11 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);outline-of
     <div class="seal" data-seal="R|P"></div>
     <div class="env-hint"><div class="caps">Tap the seal to open</div></div>
   </div>
-  <div class="bloom"></div>
-  <video id="introVid" playsinline preload="auto"></video>
+  <video id="introVid" playsinline muted preload="auto"></video>
+  <div class="vid-ui"><div class="top"><div class="caps">You are cordially invited</div><div class="script">Ritika &amp; Pritesh</div></div><div class="ring"></div><div class="bottom"><div class="caps">Tap the seal to open</div></div></div>
 </div>
 
+<div id="flash"></div>
 <button id="music" aria-label="Play or pause music"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></button>
 <audio id="bgm" src="assets/music.mp3" loop preload="auto"></audio>
 <div id="petals"></div>
@@ -279,8 +294,8 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);outline-of
       <div class="arch-inner">
         <svg class="ganesh-ico rv" viewBox="0 0 64 64" fill="none" stroke="#ecd59a" stroke-width="1.6" stroke-linecap="round"><path d="M32 6 q4 6 0 10 q-4 -4 0 -10z" fill="#ecd59a"/><path d="M20 22 q12 -8 24 0"/><path d="M14 30 q-8 4 -6 14 q6 2 10 -4"/><path d="M50 30 q8 4 6 14 q-6 2 -10 -4"/><path d="M20 24 q-4 14 8 22 q2 6 -2 10 q4 4 8 0 q0 -6 4 -8 q10 -10 4 -24"/><circle cx="26" cy="32" r="1.4" fill="#ecd59a"/><circle cx="38" cy="32" r="1.4" fill="#ecd59a"/><path d="M28 20 h8"/></svg>
         <div class="ganesh hindi rv">॥ श्री गणेशाय नमः ॥</div>
-        <div class="shubh hindi gold-text rv d1">शुभ विवाह</div>
-        <div class="hero-names gold-text rv d2" id="heroNames">Ritika<span class="amp">&amp;</span>Pritesh</div>
+        <div class="rv d1"><div class="shubh hindi gold-text">शुभ विवाह</div></div>
+        <div class="rv d2"><div class="hero-names gold-text" id="heroNames">Ritika<span class="amp">&amp;</span>Pritesh</div></div>
         <div class="hero-date rv d3">10 · 02 · 2027<small>Wednesday</small></div>
       </div>
     </div>
@@ -412,7 +427,8 @@ const CONFIG = {
   weddingISO: "2027-02-10T19:00:00+05:30",
   hashtag: "#RitikaWedsPritesh",
   // Optional: AI-generated intro clip (e.g. made with Veo) played when the seal is tapped, e.g. "assets/intro.mp4"
-  introVideo: "",
+  introVideo: "assets/intro.mp4",       // set to "" to use the coded envelope animation instead
+  introPoster: "assets/intro-poster.jpg",
   rsvpBy: " by 20th January 2027",
   // WhatsApp number that receives RSVPs (country code, no + or spaces). Leave "" to disable.
   whatsapp: "",
@@ -567,27 +583,35 @@ mBtn.onclick = () => bgm.paused ? bgm.play() : bgm.pause();
 /* open envelope */
 const env = $("#envelope");
 function revealInvite(){
-  env.classList.add("gone");
+  env.style.display = "none";
+  $("#flash").classList.remove("on");
   document.body.classList.remove("locked");
   document.body.classList.add("opened");
   armReveal(); petalBurst(45);
   setTimeout(() => setInterval(() => { if (!document.hidden) petal(); }, 900), 3000);
 }
+const vid = $("#introVid");
+if (CONFIG.introVideo) {              // AI-generated intro clip (Veo) replaces the coded envelope
+  if (CONFIG.introPoster) vid.poster = CONFIG.introPoster;
+  vid.src = CONFIG.introVideo;
+  env.classList.add("video");
+  vid.addEventListener("error", () => env.classList.remove("video"), {once:true});
+}
 function openEnvelope(){
   if (env.classList.contains("open")) return;
   env.classList.add("open");
   bgm.play().catch(()=>{});
-  if (CONFIG.introVideo) {            // optional AI-generated intro clip (e.g. from Veo)
-    const v = $("#introVid");
-    v.src = CONFIG.introVideo;
-    env.classList.add("video");
-    v.play().catch(() => v.dispatchEvent(new Event("ended")));
-    v.addEventListener("ended", () => { env.classList.add("bloom"); setTimeout(revealInvite, 900); }, {once:true});
-    v.addEventListener("error", () => { env.classList.remove("video"); setTimeout(() => env.classList.add("bloom"), 2700); setTimeout(revealInvite, 3500); }, {once:true});
+  if (env.classList.contains("video")) {
+    let done = false;
+    const finish = () => { if (done) return; done = true; $("#flash").classList.add("on"); setTimeout(revealInvite, 650); };
+    vid.addEventListener("timeupdate", () => { if (vid.duration && vid.currentTime > vid.duration - 0.8) finish(); });
+    vid.addEventListener("ended", finish, {once:true});
+    vid.addEventListener("error", finish, {once:true});
+    vid.play().catch(finish);
     return;
   }
-  setTimeout(() => env.classList.add("bloom"), 2900);
-  setTimeout(revealInvite, 3700);
+  setTimeout(() => $("#flash").classList.add("on"), 2900);
+  setTimeout(revealInvite, 3550);
 }
 env.addEventListener("click", openEnvelope);
 env.addEventListener("keydown", e => { if (e.key==="Enter"||e.key===" ") { e.preventDefault(); openEnvelope(); } });
