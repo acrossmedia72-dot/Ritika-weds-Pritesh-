@@ -18,5 +18,10 @@ Open `index.html` and edit the `CONFIG` block near the top of the `<script>`:
 ## Background music (optional)
 Put an MP3 at `assets/music.mp3`. It starts when the envelope is opened and a music button appears.
 
+## Cinematic intro video (optional)
+The envelope opening is fully coded (flaps part, golden light burst, glowing florals, white flash).
+To use an AI-generated clip instead (e.g. from Veo), save it as `assets/intro.mp4` and set
+`introVideo: "assets/intro.mp4"` in `CONFIG`. It plays when the seal is tapped, then flashes into the invite.
+
 ## Publish free
 GitHub → repo **Settings → Pages** → Source: *Deploy from a branch* → pick the branch, folder `/ (root)`.
