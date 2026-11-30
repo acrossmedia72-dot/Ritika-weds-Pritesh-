@@ -581,6 +581,9 @@ tl.fromTo("#s13-svc .chip",{opacity:0,y:20},{opacity:1,y:0,duration:.3,stagger:.
 tl.to("#s13-logo",{rotation:6,duration:1.6,ease:"sine.inOut"},0.7);
 """)
 
+import sys; sys.path.insert(0, ROOT)
+import photo_scenes; photo_scenes.apply(S, labels)
+
 # ------------------------------------------------------------- captions
 def caption_groups():
     groups, cur = [], []
@@ -632,7 +635,7 @@ ONSET = {"whoosh": .04, "whoosh2": .005, "whoosh3": .005, "pop": .025, "pop2": .
 CUES = [
     ("pop3", 1.1, .3), ("pop3", 1.3, .3), ("pop3", 1.5, .3),
     ("impact", 3.55, .55),
-    ("whoosh", 5.0, .45), ("whoosh2", 5.8, .5), ("error", 6.32, .5),
+    ("whoosh", 5.0, .45), ("whoosh2", 5.72, .5), ("error", 6.34, .5),
     ("whoosh3", 7.45, .4), ("pop", 9.2, .45), ("pop", 10.7, .45), ("error", 12.4, .6),
     ("whoosh", 13.2, .45), ("pop2", 15.0, .4), ("pop3", 16.2, .3), ("pop3", 16.5, .3), ("pop3", 16.8, .3), ("pop2", 17.12, .4),
     ("riser", 18.0, .45), ("glitch", 18.0, .4), ("impact", 19.28, .7),

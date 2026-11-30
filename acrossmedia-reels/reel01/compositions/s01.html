@@ -2,10 +2,11 @@
   <style>
     #root { position:absolute; inset:0; overflow:hidden; }
     
-.t01{position:relative;border-radius:14px;background:linear-gradient(160deg,#2a2d3a,#1d1f29);overflow:hidden}
-.t01 .bld{position:absolute;left:28%;bottom:0;width:44%;height:70%;background:repeating-linear-gradient(180deg,#3a3e50 0 14px,#30333f 14px 24px);border-radius:6px 6px 0 0;opacity:.8}
-.t01 .tag{position:absolute;left:10px;right:10px;top:12px;text-align:center;font-weight:800;font-size:21px;letter-spacing:.02em;color:#fff;background:#C93A45;border-radius:8px;padding:4px 0}
-.t01 .sub{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-weight:600;font-size:17px;color:#d6d8e2}
+.t01{position:relative;border-radius:14px;overflow:hidden;background:#1d1f29}
+.t01 .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.t01 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.55))}
+.t01 .tag{position:absolute;left:10px;right:10px;top:12px;text-align:center;font-weight:800;font-size:21px;letter-spacing:.02em;color:#fff;background:#D7263D;border-radius:8px;padding:4px 0;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.t01 .sub{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-weight:700;font-size:18px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.8)}
 
   </style>
   <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overlap>
@@ -19,9 +20,7 @@
   <div style="position:absolute;left:150px;top:36px;font-weight:700;font-size:32px">skyline.residency</div>
   <div style="position:absolute;left:150px;top:80px;font-size:24px;color:var(--mute)">Real estate · Project page</div>
   <div style="position:absolute;right:34px;top:44px;font-size:22px;color:var(--mute)" class="mono">GRID</div>
-  <div id="s01-grid" data-layout-ignore style="position:absolute;left:30px;top:146px;width:720px;height:384px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
-    <div class="t01"><div class="bld"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">2 & 3 BHK</div></div><div class="t01"><div class="bld"></div><div class="tag">CALL NOW</div><div class="sub">Limited units</div></div><div class="t01"><div class="bld"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">Book today</div></div><div class="t01"><div class="bld"></div><div class="tag">CALL NOW</div><div class="sub">Best price</div></div><div class="t01"><div class="bld"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">2 & 3 BHK</div></div><div class="t01"><div class="bld"></div><div class="tag">CALL NOW</div><div class="sub">Hurry!</div></div>
-  </div>
+  <div id="s01-grid" data-layout-ignore style="position:absolute;left:30px;top:146px;width:720px;height:384px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px"><div class="t01"><img class="ph" src="assets/photos/p1.jpg"/><div class="shade"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">2 & 3 BHK</div></div><div class="t01"><img class="ph" src="assets/photos/p5.jpg"/><div class="shade"></div><div class="tag">CALL NOW</div><div class="sub">Limited units</div></div><div class="t01"><img class="ph" src="assets/photos/p2.jpg"/><div class="shade"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">Book today</div></div><div class="t01"><img class="ph" src="assets/photos/p6.jpg"/><div class="shade"></div><div class="tag">CALL NOW</div><div class="sub">Best price</div></div><div class="t01"><img class="ph" src="assets/photos/p3.jpg"/><div class="shade"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">2 & 3 BHK</div></div><div class="t01"><img class="ph" src="assets/photos/p7.jpg"/><div class="shade"></div><div class="tag">CALL NOW</div><div class="sub">Hurry!</div></div></div>
 </div>
 <div id="s01-cn" class="stamp red" style="left:600px;top:540px;font-size:44px;background:rgba(10,10,15,.85)">CALL NOW</div>
 
