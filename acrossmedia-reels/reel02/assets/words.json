@@ -1,0 +1,821 @@
+[
+{
+"id": "w0",
+"text": "Sach",
+"dev": "सच",
+"start": 0.08,
+"end": 0.24
+},
+{
+"id": "w1",
+"text": "bolein?",
+"dev": "बोलें?",
+"start": 0.28,
+"end": 0.88
+},
+{
+"id": "w2",
+"text": "Buyers",
+"dev": "Buyers",
+"start": 1.12,
+"end": 1.52
+},
+{
+"id": "w3",
+"text": "ab",
+"dev": "अब",
+"start": 1.56,
+"end": 1.68
+},
+{
+"id": "w4",
+"text": "renders",
+"dev": "renders",
+"start": 1.88,
+"end": 2.08
+},
+{
+"id": "w5",
+"text": "pe",
+"dev": "पे",
+"start": 2.12,
+"end": 2.24
+},
+{
+"id": "w6",
+"text": "trust",
+"dev": "trust",
+"start": 2.36,
+"end": 2.48
+},
+{
+"id": "w7",
+"text": "nahi",
+"dev": "नहीं",
+"start": 2.56,
+"end": 2.72
+},
+{
+"id": "w8",
+"text": "karte.",
+"dev": "करते।",
+"start": 2.76,
+"end": 3.28
+},
+{
+"id": "w9",
+"text": "Har",
+"dev": "हर",
+"start": 3.648,
+"end": 3.76
+},
+{
+"id": "w10",
+"text": "developer",
+"dev": "developer",
+"start": 3.84,
+"end": 4.24
+},
+{
+"id": "w11",
+"text": "ke",
+"dev": "के",
+"start": 4.32,
+"end": 4.4
+},
+{
+"id": "w12",
+"text": "render",
+"dev": "render",
+"start": 4.6,
+"end": 4.8
+},
+{
+"id": "w13",
+"text": "ek",
+"dev": "एक",
+"start": 4.88,
+"end": 5.04
+},
+{
+"id": "w14",
+"text": "jaise",
+"dev": "जैसे",
+"start": 5.12,
+"end": 5.32
+},
+{
+"id": "w15",
+"text": "dikhte",
+"dev": "दिखते",
+"start": 5.36,
+"end": 5.627
+},
+{
+"id": "w16",
+"text": "hain...",
+"dev": "हैं...",
+"start": 5.653,
+"end": 6.16
+},
+{
+"id": "w17",
+"text": "blue",
+"dev": "blue",
+"start": 6.24,
+"end": 6.4
+},
+{
+"id": "w18",
+"text": "sky,",
+"dev": "sky,",
+"start": 6.48,
+"end": 7.12
+},
+{
+"id": "w19",
+"text": "green",
+"dev": "green",
+"start": 7.28,
+"end": 7.44
+},
+{
+"id": "w20",
+"text": "trees,",
+"dev": "trees,",
+"start": 7.52,
+"end": 8.16
+},
+{
+"id": "w21",
+"text": "khush",
+"dev": "खुश",
+"start": 8.2,
+"end": 8.4
+},
+{
+"id": "w22",
+"text": "family.",
+"dev": "family.",
+"start": 8.48,
+"end": 9.44
+},
+{
+"id": "w23",
+"text": "Buyer",
+"dev": "Buyer",
+"start": 9.56,
+"end": 9.76
+},
+{
+"id": "w24",
+"text": "ke",
+"dev": "के",
+"start": 9.84,
+"end": 9.92
+},
+{
+"id": "w25",
+"text": "mann",
+"dev": "मन",
+"start": 9.96,
+"end": 10.08
+},
+{
+"id": "w26",
+"text": "mein",
+"dev": "में",
+"start": 10.16,
+"end": 10.4
+},
+{
+"id": "w27",
+"text": "ek",
+"dev": "एक",
+"start": 10.48,
+"end": 10.64
+},
+{
+"id": "w28",
+"text": "hi",
+"dev": "ही",
+"start": 10.68,
+"end": 10.76
+},
+{
+"id": "w29",
+"text": "sawaal",
+"dev": "सवाल",
+"start": 10.8,
+"end": 11.04
+},
+{
+"id": "w30",
+"text": "hota",
+"dev": "होता",
+"start": 11.08,
+"end": 11.307
+},
+{
+"id": "w31",
+"text": "hai...",
+"dev": "है...",
+"start": 11.333,
+"end": 11.84
+},
+{
+"id": "w32",
+"text": "\"project",
+"dev": "\"project",
+"start": 11.947,
+"end": 12.16
+},
+{
+"id": "w33",
+"text": "time",
+"dev": "time",
+"start": 12.24,
+"end": 12.4
+},
+{
+"id": "w34",
+"text": "pe",
+"dev": "पे",
+"start": 12.48,
+"end": 12.6
+},
+{
+"id": "w35",
+"text": "deliver",
+"dev": "deliver",
+"start": 12.64,
+"end": 12.96
+},
+{
+"id": "w36",
+"text": "hoga",
+"dev": "होगा",
+"start": 13.04,
+"end": 13.36
+},
+{
+"id": "w37",
+"text": "ya",
+"dev": "या",
+"start": 13.6,
+"end": 13.68
+},
+{
+"id": "w38",
+"text": "nahi?\"",
+"dev": "नहीं?\"",
+"start": 13.72,
+"end": 14.0
+},
+{
+"id": "w39",
+"text": "Iska",
+"dev": "इसका",
+"start": 14.547,
+"end": 14.76
+},
+{
+"id": "w40",
+"text": "jawaab",
+"dev": "जवाब",
+"start": 14.8,
+"end": 15.2
+},
+{
+"id": "w41",
+"text": "ek",
+"dev": "एक",
+"start": 15.28,
+"end": 15.52
+},
+{
+"id": "w42",
+"text": "ad",
+"dev": "ad",
+"start": 15.6,
+"end": 15.84
+},
+{
+"id": "w43",
+"text": "nahi",
+"dev": "नहीं",
+"start": 15.88,
+"end": 16.04
+},
+{
+"id": "w44",
+"text": "de",
+"dev": "दे",
+"start": 16.08,
+"end": 16.16
+},
+{
+"id": "w45",
+"text": "sakta.",
+"dev": "सकता।",
+"start": 16.24,
+"end": 16.56
+},
+{
+"id": "w46",
+"text": "Iska",
+"dev": "इसका",
+"start": 16.96,
+"end": 17.2
+},
+{
+"id": "w47",
+"text": "jawaab",
+"dev": "जवाब",
+"start": 17.28,
+"end": 17.6
+},
+{
+"id": "w48",
+"text": "hai...",
+"dev": "है...",
+"start": 17.68,
+"end": 18.16
+},
+{
+"id": "w49",
+"text": "har",
+"dev": "हर",
+"start": 18.24,
+"end": 18.4
+},
+{
+"id": "w50",
+"text": "mahine",
+"dev": "महीने",
+"start": 18.48,
+"end": 18.8
+},
+{
+"id": "w51",
+"text": "ka",
+"dev": "का",
+"start": 18.88,
+"end": 19.04
+},
+{
+"id": "w52",
+"text": "construction",
+"dev": "construction",
+"start": 19.12,
+"end": 19.6
+},
+{
+"id": "w53",
+"text": "update.",
+"dev": "update.",
+"start": 19.68,
+"end": 20.4
+},
+{
+"id": "w54",
+"text": "Drone",
+"dev": "Drone",
+"start": 20.48,
+"end": 20.72
+},
+{
+"id": "w55",
+"text": "shot",
+"dev": "shot",
+"start": 20.8,
+"end": 21.04
+},
+{
+"id": "w56",
+"text": "se",
+"dev": "से",
+"start": 21.08,
+"end": 21.2
+},
+{
+"id": "w57",
+"text": "site",
+"dev": "site",
+"start": 21.36,
+"end": 21.6
+},
+{
+"id": "w58",
+"text": "ka",
+"dev": "का",
+"start": 21.64,
+"end": 21.76
+},
+{
+"id": "w59",
+"text": "progress.",
+"dev": "progress.",
+"start": 21.84,
+"end": 22.48
+},
+{
+"id": "w60",
+"text": "Engineer",
+"dev": "Engineer",
+"start": 22.64,
+"end": 23.04
+},
+{
+"id": "w61",
+"text": "ka",
+"dev": "का",
+"start": 23.12,
+"end": 23.28
+},
+{
+"id": "w62",
+"text": "thirty",
+"dev": "thirty",
+"start": 23.44,
+"end": 23.68
+},
+{
+"id": "w63",
+"text": "second",
+"dev": "second",
+"start": 23.76,
+"end": 24.0
+},
+{
+"id": "w64",
+"text": "update.",
+"dev": "update.",
+"start": 24.08,
+"end": 24.72
+},
+{
+"id": "w65",
+"text": "Slab",
+"dev": "Slab",
+"start": 24.8,
+"end": 25.04
+},
+{
+"id": "w66",
+"text": "casting,",
+"dev": "casting,",
+"start": 25.12,
+"end": 25.76
+},
+{
+"id": "w67",
+"text": "material",
+"dev": "material",
+"start": 25.96,
+"end": 26.16
+},
+{
+"id": "w68",
+"text": "quality,",
+"dev": "quality,",
+"start": 26.24,
+"end": 26.96
+},
+{
+"id": "w69",
+"text": "safety...",
+"dev": "safety...",
+"start": 27.0,
+"end": 27.84
+},
+{
+"id": "w70",
+"text": "sab",
+"dev": "सब",
+"start": 27.92,
+"end": 28.16
+},
+{
+"id": "w71",
+"text": "camera",
+"dev": "camera",
+"start": 28.32,
+"end": 28.48
+},
+{
+"id": "w72",
+"text": "pe.",
+"dev": "पे।",
+"start": 28.56,
+"end": 28.92
+},
+{
+"id": "w73",
+"text": "Jab",
+"dev": "जब",
+"start": 29.253,
+"end": 29.36
+},
+{
+"id": "w74",
+"text": "buyer",
+"dev": "buyer",
+"start": 29.52,
+"end": 29.68
+},
+{
+"id": "w75",
+"text": "har",
+"dev": "हर",
+"start": 29.84,
+"end": 30.0
+},
+{
+"id": "w76",
+"text": "mahine",
+"dev": "महीने",
+"start": 30.08,
+"end": 30.4
+},
+{
+"id": "w77",
+"text": "building",
+"dev": "building",
+"start": 30.48,
+"end": 30.8
+},
+{
+"id": "w78",
+"text": "ko",
+"dev": "को",
+"start": 30.84,
+"end": 31.04
+},
+{
+"id": "w79",
+"text": "upar",
+"dev": "ऊपर",
+"start": 31.12,
+"end": 31.32
+},
+{
+"id": "w80",
+"text": "uthte",
+"dev": "उठते",
+"start": 31.36,
+"end": 31.6
+},
+{
+"id": "w81",
+"text": "dekhta",
+"dev": "देखता",
+"start": 31.68,
+"end": 31.96
+},
+{
+"id": "w82",
+"text": "hai...",
+"dev": "है...",
+"start": 32.0,
+"end": 32.48
+},
+{
+"id": "w83",
+"text": "trust",
+"dev": "trust",
+"start": 32.68,
+"end": 32.88
+},
+{
+"id": "w84",
+"text": "apne",
+"dev": "अपने",
+"start": 32.96,
+"end": 33.28
+},
+{
+"id": "w85",
+"text": "aap",
+"dev": "आप",
+"start": 33.32,
+"end": 33.44
+},
+{
+"id": "w86",
+"text": "ban",
+"dev": "बन",
+"start": 33.52,
+"end": 33.6
+},
+{
+"id": "w87",
+"text": "jaata",
+"dev": "जाता",
+"start": 33.68,
+"end": 33.947
+},
+{
+"id": "w88",
+"text": "hai.",
+"dev": "है।",
+"start": 33.973,
+"end": 34.4
+},
+{
+"id": "w89",
+"text": "Aur",
+"dev": "और",
+"start": 34.48,
+"end": 34.56
+},
+{
+"id": "w90",
+"text": "trust",
+"dev": "trust",
+"start": 34.64,
+"end": 34.96
+},
+{
+"id": "w91",
+"text": "wale",
+"dev": "वाले",
+"start": 34.987,
+"end": 35.2
+},
+{
+"id": "w92",
+"text": "buyers",
+"dev": "buyers",
+"start": 35.32,
+"end": 35.68
+},
+{
+"id": "w93",
+"text": "negotiate",
+"dev": "negotiate",
+"start": 35.76,
+"end": 36.32
+},
+{
+"id": "w94",
+"text": "kam,",
+"dev": "कम,",
+"start": 36.4,
+"end": 36.88
+},
+{
+"id": "w95",
+"text": "refer",
+"dev": "refer",
+"start": 36.96,
+"end": 37.36
+},
+{
+"id": "w96",
+"text": "zyaada",
+"dev": "ज़्यादा",
+"start": 37.44,
+"end": 37.76
+},
+{
+"id": "w97",
+"text": "karte",
+"dev": "करते",
+"start": 37.8,
+"end": 38.04
+},
+{
+"id": "w98",
+"text": "hain.",
+"dev": "हैं।",
+"start": 38.08,
+"end": 38.56
+},
+{
+"id": "w99",
+"text": "Aapke",
+"dev": "आपके",
+"start": 38.64,
+"end": 38.92
+},
+{
+"id": "w100",
+"text": "project",
+"dev": "project",
+"start": 38.96,
+"end": 39.28
+},
+{
+"id": "w101",
+"text": "ka",
+"dev": "का",
+"start": 39.32,
+"end": 39.52
+},
+{
+"id": "w102",
+"text": "monthly",
+"dev": "monthly",
+"start": 39.6,
+"end": 39.84
+},
+{
+"id": "w103",
+"text": "update",
+"dev": "update",
+"start": 39.92,
+"end": 40.16
+},
+{
+"id": "w104",
+"text": "content",
+"dev": "content",
+"start": 40.24,
+"end": 40.56
+},
+{
+"id": "w105",
+"text": "plan",
+"dev": "plan",
+"start": 40.68,
+"end": 40.8
+},
+{
+"id": "w106",
+"text": "chahiye?",
+"dev": "चाहिए?",
+"start": 40.84,
+"end": 41.52
+},
+{
+"id": "w107",
+"text": "Comment",
+"dev": "Comment",
+"start": 41.64,
+"end": 41.76
+},
+{
+"id": "w108",
+"text": "karo",
+"dev": "करो",
+"start": 41.84,
+"end": 42.16
+},
+{
+"id": "w109",
+"text": "UPDATE.",
+"dev": "UPDATE.",
+"start": 42.24,
+"end": 42.96
+},
+{
+"id": "w110",
+"text": "Aur",
+"dev": "और",
+"start": 43.0,
+"end": 43.12
+},
+{
+"id": "w111",
+"text": "Follow",
+"dev": "Follow",
+"start": 43.2,
+"end": 43.44
+},
+{
+"id": "w112",
+"text": "AcrossMedia",
+"dev": "AcrossMedia",
+"start": 43.64,
+"end": 44.16
+},
+{
+"id": "w113",
+"text": "for",
+"dev": "for",
+"start": 44.32,
+"end": 44.4
+},
+{
+"id": "w114",
+"text": "more",
+"dev": "more",
+"start": 44.56,
+"end": 44.72
+},
+{
+"id": "w115",
+"text": "insightful",
+"dev": "insightful",
+"start": 44.8,
+"end": 45.2
+},
+{
+"id": "w116",
+"text": "tips.",
+"dev": "tips.",
+"start": 45.28,
+"end": 45.84
+}
+]

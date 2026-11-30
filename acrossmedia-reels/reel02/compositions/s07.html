@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .r7{position:absolute;left:36px;right:36px;height:94px;border-radius:22px;background:var(--card2);display:flex;align-items:center;padding:0 26px;gap:22px}
+.r7 .ic{font-size:40px} .r7 .lb{font-weight:700;font-size:36px;flex:1}
+.r7 .tg{width:112px;height:62px;border-radius:31px;background:#3a3d4f;position:relative}
+.r7 .tg i{position:absolute;left:6px;top:6px;width:50px;height:50px;border-radius:50%;background:#fff;box-shadow:0 4px 10px rgba(0,0,0,.4)}
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    
+<div class="hl">
+  <div id="s07-h1" class="hs">Slab. Material. Safety.</div>
+  <div id="s07-h2" class="hi">Sab camera pe.</div>
+</div>
+<div id="s07-card" class="card" style="left:170px;top:640px;width:740px;height:480px">
+  <div class="kick" style="position:absolute;left:44px;top:38px">This month on site</div>
+  <div class="mono" style="position:absolute;right:44px;top:36px;font-size:24px;color:#ff6b6b" id="s07-rec">● REC</div>
+  <div id="s07-r1" class="r7" style="top:108px"><span class="ic">🏗️</span><span class="lb">Slab casting</span><span class="tg"><i></i></span></div>
+  <div id="s07-r2" class="r7" style="top:222px"><span class="ic">🧱</span><span class="lb">Material quality</span><span class="tg"><i></i></span></div>
+  <div id="s07-r3" class="r7" style="top:336px"><span class="ic">🦺</span><span class="lb">Safety</span><span class="tg"><i></i></span></div>
+</div>
+
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s07-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.0);
+tl.fromTo("#s07-card",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.05);
+tl.fromTo(".r7",{opacity:0,x:-30},{opacity:1,x:0,duration:.3,stagger:.1,ease:"power2.out"},0.2);
+[[".r7#s07-r1",0.1],[".r7#s07-r2",1.25],[".r7#s07-r3",2.3]].forEach(([s,t])=>{
+  tl.to(s+" .tg",{background:"#22C55E",duration:.18},t+0.05);
+  tl.to(s+" .tg i",{x:50,duration:.22,ease:"back.out(2)"},t+0.05);
+});
+tl.fromTo("#s07-rec",{opacity:1},{opacity:.2,duration:.4,yoyo:true,repeat:8,ease:"sine.inOut"},0.3);
+tl.fromTo("#s07-h2",{opacity:0,y:30,scale:.9},{opacity:1,y:0,scale:1,duration:.35,ease:"back.out(2)"},3.15);
+
+      tl.set({}, {}, 4.349);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

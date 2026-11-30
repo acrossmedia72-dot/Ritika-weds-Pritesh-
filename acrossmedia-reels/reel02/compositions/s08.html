@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .th8{width:144px;text-align:center}
+.th8 .sk{position:relative;height:230px;border-radius:18px;overflow:hidden;background:linear-gradient(180deg,#7fa6d6,#d8cfbe)}
+.th8 .tw .fl{height:14px}
+.th8 b{display:block;margin-top:12px;font-weight:700;font-size:28px;color:#d6d9e6}
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    
+<div class="hl">
+  <div id="s08-h1" class="hs">Building upar uthti hai...</div>
+  <div id="s08-h2" class="hi">trust apne aap banta hai.</div>
+</div>
+<div id="s08-card" class="card" style="left:120px;top:640px;width:840px;height:500px">
+  <div class="kick" style="position:absolute;left:40px;top:34px">Monthly updates · Instagram</div>
+  <div id="s08-row" style="position:absolute;left:30px;top:90px;width:780px;display:flex;justify-content:space-between"><div class="th8" id="s08-t0"><div class="sk"><div class="tw" style="left:40px;width:60px;gap:3px"><div class="fl"></div><div class="fl"></div></div></div><b>M1</b></div><div class="th8" id="s08-t1"><div class="sk"><div class="tw" style="left:40px;width:60px;gap:3px"><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div></div></div><b>M3</b></div><div class="th8" id="s08-t2"><div class="sk"><div class="tw" style="left:40px;width:60px;gap:3px"><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div></div></div><b>M6</b></div><div class="th8" id="s08-t3"><div class="sk"><div class="tw" style="left:40px;width:60px;gap:3px"><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div></div></div><b>M9</b></div><div class="th8" id="s08-t4"><div class="sk"><div class="tw" style="left:40px;width:60px;gap:3px"><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div><div class="fl"></div></div></div><b>M12</b></div></div>
+  <div style="position:absolute;left:40px;right:40px;bottom:44px">
+    <div style="display:flex;justify-content:space-between;font-weight:700;font-size:30px"><span>Buyer trust</span><span id="s08-lv" class="red">LOW</span></div>
+    <div style="margin-top:12px;height:18px;border-radius:9px;background:rgba(255,255,255,.15);overflow:hidden"><div id="s08-bar" style="height:100%;border-radius:9px;background:var(--red);transform-origin:0 50%"></div></div>
+  </div>
+</div>
+
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s08-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s08-card",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.1);
+tl.fromTo("#s08-row .th8",{opacity:0,y:40,scale:.8},{opacity:1,y:0,scale:1,duration:.3,stagger:.42,ease:"back.out(2)"},0.6);
+tl.fromTo("#s08-bar",{scaleX:.12,background:"#FF4D5E"},{scaleX:1,background:"#22C55E",duration:2.6,ease:"power1.inOut"},0.8);
+tl.set("#s08-lv",{textContent:"LOW",color:"#FF4D5E"},0);
+tl.set("#s08-lv",{textContent:"GROWING",color:"#FFB020"},2.0);
+tl.set("#s08-lv",{textContent:"HIGH ✓",color:"#22C55E"},3.5);
+tl.fromTo("#s08-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},3.5);
+
+      tl.set({}, {}, 5.349);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>
