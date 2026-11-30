@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+.c07{position:absolute;top:-20px;left:240px;width:600px;height:470px;border-radius:30px;background:var(--card);border:1.5px solid var(--line);box-shadow:0 40px 90px rgba(0,0,0,.55);padding:38px}
+.c07 .map{position:relative;margin-top:24px;height:270px;border-radius:20px;background:#1e2130;overflow:hidden}
+.c07 .road{position:absolute;height:16px;background:#2e3348;border-radius:8px}
+.c07 .pin{position:absolute;left:250px;top:90px;font-size:84px}
+.c07 .cap{position:absolute;left:38px;bottom:34px;font-size:28px;color:var(--mute);font-weight:500}
+.c07 .row{display:flex;align-items:center;gap:20px;margin-top:22px;height:66px;border-radius:16px;background:var(--card2);padding:0 22px;font-weight:700;font-size:32px}
+.c07 .row span{font-size:34px}
+.c07 .stp{display:flex;align-items:center;gap:22px;margin-top:24px;font-weight:700;font-size:34px}
+.c07 .stp b{width:62px;height:62px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;font-size:30px}
+.d7{width:16px;height:16px;border-radius:50%;background:rgba(255,255,255,.25)}
+
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    
+<div class="hl">
+  <div class="kick">02 · Carousels</div>
+  <div class="hs" id="s07-h1" style="margin-top:10px">Location. Connectivity.</div>
+  <div class="hi" id="s07-h2">Payment plan. Simple.</div>
+</div>
+<div id="s07-track" style="position:absolute;left:0;top:640px;width:1080px;height:500px">
+  <div class="c07" id="s07-a"><div class="kick">Location</div><div class="map">
+    <div class="road" style="top:120px;left:-20px;width:520px;transform:rotate(-12deg)"></div>
+    <div class="road" style="top:40px;left:180px;width:300px;transform:rotate(70deg)"></div>
+    <div class="pin">📍</div></div><div class="cap">Exact location, on a map</div></div>
+  <div class="c07" id="s07-b"><div class="kick">Connectivity</div>
+    <div class="row"><span>🚇</span>Metro</div><div class="row"><span>✈️</span>Airport</div><div class="row"><span>🏫</span>Schools</div><div class="row"><span>🏥</span>Hospital</div></div>
+  <div class="c07" id="s07-c"><div class="kick">Payment plan</div>
+    <div class="stp"><b>1</b>Booking</div><div class="stp"><b>2</b>Construction</div><div class="stp"><b>3</b>Possession</div>
+    <div class="cap">Simple, step by step</div></div>
+</div>
+<div id="s07-dots" style="position:absolute;left:0;width:1080px;top:1112px;display:flex;justify-content:center;gap:14px">
+  <span class="d7" id="s07-d1"></span><span class="d7" id="s07-d2"></span><span class="d7" id="s07-d3"></span>
+</div>
+
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s07-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s07-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},1.45);
+tl.fromTo("#s07-dots",{opacity:0},{opacity:1,duration:.3},0.2);
+// slide in a, then b pushes a left, then c
+tl.fromTo("#s07-a",{opacity:0,x:500},{opacity:1,x:0,duration:.45,ease:"power3.out"},0.05);
+tl.fromTo("#s07-a .pin",{y:-80,opacity:0},{y:0,opacity:1,duration:.35,ease:"bounce.out"},0.35);
+tl.to("#s07-a",{x:-700,opacity:.0,duration:.45,ease:"power3.inOut"},0.62);
+tl.fromTo("#s07-b",{opacity:0,x:700},{opacity:1,x:0,duration:.45,ease:"power3.inOut"},0.62);
+tl.fromTo("#s07-b .row",{opacity:0,x:40},{opacity:1,x:0,duration:.22,stagger:.1,ease:"power2.out"},0.9);
+tl.to("#s07-b",{x:-700,opacity:0,duration:.45,ease:"power3.inOut"},1.42);
+tl.fromTo("#s07-c",{opacity:0,x:700},{opacity:1,x:0,duration:.45,ease:"power3.inOut"},1.42);
+tl.fromTo("#s07-c .stp",{opacity:0,x:40},{opacity:1,x:0,duration:.22,stagger:.14,ease:"power2.out"},1.75);
+tl.fromTo("#s07-d1",{background:"#3D5CFF"},{background:"rgba(255,255,255,.25)",duration:.01},0.7);
+tl.fromTo("#s07-d2",{background:"rgba(255,255,255,.25)"},{background:"#3D5CFF",duration:.01},0.7);
+tl.to("#s07-d2",{background:"rgba(255,255,255,.25)",duration:.01},1.5);
+tl.fromTo("#s07-d3",{background:"rgba(255,255,255,.25)"},{background:"#3D5CFF",duration:.01},1.5);
+// all three as a swipe row
+tl.to("#s07-c",{scale:.54,x:318,duration:.5,ease:"power3.inOut"},2.4);
+tl.to("#s07-b",{opacity:1,scale:.54,x:0,duration:.5,ease:"power3.inOut"},2.4);
+tl.to("#s07-a",{opacity:1,scale:.54,x:-318,duration:.5,ease:"power3.inOut"},2.4);
+
+      tl.set({}, {}, 3.899);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

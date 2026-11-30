@@ -1,0 +1,43 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+.p02{height:250px;margin-bottom:18px;border-radius:20px;background:linear-gradient(160deg,#272a37,#1b1d27);position:relative;overflow:hidden}
+.p02 b{position:absolute;left:18px;top:18px;font-weight:800;font-size:26px;color:#fff;background:#C93A45;padding:4px 14px;border-radius:8px}
+.p02 i{position:absolute;left:18px;bottom:18px;font-style:normal;font-size:22px;color:#a9acba}
+
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    
+<div class="hl">
+  <div id="s02-h1" class="hs">Buyer bina ruke...</div>
+  <div id="s02-h2" class="hi">scroll kar deta hai.</div>
+</div>
+<div id="s02-feed" style="position:absolute;left:300px;top:600px;width:480px;height:560px;overflow:hidden;border-radius:34px;border:1.5px solid var(--line);background:#101118">
+  <div id="s02-strip" data-layout-ignore style="position:absolute;left:24px;top:24px;width:432px"><div class="p02"><b>FLAT AVAILABLE</b><i>Call now</i></div><div class="p02"><b>CALL NOW</b><i>2 & 3 BHK</i></div><div class="p02"><b>FLAT AVAILABLE</b><i>Limited units</i></div><div class="p02"><b>BOOK NOW</b><i>Best price</i></div><div class="p02"><b>FLAT AVAILABLE</b><i>Call now</i></div><div class="p02"><b>CALL NOW</b><i>2 & 3 BHK</i></div><div class="p02"><b>FLAT AVAILABLE</b><i>Hurry</i></div><div class="p02"><b>CALL NOW</b><i>Offer</i></div></div>
+</div>
+<div id="s02-hand" style="position:absolute;left:690px;top:980px;width:120px;height:120px">
+  <svg viewBox="0 0 120 120" width="120" height="120"><circle cx="60" cy="60" r="34" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="4"/><circle cx="60" cy="60" r="12" fill="#fff"/></svg>
+</div>
+<div id="s02-skip" class="chip" style="left:640px;top:640px;background:var(--red);border-color:transparent;font-weight:800">✕ SKIPPED</div>
+
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s02-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s02-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},1.2);
+tl.fromTo("#s02-feed",{opacity:0,scale:.92},{opacity:1,scale:1,duration:.35,ease:"power3.out"},0);
+tl.fromTo("#s02-strip",{y:0},{y:-1580,duration:1.5,ease:"power2.in"},0.75);
+tl.fromTo("#s02-strip",{filter:"blur(0px)"},{filter:"blur(7px)",duration:.9,ease:"power2.in"},1.0);
+tl.fromTo("#s02-hand",{opacity:0,y:60},{opacity:1,y:0,duration:.2},0.55);
+tl.to("#s02-hand",{y:-330,duration:.45,ease:"power2.in"},0.8);
+tl.to("#s02-hand",{opacity:0,duration:.15},1.25);
+tl.fromTo("#s02-skip",{opacity:0,scale:.4,rotation:8},{opacity:1,scale:1,rotation:4,duration:.3,ease:"back.out(2.2)"},1.32);
+
+      tl.set({}, {}, 2.449);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

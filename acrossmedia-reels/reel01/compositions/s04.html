@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+.rd{position:absolute;top:30px;width:300px;height:380px;border-radius:24px;overflow:hidden;
+  background:linear-gradient(180deg,#5fa8e8 0%,#a9d4f5 52%,#3d8c4f 52%,#2f7340 100%);border:1.5px solid rgba(255,255,255,.15);box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.rd::before{content:"";position:absolute;left:70px;bottom:120px;width:160px;height:200px;background:repeating-linear-gradient(180deg,#e9edf3 0 18px,#b8c4d3 18px 30px);border-radius:6px 6px 0 0}
+.rd::after{content:"RENDER";position:absolute;left:18px;top:16px;font-family:'JetBrains Mono';font-size:18px;letter-spacing:.15em;color:#0a2a4a;background:rgba(255,255,255,.75);padding:4px 10px;border-radius:6px}
+.m04{position:absolute;left:30px;right:30px;height:78px;border-radius:18px;background:var(--card2);display:flex;align-items:center;gap:20px;padding:0 20px;font-size:28px;line-height:1.15;color:#fff}
+.m04 .av{width:54px;height:54px;flex:none}
+.m04 b{font-weight:600;font-size:22px;color:var(--mute)}
+
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    
+<div class="hl">
+  <div id="s04-h1" class="hs">Wahi renders. Koi reel nahi.</div>
+  <div id="s04-h2" class="hi">DMs mein sirf <span class="red">"price?"</span></div>
+</div>
+<div id="s04-renders" style="position:absolute;left:0;top:640px;width:1080px;height:480px">
+  <div class="rd" id="s04-a" style="left:150px"></div>
+  <div class="rd" id="s04-b" style="left:390px"></div>
+  <div class="rd" id="s04-c" style="left:630px"></div>
+  <div id="s04-reel" class="chip" style="left:380px;top:430px;font-weight:700">🎬 Reels: <span class="red" style="font-weight:800">0</span></div>
+</div>
+<div id="s04-dm" class="card" style="left:170px;top:660px;width:740px;height:480px">
+  <div style="position:absolute;left:40px;top:32px;font-weight:700;font-size:32px">Messages</div>
+  <div class="mono" style="position:absolute;right:40px;top:38px;font-size:22px;color:var(--mute)">4 NEW</div>
+  <div class="m04" id="s04-m1" style="top:100px"><span class="av"></span><span><b>rahul_k</b><br/>price?</span></div>
+  <div class="m04" id="s04-m2" style="top:190px"><span class="av"></span><span><b>neha.s</b><br/>price?</span></div>
+  <div class="m04" id="s04-m3" style="top:280px"><span class="av"></span><span><b>amit_9</b><br/>price??</span></div>
+  <div class="m04" id="s04-m4" style="top:370px"><span class="av"></span><span><b>user48213</b><br/>price</span></div>
+</div>
+
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s04-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:"power3.out"},0.1);
+tl.fromTo("#s04-a",{opacity:0,y:80,rotation:-8},{opacity:1,y:0,rotation:-6,duration:.4,ease:"power3.out"},0.35);
+tl.fromTo("#s04-b",{opacity:0,y:80},{opacity:1,y:-14,duration:.4,ease:"power3.out"},0.6);
+tl.fromTo("#s04-c",{opacity:0,y:80,rotation:8},{opacity:1,y:0,rotation:6,duration:.4,ease:"power3.out"},0.85);
+tl.fromTo("#s04-reel",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.3,ease:"back.out(2.4)"},1.80);
+tl.to("#s04-renders",{opacity:0,y:-40,duration:.3,ease:"power2.in"},2.55);
+tl.fromTo("#s04-dm",{opacity:0,y:60},{opacity:1,y:0,duration:.4,ease:"power3.out"},2.7);
+tl.fromTo("#s04-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},2.8);
+["#s04-m1","#s04-m2","#s04-m3","#s04-m4"].forEach((s,i)=>{
+  tl.fromTo(s,{opacity:0,x:60},{opacity:1,x:0,duration:.25,ease:"back.out(1.8)"},3.0+i*0.3);
+});
+tl.to("#s04-m4",{borderColor:"#FF4D5E",duration:.01},3.92);
+
+      tl.set({}, {}, 4.799);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

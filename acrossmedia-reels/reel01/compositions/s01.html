@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+.t01{position:relative;border-radius:14px;background:linear-gradient(160deg,#2a2d3a,#1d1f29);overflow:hidden}
+.t01 .bld{position:absolute;left:28%;bottom:0;width:44%;height:70%;background:repeating-linear-gradient(180deg,#3a3e50 0 14px,#30333f 14px 24px);border-radius:6px 6px 0 0;opacity:.8}
+.t01 .tag{position:absolute;left:10px;right:10px;top:12px;text-align:center;font-weight:800;font-size:21px;letter-spacing:.02em;color:#fff;background:#C93A45;border-radius:8px;padding:4px 0}
+.t01 .sub{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-weight:600;font-size:17px;color:#d6d8e2}
+
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    
+<div class="hl">
+  <div id="s01-h1" class="hs">Aapka project page =</div>
+  <div id="s01-h2" class="hi">sirf <span class="red">'Flat Available'</span> posts?</div>
+</div>
+<div id="s01-prof" class="card" style="left:150px;top:596px;width:780px;height:560px">
+  <div style="position:absolute;left:36px;top:30px;width:92px;height:92px" class="av"></div>
+  <div style="position:absolute;left:150px;top:36px;font-weight:700;font-size:32px">skyline.residency</div>
+  <div style="position:absolute;left:150px;top:80px;font-size:24px;color:var(--mute)">Real estate · Project page</div>
+  <div style="position:absolute;right:34px;top:44px;font-size:22px;color:var(--mute)" class="mono">GRID</div>
+  <div id="s01-grid" data-layout-ignore style="position:absolute;left:30px;top:146px;width:720px;height:384px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+    <div class="t01"><div class="bld"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">2 & 3 BHK</div></div><div class="t01"><div class="bld"></div><div class="tag">CALL NOW</div><div class="sub">Limited units</div></div><div class="t01"><div class="bld"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">Book today</div></div><div class="t01"><div class="bld"></div><div class="tag">CALL NOW</div><div class="sub">Best price</div></div><div class="t01"><div class="bld"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">2 & 3 BHK</div></div><div class="t01"><div class="bld"></div><div class="tag">CALL NOW</div><div class="sub">Hurry!</div></div>
+  </div>
+</div>
+<div id="s01-cn" class="stamp red" style="left:600px;top:540px;font-size:44px;background:rgba(10,10,15,.85)">CALL NOW</div>
+
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s01-h1",{opacity:1,y:0,scale:1.04},{scale:1,duration:.6,ease:"power3.out"},0);
+tl.fromTo("#s01-h2",{opacity:1,scale:1.04},{scale:1,duration:.6,ease:"power3.out"},0);
+tl.fromTo("#s01-prof",{opacity:1,y:20},{opacity:1,y:0,duration:.55,ease:"power3.out"},0);
+gsap.utils.toArray("#s01-grid .t01").forEach((el,i)=>{
+  tl.fromTo(el,{opacity:0,scale:.6},{opacity:1,scale:1,duration:.3,ease:"back.out(2)"},(i<3?0.0:0.5+i*0.2));
+});
+tl.fromTo("#s01-cn",{opacity:0,scale:2.2,rotation:-14},{opacity:1,scale:1,rotation:-8,duration:.28,ease:"power4.in"},3.30);
+tl.to("#s01-prof",{x:-10,duration:.05,yoyo:true,repeat:5,ease:"none"},3.58);
+tl.to("#s01-grid .t01",{filter:"saturate(.2) brightness(.7)",duration:.5},3.9);
+
+      tl.set({}, {}, 4.999);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

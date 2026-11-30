@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+.bub{position:absolute;left:36px;padding:18px 30px;border-radius:30px 30px 30px 8px;font-weight:600;font-size:38px;background:var(--card2);border:1.5px solid var(--line);white-space:nowrap}
+.bub.hi2{background:var(--blue);border-color:transparent}
+
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    
+<div class="hl">
+  <div class="hs" id="s11-h1">Aur DMs mein...</div>
+  <div class="hi" id="s11-h2"><span class="red">"price?"</span> nahi.</div>
+  <div class="hi" id="s11-h3" style="position:absolute;left:0;width:900px;top:76px;color:#fff">"Site visit <span style="color:#8FA4FF">kab?</span>"</div>
+</div>
+<div id="s11-chat" class="card" style="left:170px;top:640px;width:740px;height:500px">
+  <div style="position:absolute;left:36px;top:28px;display:flex;align-items:center;gap:18px"><div class="av" style="width:60px;height:60px"></div><div><div style="font-weight:700;font-size:28px">priya.m</div><div style="font-size:20px;color:var(--mute)">Active now</div></div></div>
+  <div id="s11-b1" class="bub in" style="top:140px">price?</div>
+  <div id="s11-strike" style="position:absolute;left:46px;top:182px;width:190px;height:8px;border-radius:4px;background:var(--red);transform-origin:0 50%"></div>
+  <div id="s11-type" class="bub in" style="top:250px;width:120px;letter-spacing:6px">•••</div>
+  <div id="s11-b2" class="bub in hi2" style="top:250px"><span id="s11-txt"></span></div>
+  <div id="s11-ok" class="chip" style="left:36px;top:380px;background:rgba(34,197,94,.15);border-color:rgba(34,197,94,.5);color:#7ef0a6">📅 Site visit request ✓</div>
+</div>
+
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s11-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s11-chat",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.1);
+tl.fromTo("#s11-b1",{opacity:0,scale:.5,transformOrigin:"0% 100%"},{opacity:1,scale:1,duration:.3,ease:"back.out(2.2)"},1.05);
+tl.fromTo("#s11-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},1.1);
+tl.fromTo("#s11-strike",{scaleX:0},{scaleX:1,duration:.25,ease:"power3.out"},1.95);
+tl.to("#s11-b1",{opacity:.35,duration:.3},2.1);
+tl.to("#s11-h2",{opacity:0,y:-30,duration:.25,ease:"power2.in"},2.55);
+tl.fromTo("#s11-h3",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},2.8);
+tl.fromTo("#s11-type",{opacity:0},{opacity:1,duration:.15},2.15);
+tl.to("#s11-type",{opacity:0,duration:.1},2.75);
+tl.fromTo("#s11-b2",{opacity:0,scale:.6,transformOrigin:"0% 100%"},{opacity:1,scale:1,duration:.3,ease:"back.out(2)"},2.8);
+const full="Site visit kab? 🙂"; const t0=2.85;
+for(let i=1;i<=full.length;i++){ tl.set("#s11-txt",{textContent:full.slice(0,i)}, t0+i*0.045); }
+tl.set("#s11-txt",{textContent:""},0);
+tl.fromTo("#s11-ok",{opacity:0,y:20,scale:.8},{opacity:1,y:0,scale:1,duration:.35,ease:"back.out(2)"},3.6);
+
+      tl.set({}, {}, 4.749);
+      window.__timelines["s11"] = tl;
+    })();
+  </script>
+</template>

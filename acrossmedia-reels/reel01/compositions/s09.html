@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .u9{position:absolute;width:44px;height:44px;border-radius:50%;background:#5b6280}
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    
+<div class="hl">
+  <div class="kick">04 · Ads</div>
+  <div class="hs" id="s09-h1" style="margin-top:10px">Aise ads jo sirf</div>
+  <div class="hi" id="s09-h2">serious buyers tak pahunchein.</div>
+</div>
+<div id="s09-card" class="card" style="left:170px;top:680px;width:740px;height:460px">
+  <div class="kick" style="position:absolute;left:40px;top:36px">Audience</div>
+  <div id="s09-ring" style="position:absolute;left:470px;top:120px;width:220px;height:220px;border-radius:50%;border:4px dashed var(--blue)"></div>
+  <div class="u9" id="s09-u0" style="left:80px;top:110px"></div><div class="u9" id="s09-u1" style="left:180px;top:110px"></div><div class="u9" id="s09-u2" style="left:280px;top:110px"></div><div class="u9 s" id="s09-u3" style="left:380px;top:110px"></div><div class="u9" id="s09-u4" style="left:480px;top:110px"></div><div class="u9" id="s09-u5" style="left:580px;top:110px"></div><div class="u9" id="s09-u6" style="left:80px;top:190px"></div><div class="u9" id="s09-u7" style="left:180px;top:190px"></div><div class="u9" id="s09-u8" style="left:280px;top:190px"></div><div class="u9" id="s09-u9" style="left:380px;top:190px"></div><div class="u9 s" id="s09-u10" style="left:480px;top:190px"></div><div class="u9" id="s09-u11" style="left:580px;top:190px"></div><div class="u9" id="s09-u12" style="left:80px;top:270px"></div><div class="u9" id="s09-u13" style="left:180px;top:270px"></div><div class="u9" id="s09-u14" style="left:280px;top:270px"></div><div class="u9" id="s09-u15" style="left:380px;top:270px"></div><div class="u9" id="s09-u16" style="left:480px;top:270px"></div><div class="u9 s" id="s09-u17" style="left:580px;top:270px"></div><div class="u9" id="s09-u18" style="left:80px;top:350px"></div><div class="u9" id="s09-u19" style="left:180px;top:350px"></div><div class="u9" id="s09-u20" style="left:280px;top:350px"></div><div class="u9" id="s09-u21" style="left:380px;top:350px"></div><div class="u9 s" id="s09-u22" style="left:480px;top:350px"></div><div class="u9" id="s09-u23" style="left:580px;top:350px"></div>
+  <div id="s09-f" style="position:absolute;left:30px;top:330px;display:flex;gap:12px">
+    <span class="chip" style="position:relative;font-size:24px;padding:10px 18px">Budget ✓</span>
+    <span class="chip" style="position:relative;font-size:24px;padding:10px 18px">Location ✓</span>
+    <span class="chip" style="position:relative;font-size:24px;padding:10px 18px">Timeline ✓</span>
+  </div>
+</div>
+
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s09-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s09-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},1.7);
+tl.fromTo("#s09-card",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.1);
+tl.fromTo("#s09-card .u9",{opacity:0,scale:0},{opacity:1,scale:1,duration:.25,stagger:.015,ease:"back.out(2)"},0.35);
+tl.fromTo("#s09-ring",{opacity:0,scale:.6,rotation:0},{opacity:1,scale:1,rotation:90,duration:.6,ease:"power3.out"},1.0);
+tl.to("#s09-card .u9:not(.s)",{opacity:.12,scale:.7,duration:.4,ease:"power2.out"},1.6);
+const tgt=[[505,150],[585,150],[505,230],[585,230]];
+gsap.utils.toArray("#s09-card .u9.s").forEach((el,i)=>{
+  const x0=parseFloat(el.style.left), y0=parseFloat(el.style.top);
+  tl.to(el,{x:tgt[i][0]-x0+38,y:tgt[i][1]-y0+0,background:"#3D5CFF",scale:1.15,duration:.55,ease:"power3.inOut"},1.75+i*0.06);
+});
+tl.fromTo("#s09-f .chip",{opacity:0,y:20},{opacity:1,y:0,duration:.25,stagger:.15,ease:"back.out(2)"},2.3);
+
+      tl.set({}, {}, 3.349);
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>
