@@ -761,6 +761,7 @@ index = f"""<!doctype html>
         data-start="0" data-duration="{TOTAL}" data-track-index="2" data-track-kind="captions"
         data-width="{W}" data-height="{H}" style="z-index:10;transform:translateY(184px)"></div>
       <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-track-index="10" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/music.mp3" data-start="0" data-duration="54.0" data-track-index="11" data-volume="0.16" data-fade-out="2.0"></audio>
 {audio}    </div>
     <script>
       const tl = gsap.timeline({{ paused: true }});

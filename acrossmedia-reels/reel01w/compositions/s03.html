@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+.r03{position:absolute;left:36px;right:36px;height:88px;border-radius:20px;background:var(--card2);display:flex;align-items:center;padding:0 26px;gap:22px}
+.r03 .ico{font-size:38px} .r03 .lbl{font-weight:700;font-size:36px;flex:1}
+.r03 .st{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:32px}
+.r03 .ok{background:var(--green);color:#06210f} .r03 .no{background:var(--red);color:#fff}
+.r03.bad{border:2px solid rgba(255,77,94,.55)}
+
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s03-pulse"><div class="fig">FIG. 03 — DEVELOPER'S <b>WEEK</b></div>
+<div class="hl">
+  <div id="s03-h1" class="hs"><span class="wm"><span class="w">Site</span></span> <span class="wm"><span class="w">✓</span></span><br/><span class="wm"><span class="w">Approvals</span></span> <span class="wm"><span class="w">✓</span></span></div>
+  <div id="s03-h2" class="hi" style="margin-top:6px"><span class="wm"><span class="w">Content</span></span> <span class="wm"><span class="w">ke</span></span> <span class="wm"><span class="w">liye...</span></span> <span class="red"><span class="wm"><span class="w">nahi.</span></span></span></div>
+</div>
+<div class="stage">
+
+<div id="s03-card" class="card" style="left:170px;top:700px;width:740px;height:450px">
+  <div class="kick" style="position:absolute;left:44px;top:38px">Developer's week</div>
+  <div class="mono" style="position:absolute;right:44px;top:40px;font-size:22px;color:var(--mute)">MON — SAT</div>
+  <div id="s03-r1" class="r03" style="top:108px"><span class="ico">🏗️</span><span class="lbl">Site visit</span><span class="st ok">✓</span></div>
+  <div id="s03-r2" class="r03" style="top:212px"><span class="ico">📑</span><span class="lbl">Approvals</span><span class="st ok">✓</span></div>
+  <div id="s03-r3" class="r03 bad" style="top:316px"><span class="ico">📱</span><span class="lbl">Content</span><span class="st no">✕</span></div>
+</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s03-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:"power3.out"},0.1);
+tl.fromTo("#s03-card",{opacity:0,y:70},{opacity:1,y:0,duration:.5,ease:"power3.out"},0.15);
+tl.fromTo("#s03-r1",{opacity:0,x:-40},{opacity:1,x:0,duration:.35,ease:"power3.out"},1.0);
+tl.fromTo("#s03-r1 .st",{scale:0},{scale:1,duration:.3,ease:"back.out(3)"},1.75);
+tl.fromTo("#s03-r2",{opacity:0,x:-40},{opacity:1,x:0,duration:.35,ease:"power3.out"},2.4);
+tl.fromTo("#s03-r2 .st",{scale:0},{scale:1,duration:.3,ease:"back.out(3)"},3.25);
+tl.fromTo("#s03-r3",{opacity:0,x:-40},{opacity:1,x:0,duration:.35,ease:"power3.out"},4.35);
+tl.fromTo("#s03-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},4.40);
+tl.fromTo("#s03-r3 .st",{scale:0},{scale:1,duration:.25,ease:"back.out(3)"},4.95);
+tl.to("#s03-r3",{x:12,duration:.05,yoyo:true,repeat:5,ease:"none"},4.98);
+
+tl.fromTo("#s03-h1 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.1);
+tl.fromTo("#s03-h2 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},4.40);
+tl.fromTo("#s03-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.205);
+tl.fromTo("#s03-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.235);
+tl.fromTo("#s03-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},5.265);
+      tl.set({}, {}, 5.749);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

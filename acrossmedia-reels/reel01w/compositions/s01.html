@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+.t01{position:relative;border-radius:14px;overflow:hidden;background:#1d1f29}
+.t01 .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.t01 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.55))}
+.t01 .tag{position:absolute;left:10px;right:10px;top:12px;text-align:center;font-weight:800;font-size:21px;letter-spacing:.02em;color:#fff;background:#D7263D;border-radius:8px;padding:4px 0;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.t01 .sub{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-weight:700;font-size:18px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.8)}
+
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s01-pulse"><div class="fig">FIG. 01 — <b>PROJECT PAGE</b> — INSTAGRAM</div>
+<div class="hl">
+  <div id="s01-h1" class="hs"><span class="wm"><span class="w">Aapka</span></span> <span class="wm"><span class="w">project</span></span> <span class="wm"><span class="w">page</span></span> <span class="wm"><span class="w">=</span></span></div>
+  <div id="s01-h2" class="hi"><span class="wm"><span class="w">sirf</span></span> <span class="red"><span class="wm"><span class="w">'Flat</span></span> <span class="wm"><span class="w">Available'</span></span></span> <span class="wm"><span class="w">posts?</span></span></div>
+</div>
+<div class="stage">
+
+<div id="s01-prof" class="card" style="left:150px;top:596px;width:780px;height:560px">
+  <div style="position:absolute;left:36px;top:30px;width:92px;height:92px" class="av"></div>
+  <div style="position:absolute;left:150px;top:36px;font-weight:700;font-size:32px">skyline.residency</div>
+  <div style="position:absolute;left:150px;top:80px;font-size:24px;color:var(--mute)">Real estate · Project page</div>
+  <div style="position:absolute;right:34px;top:44px;font-size:22px;color:var(--mute)" class="mono">GRID</div>
+  <div id="s01-grid" data-layout-ignore style="position:absolute;left:30px;top:146px;width:720px;height:384px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px"><div class="t01"><img class="ph" src="assets/photos/p1.jpg"/><div class="shade"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">2 & 3 BHK</div></div><div class="t01"><img class="ph" src="assets/photos/p5.jpg"/><div class="shade"></div><div class="tag">CALL NOW</div><div class="sub">Limited units</div></div><div class="t01"><img class="ph" src="assets/photos/p2.jpg"/><div class="shade"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">Book today</div></div><div class="t01"><img class="ph" src="assets/photos/p6.jpg"/><div class="shade"></div><div class="tag">CALL NOW</div><div class="sub">Best price</div></div><div class="t01"><img class="ph" src="assets/photos/p3.jpg"/><div class="shade"></div><div class="tag">FLAT AVAILABLE</div><div class="sub">2 & 3 BHK</div></div><div class="t01"><img class="ph" src="assets/photos/p7.jpg"/><div class="shade"></div><div class="tag">CALL NOW</div><div class="sub">Hurry!</div></div></div>
+</div>
+<div id="s01-cn" class="stamp red" style="left:600px;top:540px;font-size:44px;background:rgba(10,10,15,.85)">CALL NOW</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s01-h1",{opacity:1,y:0,scale:1.04},{scale:1,duration:.6,ease:"power3.out"},0);
+tl.fromTo("#s01-h2",{opacity:1,scale:1.04},{scale:1,duration:.6,ease:"power3.out"},0);
+tl.fromTo("#s01-prof",{opacity:1,y:20},{opacity:1,y:0,duration:.55,ease:"power3.out"},0);
+gsap.utils.toArray("#s01-grid .t01").forEach((el,i)=>{
+  tl.fromTo(el,{opacity:0,scale:.6},{opacity:1,scale:1,duration:.3,ease:"back.out(2)"},(i<3?0.0:0.5+i*0.2));
+});
+tl.fromTo("#s01-cn",{opacity:0,scale:2.2,rotation:-14},{opacity:1,scale:1,rotation:-8,duration:.28,ease:"power4.in"},3.30);
+tl.to("#s01-prof",{x:-10,duration:.05,yoyo:true,repeat:5,ease:"none"},3.58);
+tl.to("#s01-grid .t01",{filter:"saturate(.2) brightness(.7)",duration:.5},3.9);
+
+tl.fromTo("#s01-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.515);
+tl.fromTo("#s01-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.545);
+tl.fromTo("#s01-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},4.585);
+      tl.set({}, {}, 4.999);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

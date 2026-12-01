@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .gb{position:absolute;left:-40px;width:1160px;background:rgba(255,255,255,.9);mix-blend-mode:overlay}
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s05-pulse">
+<div id="s05-flood" style="position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,#4a66ff 0%,#2c47f0 55%,#1a2fc4 100%)"></div>
+<div id="s05-bars" style="position:absolute;inset:0">
+  <div class="gb" style="top:300px;height:90px"></div><div class="gb" style="top:620px;height:40px"></div>
+  <div class="gb" style="top:980px;height:120px"></div><div class="gb" style="top:1400px;height:60px"></div>
+</div>
+<div class="hl" style="top:330px">
+  <div id="s05-k" class="hi white" style="font-size:60px">Ab socho...</div>
+</div>
+<div id="s05-logo" style="position:absolute;left:340px;top:520px;width:400px;height:400px">
+  <svg viewBox="0 0 400 400" width="400" height="400">
+    <path d="M200 70 L120 330 M200 70 L280 330" stroke="#fff" stroke-width="30" stroke-linecap="round" fill="none"/>
+    <ellipse id="s05-orb" cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#0A0A0F" stroke-width="22" stroke-dasharray="760" stroke-dashoffset="760"/>
+  </svg>
+</div>
+<div id="s05-word" style="position:absolute;left:0;width:1080px;top:930px;text-align:center;font-weight:800;font-size:96px;letter-spacing:-.03em">AcrossMedia</div>
+<div id="s05-q" style="position:absolute;left:90px;width:900px;top:1035px;text-align:center" class="hi white">aapka page handle kare?</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s05-flood",{opacity:0,scale:1.15},{opacity:1,scale:1,duration:.35,ease:"power3.out"},0);
+tl.fromTo("#s05-bars .gb",{x:-1200,opacity:1},{x:1200,duration:.32,stagger:.04,ease:"power2.inOut"},0);
+tl.set("#s05-bars",{opacity:0},0.5);
+tl.fromTo("#s05-k",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.1);
+tl.fromTo("#s05-logo",{opacity:0,scale:.4,rotation:-20},{opacity:1,scale:1,rotation:0,duration:.6,ease:"back.out(1.7)"},0.55);
+tl.fromTo("#s05-orb",{strokeDashoffset:760},{strokeDashoffset:0,duration:.8,ease:"power2.inOut"},0.75);
+tl.fromTo("#s05-word",{opacity:0,y:40,scale:1.25,filter:"blur(10px)"},{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},1.25);
+tl.fromTo("#s05-q",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},2.35);
+tl.to("#s05-logo",{y:-14,duration:1.6,ease:"sine.inOut"},1.9);
+
+tl.fromTo("#s05-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.825);
+tl.fromTo("#s05-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.855);
+      tl.set({}, {}, 3.799);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

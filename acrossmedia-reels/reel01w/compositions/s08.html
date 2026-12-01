@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+.p8{position:absolute;top:100px;width:160px;text-align:center}
+.p8 .big{width:160px;height:160px;position:relative;overflow:hidden}
+.p8 .big::before{content:"";position:absolute;left:52px;top:30px;width:56px;height:56px;border-radius:50%;background:#5b6280}
+.p8 .big::after{content:"";position:absolute;left:26px;top:96px;width:108px;height:90px;border-radius:54px 54px 0 0;background:#5b6280}
+.p8 b{display:block;margin-top:16px;font-weight:600;font-size:26px;color:#d6d9e6}
+.h8{position:absolute;font-size:52px}
+
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s08-pulse"><div class="fig">FIG. 07 — <b>TRUST</b> — FOUNDER &amp; TEAM</div>
+<div class="hl">
+  <div class="kick">03 · Trust</div>
+  <div class="hs" id="s08-h1" style="margin-top:10px">Developer aur team</div>
+  <div class="hi" id="s08-h2">ka chehra.</div>
+</div>
+<div class="stage">
+
+<div id="s08-card" class="card" style="left:170px;top:650px;width:740px;height:480px">
+  <div class="kick" style="position:absolute;left:40px;top:36px">Meet the team</div>
+  <div class="p8" id="s08-p1" style="left:60px"><div class="av big"></div><b>Founder</b></div>
+  <div class="p8" id="s08-p2" style="left:290px"><div class="av big"></div><b>Site engineer</b></div>
+  <div class="p8" id="s08-p3" style="left:520px"><div class="av big"></div><b>Sales head</b></div>
+  <div id="s08-q" style="position:absolute;left:40px;right:40px;bottom:40px;text-align:center;font-family:'Playfair Display';font-style:italic;font-weight:600;font-size:38px;color:#fff">"Log ghar <span class="blue" style="color:#8FA4FF">trust</span> pe khareedte hain."</div>
+</div>
+<div id="s08-badge" class="stamp green" style="left:690px;top:600px;font-size:44px;background:rgba(10,10,15,.9);border-radius:999px">✓ TRUST</div>
+<div id="s08-hearts" style="position:absolute;left:0;top:0;width:1080px;height:1920px">
+  <span class="h8" style="left:220px;top:1040px">❤️</span><span class="h8" style="left:470px;top:1060px">❤️</span><span class="h8" style="left:760px;top:1030px">❤️</span>
+</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s08-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s08-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},1.05);
+tl.fromTo("#s08-card",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.1);
+["#s08-p1","#s08-p2","#s08-p3"].forEach((s,i)=>tl.fromTo(s,{opacity:0,scale:.5},{opacity:1,scale:1,duration:.35,ease:"back.out(2)"},0.45+i*0.2));
+tl.fromTo("#s08-q",{opacity:0,y:20},{opacity:1,y:0,duration:.4,ease:"power3.out"},2.0);
+tl.fromTo("#s08-badge",{opacity:0,scale:2,rotation:-12},{opacity:1,scale:1,rotation:-6,duration:.28,ease:"power4.in"},3.1);
+gsap.utils.toArray("#s08-hearts .h8").forEach((el,i)=>{
+  tl.fromTo(el,{opacity:0,y:0,scale:.6},{opacity:1,y:-240,scale:1.1,duration:.7,ease:"power1.out"},3.3+i*0.12);
+  tl.to(el,{opacity:0,duration:.25},4.05+i*0.1);
+});
+
+tl.fromTo("#s08-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.595);
+tl.fromTo("#s08-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.625);
+      tl.set({}, {}, 4.499);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

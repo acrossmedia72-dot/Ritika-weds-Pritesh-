@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+  </style>
+  <div id="root" data-composition-id="s13" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s13-pulse">
+<div id="s13-glow" style="position:absolute;left:140px;top:420px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(61,92,255,.45),rgba(61,92,255,0) 65%)"></div>
+<div id="s13-logo" style="position:absolute;left:390px;top:560px;width:300px;height:300px">
+  <svg viewBox="0 0 400 400" width="300" height="300"><path d="M200 70 L120 330 M200 70 L280 330" stroke="#fff" stroke-width="30" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#3D5CFF" stroke-width="22"/></svg>
+</div>
+<div id="s13-w" style="position:absolute;left:0;width:1080px;top:890px;text-align:center;font-weight:800;font-size:92px;letter-spacing:-.03em">AcrossMedia</div>
+<div id="s13-t" style="position:absolute;left:0;width:1080px;top:1010px;text-align:center" class="hi">Reach. Resonate. Revolve.</div>
+<div id="s13-svc" style="position:absolute;left:90px;width:900px;top:1130px;display:flex;flex-wrap:wrap;justify-content:center;gap:14px">
+  <span class="chip" style="position:relative;font-size:24px;padding:10px 20px">Social Media</span>
+  <span class="chip" style="position:relative;font-size:24px;padding:10px 20px">Content</span>
+  <span class="chip" style="position:relative;font-size:24px;padding:10px 20px">Performance Ads</span>
+  <span class="chip" style="position:relative;font-size:24px;padding:10px 20px">Websites</span>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s13-glow",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.8,ease:"power2.out"},0);
+tl.fromTo("#s13-logo",{opacity:0,scale:.5,rotation:-30},{opacity:1,scale:1,rotation:0,duration:.6,ease:"back.out(1.6)"},0.05);
+tl.fromTo("#s13-w",{opacity:0,y:30},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.35);
+tl.fromTo("#s13-t",{opacity:0,y:20},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.6);
+tl.fromTo("#s13-svc .chip",{opacity:0,y:20},{opacity:1,y:0,duration:.3,stagger:.08,ease:"back.out(2)"},0.85);
+tl.to("#s13-logo",{rotation:6,duration:1.6,ease:"sine.inOut"},0.7);
+
+tl.fromTo("#s13-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.205);
+      tl.set({}, {}, 3.199);
+      window.__timelines["s13"] = tl;
+    })();
+  </script>
+</template>

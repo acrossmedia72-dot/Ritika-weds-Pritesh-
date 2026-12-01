@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s06-pulse"><div class="fig">FIG. 05 — <b>CONTENT</b> — WALKTHROUGH</div>
+<div class="hl">
+  <div class="kick" id="s06-k">01 · Content</div>
+  <div id="s06-h1" class="hs" style="margin-top:10px"><span class="wm"><span class="w">Har</span></span> <span class="wm"><span class="w">project</span></span> <span class="wm"><span class="w">ka</span></span></div>
+  <div id="s06-h2" class="hi"><span class="wm"><span class="w">cinematic</span></span> <span class="wm"><span class="w">walkthrough.</span></span></div>
+</div>
+<div class="stage">
+
+<div id="s06-reel" style="position:absolute;left:350px;top:620px;width:380px;height:560px;border-radius:34px;overflow:hidden;border:2px solid rgba(255,255,255,.14);box-shadow:0 40px 90px rgba(0,0,0,.6)">
+  <div id="s06-room" style="position:absolute;inset:0"><img src="assets/photos/p6.jpg" style="position:absolute;left:-40%;top:0;width:180%;height:100%;object-fit:cover"/></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 30%,transparent 70%,rgba(0,0,0,.55))"></div>
+  <div class="mono" style="position:absolute;left:22px;top:22px;font-size:20px;color:#fff;display:flex;align-items:center;gap:8px"><span class="dot" style="background:#ff3b3b"></span>REC 4K</div>
+  <div id="s06-lab" style="position:absolute;left:22px;bottom:46px;font-weight:700;font-size:28px">Living room</div>
+  <div style="position:absolute;left:22px;right:22px;bottom:24px;height:6px;border-radius:3px;background:rgba(255,255,255,.25)"><div id="s06-bar" style="width:100%;height:100%;border-radius:3px;background:#fff;transform-origin:0 50%"></div></div>
+</div>
+<div id="s06-c1" class="chip" style="left:120px;top:760px">▶ Walkthrough</div>
+<div id="s06-c2" class="chip" style="left:700px;top:960px">🌇 Balcony view</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s06-k",{opacity:0,y:20},{opacity:1,y:0,duration:.3},0);
+tl.fromTo("#s06-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s06-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.95);
+tl.fromTo("#s06-reel",{opacity:0,scale:.85,y:40},{opacity:1,scale:1,y:0,duration:.45,ease:"power3.out"},0.1);
+tl.fromTo("#s06-room",{scale:1.05,x:40},{scale:1.22,x:-60,duration:2.6,ease:"none"},0.1);
+tl.fromTo("#s06-bar",{scaleX:0},{scaleX:1,duration:2.5,ease:"none"},0.15);
+tl.fromTo("#s06-c1",{opacity:0,x:-40},{opacity:1,x:0,duration:.3,ease:"back.out(2)"},1.5);
+tl.fromTo("#s06-c2",{opacity:0,x:40},{opacity:1,x:0,duration:.3,ease:"back.out(2)"},1.9);
+
+tl.fromTo("#s06-h1 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.05);
+tl.fromTo("#s06-h2 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.95);
+tl.fromTo("#s06-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.085);
+      tl.set({}, {}, 2.699);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>
