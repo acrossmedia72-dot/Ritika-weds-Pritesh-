@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s06-pulse"><div class="fig">FIG. 06 — <b>ENGINEER</b> — 30 SEC</div>
+<div class="hl">
+  <div id="s06-h1" class="hs"><span class="wm"><span class="w">Engineer</span></span> <span class="wm"><span class="w">ka</span></span></div>
+  <div id="s06-h2" class="hi"><span class="wm"><span class="w">30-second</span></span> <span class="wm"><span class="w">update.</span></span></div>
+</div>
+<div class="stage">
+
+<div id="s06-reel" style="position:absolute;left:330px;top:610px;width:420px;height:560px;border-radius:34px;overflow:hidden;border:2px solid rgba(255,255,255,.14);box-shadow:0 40px 90px rgba(0,0,0,.6);background:linear-gradient(180deg,#3a4a64,#1c2333)">
+  <div id="s06-eng" style="position:absolute;left:110px;top:120px;width:200px;height:300px">
+    <div style="position:absolute;left:40px;top:0;width:120px;height:60px;border-radius:60px 60px 10px 10px;background:#FFB020"></div>
+    <div style="position:absolute;left:52px;top:48px;width:96px;height:96px;border-radius:50%;background:#c79a7a"></div>
+    <div style="position:absolute;left:10px;top:150px;width:180px;height:150px;border-radius:80px 80px 0 0;background:#ff7a1a"></div>
+    <div style="position:absolute;left:10px;top:190px;width:180px;height:16px;background:#e8e8e8;opacity:.8"></div>
+  </div>
+  <div class="mono" style="position:absolute;left:22px;top:22px;font-size:22px;display:flex;gap:8px;align-items:center"><span class="dot" style="background:#ff3b3b"></span>SITE UPDATE</div>
+  <div id="s06-time" class="mono" style="position:absolute;right:22px;top:18px;font-size:30px;padding:4px 12px;border-radius:10px;background:rgba(0,0,0,.5)">0:30</div>
+  <div style="position:absolute;left:22px;bottom:60px;font-weight:700;font-size:30px">Site engineer · Week 24</div>
+  <div style="position:absolute;left:22px;right:22px;bottom:30px;height:6px;border-radius:3px;background:rgba(255,255,255,.25)"><div id="s06-bar" style="width:100%;height:100%;border-radius:3px;background:#fff;transform-origin:0 50%"></div></div>
+</div>
+<div id="s06-c1" class="chip" style="left:100px;top:760px">👷 Engineer</div>
+<div id="s06-c2" class="chip" style="left:720px;top:980px">⏱ 30 sec</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s06-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s06-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.85);
+tl.fromTo("#s06-reel",{opacity:0,scale:.85,y:40},{opacity:1,scale:1,y:0,duration:.4,ease:"power3.out"},0.05);
+tl.fromTo("#s06-eng",{y:20},{y:0,duration:.4,yoyo:true,repeat:4,ease:"sine.inOut"},0.3);
+tl.fromTo("#s06-bar",{scaleX:0},{scaleX:1,duration:2.1,ease:"none"},0.1);
+["0:29","0:28","0:27","0:26"].forEach((v,i)=>tl.set("#s06-time",{textContent:v},0.6+i*0.4));
+tl.set("#s06-time",{textContent:"0:30"},0);
+tl.fromTo("#s06-c1",{opacity:0,x:-40},{opacity:1,x:0,duration:.3,ease:"back.out(2)"},0.35);
+tl.fromTo("#s06-c2",{opacity:0,x:40},{opacity:1,x:0,duration:.3,ease:"back.out(2)"},0.95);
+
+tl.fromTo("#s06-h1 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.05);
+tl.fromTo("#s06-h2 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.85);
+tl.fromTo("#s06-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.335);
+      tl.set({}, {}, 2.199);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

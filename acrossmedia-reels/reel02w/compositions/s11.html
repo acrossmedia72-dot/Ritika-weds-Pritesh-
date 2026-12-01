@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s11-pulse">
+<div id="s11-glow" style="position:absolute;left:140px;top:420px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(61,92,255,.45),rgba(61,92,255,0) 65%)"></div>
+<div id="s11-logo" style="position:absolute;left:390px;top:540px;width:300px;height:300px"><svg viewBox="0 0 400 400" width="300" height="300"><path d="M200 70 L120 330 M200 70 L280 330" stroke="#fff" stroke-width="30" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#3D5CFF" stroke-width="22"/></svg></div>
+<div id="s11-w" style="position:absolute;left:0;width:1080px;top:860px;text-align:center;font-weight:800;font-size:92px;letter-spacing:-.03em">AcrossMedia</div>
+<div id="s11-t" style="position:absolute;left:0;width:1080px;top:972px;text-align:center" class="hi">Reach. Resonate. Revolve.</div>
+<div id="s11-svc" style="position:absolute;left:60px;width:960px;top:1092px;display:flex;flex-wrap:nowrap;justify-content:center;gap:10px">
+  <span class="chip" style="position:relative;font-size:26px;padding:10px 18px">Social Media</span>
+  <span class="chip" style="position:relative;font-size:26px;padding:10px 18px">Content</span>
+  <span class="chip" style="position:relative;font-size:26px;padding:10px 18px">Performance Ads</span>
+  <span class="chip" style="position:relative;font-size:26px;padding:10px 18px">Websites</span>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s11-glow",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.8,ease:"power2.out"},0);
+tl.fromTo("#s11-logo",{opacity:0,scale:.5,rotation:-30},{opacity:1,scale:1,rotation:0,duration:.6,ease:"back.out(1.6)"},0.05);
+tl.fromTo("#s11-w",{opacity:0,y:30},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.3);
+tl.fromTo("#s11-t",{opacity:0,y:20},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.5);
+tl.fromTo("#s11-svc .chip",{opacity:0,y:20},{opacity:1,y:0,duration:.3,stagger:.08,ease:"back.out(2)"},0.6);
+tl.to("#s11-logo",{rotation:6,duration:1.6,ease:"sine.inOut"},0.7);
+
+tl.fromTo("#s11-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.195);
+      tl.set({}, {}, 3.499);
+      window.__timelines["s11"] = tl;
+    })();
+  </script>
+</template>

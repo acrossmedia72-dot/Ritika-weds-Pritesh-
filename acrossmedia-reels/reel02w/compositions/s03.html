@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    #s03-buyer::before{content:"";position:absolute;left:62px;top:36px;width:76px;height:76px;border-radius:50%;background:#5b6280}
+#s03-buyer::after{content:"";position:absolute;left:30px;top:122px;width:140px;height:78px;border-radius:70px 70px 0 0;background:#5b6280}
+#s03-buyer{overflow:hidden}
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s03-pulse"><div class="fig">FIG. 03 — BUYER'S <b>QUESTION</b></div>
+<div class="hl">
+  <div id="s03-h1" class="hs"><span class="wm"><span class="w">Buyer</span></span> <span class="wm"><span class="w">ka</span></span> <span class="wm"><span class="w">ek</span></span> <span class="wm"><span class="w">hi</span></span> <span class="wm"><span class="w">sawaal..<span class="stop">.</span></span></span></div>
+  <div id="s03-h2" class="hi"><span class="wm"><span class="w">time</span></span> <span class="wm"><span class="w">pe</span></span> <span class="wm"><span class="w">deliver</span></span> <span class="wm"><span class="w">hoga?</span></span></div>
+</div>
+<div class="stage">
+
+<div id="s03-buyer" style="position:absolute;left:150px;top:900px;width:200px;height:200px" class="av"></div>
+<div id="s03-bub" class="card" style="left:330px;top:640px;width:600px;height:280px;border-radius:40px 40px 40px 10px">
+  <div class="kick" style="position:absolute;left:40px;top:34px">Buyer soch raha hai</div>
+  <div style="position:absolute;left:40px;right:40px;top:90px;font-weight:700;font-size:44px;line-height:1.2"><span id="s03-t"></span><span id="s03-car" style="display:inline-block;width:4px;height:46px;background:#fff;vertical-align:-6px;margin-left:4px"></span></div>
+</div>
+<div id="s03-cal" class="card" style="left:560px;top:935px;width:370px;height:190px">
+  <div style="position:absolute;left:0;right:0;top:0;height:56px;border-radius:30px 30px 0 0;background:var(--red);font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center">Possession date</div>
+  <div id="s03-q" style="position:absolute;left:0;right:0;top:56px;text-align:center;font-weight:800;font-size:96px;color:#fff">?</div>
+</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s03-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s03-buyer",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.35,ease:"back.out(2)"},0.1);
+tl.fromTo("#s03-bub",{opacity:0,scale:.6,transformOrigin:"0% 100%"},{opacity:1,scale:1,duration:.4,ease:"back.out(1.8)"},0.35);
+const q="Project time pe deliver hoga ya nahi?"; const t0=2.45;
+tl.set("#s03-t",{textContent:""},0);
+for(let i=1;i<=q.length;i++){ tl.set("#s03-t",{textContent:q.slice(0,i)}, t0+i*0.05); }
+tl.fromTo("#s03-car",{opacity:1},{opacity:0,duration:.01,repeat:15,yoyo:true,repeatDelay:.22},0.5);
+tl.fromTo("#s03-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},2.9);
+tl.fromTo("#s03-cal",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"back.out(1.8)"},3.2);
+tl.fromTo("#s03-q",{scale:.6},{scale:1.15,duration:.35,yoyo:true,repeat:3,ease:"sine.inOut"},3.4);
+
+tl.fromTo("#s03-h1 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.05);
+tl.fromTo("#s03-h2 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},2.9);
+tl.fromTo("#s03-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.185);
+tl.fromTo("#s03-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.215);
+      tl.set({}, {}, 4.949);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

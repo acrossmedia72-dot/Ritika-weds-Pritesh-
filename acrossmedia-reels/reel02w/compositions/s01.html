@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s01-pulse"><div class="fig">FIG. 01 — <b>RENDERS</b> — TRUST</div>
+<div class="hl">
+  <div id="s01-h1" class="hs"><span class="wm"><span class="w">Sach</span></span> <span class="wm"><span class="w">bolein<span class="stop">?</span></span></span></div>
+  <div id="s01-h2" class="hi"><span class="wm"><span class="w">Buyers</span></span> <span class="wm"><span class="w">ab</span></span> <span class="wm"><span class="w">renders</span></span> <span class="wm"><span class="w">pe</span></span> <span class="red"><span class="wm"><span class="w">trust</span></span> <span class="wm"><span class="w">nahi</span></span></span> <span class="wm"><span class="w">karte.</span></span></div>
+</div>
+<div class="stage">
+
+<div id="s01-card" class="card" style="left:190px;top:640px;width:700px;height:500px;overflow:hidden">
+  <img src="assets/photos/p2.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"/>
+  <div class="rtag">3D RENDER</div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,transparent,rgba(10,10,15,.92))"></div>
+  <div style="position:absolute;left:30px;right:30px;bottom:30px">
+    <div style="display:flex;justify-content:space-between;font-weight:700;font-size:28px"><span>Buyer trust</span><span id="s01-pct" class="red">LOW</span></div>
+    <div style="margin-top:12px;height:16px;border-radius:8px;background:rgba(255,255,255,.18);overflow:hidden"><div id="s01-bar" style="height:100%;border-radius:8px;background:var(--red);transform-origin:0 50%"></div></div>
+  </div>
+</div>
+<div id="s01-x" class="stamp red" style="left:470px;top:600px;font-size:44px;background:rgba(10,10,15,.88)">✕ NOT TRUSTED</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s01-h1",{opacity:1,scale:1.05},{scale:1,duration:.5,ease:"power3.out"},0);
+tl.fromTo("#s01-h2",{opacity:1,scale:1.04},{scale:1,duration:.5,ease:"power3.out"},0);
+tl.fromTo("#s01-card",{opacity:1,y:20},{opacity:1,y:0,duration:.5,ease:"power3.out"},0);
+tl.fromTo("#s01-card img",{scale:1.0},{scale:1.08,duration:3.5,ease:"none"},0);
+tl.fromTo("#s01-bar",{scaleX:.85,background:"#22C55E"},{scaleX:.12,background:"#FF4D5E",duration:1.0,ease:"power2.inOut"},1.6);
+tl.fromTo("#s01-x",{opacity:0,scale:2.2,rotation:-14},{opacity:1,scale:1,rotation:-7,duration:.26,ease:"power4.in"},2.5);
+
+tl.fromTo("#s01-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.515);
+tl.fromTo("#s01-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.545);
+      tl.set({}, {}, 3.549);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>
