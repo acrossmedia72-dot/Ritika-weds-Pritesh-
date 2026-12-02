@@ -143,7 +143,7 @@ p.lead{color:var(--muted);font-size:1.08rem;max-width:380px;margin:0 auto}
 .hero-date{font-family:"Cinzel",serif;letter-spacing:.3em;font-size:1rem;margin-top:12px;color:var(--gold-l)}
 .hero-date small{display:block;font-family:"Cormorant Garamond",serif;letter-spacing:.12em;font-style:italic;font-size:.95rem;opacity:.85;margin-top:2px}
 .scroll-cue{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:var(--gold-l);font-style:italic;font-size:.95rem;opacity:.85}
-.scroll-cue span{display:block;width:1px;height:34px;margin:8px auto 0;background:linear-gradient(var(--gold-l),transparent);animation:drop 1.8s ease-in-out infinite}
+.scroll-cue span{display:block;width:1px;height:34px;margin:8px auto 0;rotate:180deg;background:linear-gradient(var(--gold-l),transparent);animation:drop 1.8s ease-in-out infinite}
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
 /* scalloped edges */
@@ -399,7 +399,7 @@ body.hi .tap,body.hi .scroll-cue{font-size:1rem}body.hi label{font-size:.95rem}
         <div class="hero-date rv d3">10 · 02 · 2027<small data-i18n="wed">Wednesday</small></div>
       </div>
     </div>
-    <div class="scroll-cue"><em data-i18n="scroll">Scroll down</em><span></span></div>
+    <div class="scroll-cue"><em data-i18n="scroll">Scroll up</em><span></span></div>
   </section>
 
   <!-- ================= INVITATION ================= -->
@@ -414,8 +414,6 @@ body.hi .tap,body.hi .scroll-cue{font-size:1rem}body.hi label{font-size:.95rem}
     <p class="blessing rv" data-i18n="blessing">With the blessings of our beloved Grandparents</p>
     <div class="gp rv">
       <div data-i18n="gp1">Shri Shridhar Khasgiwala &amp; Shrimati Sumangala Khasgiwala</div>
-      <div class="and" data-i18n="and">and</div>
-      <div data-i18n="gp2">Shri Chindu Ghanvat &amp; Shrimati Ghanvat</div>
     </div>
     <svg class="divider rv" data-divider></svg>
     <p class="parents rv" data-i18n="parents"><b>Shri Rajiv Khasgiwala &amp; Shrimati Ranjana Khasgiwala</b><br>cordially invite you to celebrate the wedding<br>of their beloved daughter</p>
@@ -475,15 +473,6 @@ body.hi .tap,body.hi .scroll-cue{font-size:1rem}body.hi label{font-size:.95rem}
       <iframe class="map rv" id="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Venue map"></iframe>
       <a class="btn solid map-btn rv" id="mapBtn" target="_blank" rel="noopener" data-i18n="directions">⌖ Get directions</a>
     </div>
-  </section>
-
-  <!-- ================= FAMILIES ================= -->
-  <section id="family" class="paper deco" style="padding-top:56px">
-    <h2 class="rv" data-i18n="fam">With best compliments from</h2>
-    <svg class="divider rv" data-divider></svg>
-    <div id="families" style="margin-top:26px;position:relative;z-index:2"></div>
-    <div class="tagline rv" data-i18n="tag2">Faith · Family · Forever</div>
-    <div class="corner bl" data-corner></div><div class="corner br" data-corner></div>
   </section>
 
   <!-- ================= WISHES WALL ================= -->
@@ -577,19 +566,19 @@ const CONFIG = {
   days: [
     { title:"Wedding Celebrations", title_hi:"विवाह उत्सव", date:"Tuesday, 9th February 2027", date_hi:"मंगलवार, 9 फ़रवरी 2027",
       short:"9 Feb · Wedding Celebrations", short_hi:"9 फ़रवरी · विवाह उत्सव", events:[
-      { name:"Vanak Ceremony",           name_hi:"वनक रस्म",                time:"10:00 AM", time_hi:"सुबह 10:00",  icon:"kalash" },
+      { name:"Vanak",                    name_hi:"वनक",                time:"10:00 AM", time_hi:"सुबह 10:00",  icon:"kalash" },
       { name:"Mandap Muhurat",           name_hi:"मंडप मुहूर्त",              time:"11:00 AM", time_hi:"सुबह 11:00",  icon:"mandap" },
-      { name:"Mamera Ceremony",          name_hi:"मामेरा रस्म",              time:"12:00 PM", time_hi:"दोपहर 12:00", icon:"gift" },
+      { name:"Mamera",                   name_hi:"मामेरा",              time:"12:00 PM", time_hi:"दोपहर 12:00", icon:"gift" },
       { name:"Lunch",                    name_hi:"भोजन",                    time:"12:30 PM", time_hi:"दोपहर 12:30", sub:"onwards", sub_hi:"से", icon:"thali" },
-      { name:"Haldi & Carnival",         name_hi:"हल्दी एवं कार्निवल",          time:"2:00 PM",  time_hi:"दोपहर 2:00",  icon:"haldi" },
+      { name:"Haldi & Carnival",         name_hi:"हल्दी एवं कार्निवल",          time:"2:00 PM",  time_hi:"दोपहर 2:00",  sub:"onwards", sub_hi:"से", icon:"haldi" },
       { name:"Sangeet Evening & Dinner", name_hi:"संगीत संध्या एवं रात्रि भोज",  time:"6:00 PM",  time_hi:"शाम 6:00",   sub:"onwards", sub_hi:"से", icon:"music" },
     ]},
     { title:"Wedding Ceremony", title_hi:"विवाह संस्कार", date:"Wednesday, 10th February 2027", date_hi:"बुधवार, 10 फ़रवरी 2027",
       short:"10 Feb · Wedding Ceremony", short_hi:"10 फ़रवरी · विवाह संस्कार",
       pre:"Same Values · New Beginnings · A Lifetime Together", pre_hi:"समान मूल्य · नई शुरुआत · जीवन भर का साथ", events:[
       { name:"Baraat Welcome",           name_hi:"बारात स्वागत",             time:"11:00 AM", time_hi:"सुबह 11:00",  icon:"horse" },
-      { name:"Wedding Muhurat",          name_hi:"विवाह मुहूर्त",             time:"12:30 PM", time_hi:"दोपहर 12:30", icon:"fire", main:true },
-      { name:"Ashirwad Ceremony & Lunch",name_hi:"आशीर्वाद समारोह एवं भोजन",   time:"12:30 PM", time_hi:"दोपहर 12:30", sub:"onwards", sub_hi:"से", icon:"namaste" },
+      { name:"Lagna Muhurat",            name_hi:"लग्न मुहूर्त",             time:"12:30 PM", time_hi:"दोपहर 12:30", icon:"fire", main:true },
+      { name:"Ashirwad & Lunch",         name_hi:"आशीर्वाद एवं भोजन",   time:"12:30 PM", time_hi:"दोपहर 12:30", sub:"onwards", sub_hi:"से", icon:"namaste" },
     ]},
   ],
   families: [
@@ -669,8 +658,6 @@ function renderSchedule() {
         <div class="what"><b>${esc(L(e,"name"))}</b></div>
       </div>`).join("")}
     </div>`).join("");
-  $("#families").innerHTML = CONFIG.families.map(f => `
-    <div class="fam rv"><div class="rib">${esc(L(f,"title"))}</div><ul>${L(f,"names").map(n=>`<li>${esc(n)}</li>`).join("")}</ul></div>`).join("");
   $("#evChecks").innerHTML = CONFIG.days.map(d => `<label><input type="checkbox" value="${esc(d.short)}" checked> ${esc(L(d,"short"))}</label>`).join("");
 }
 function setLang(l) {
