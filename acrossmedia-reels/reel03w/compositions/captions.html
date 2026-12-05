@@ -6,6 +6,7 @@
     .cw { display:inline-block; padding:0 14px 2px; border-radius:6px; color:rgba(10,10,15,.32); }
   </style>
   <div id="root" data-composition-id="captions" data-width="1080" data-height="1920" data-layout-allow-overlap>
+  <div id="cap-pill" style="position:absolute;left:110px;width:860px;top:1128px;height:112px;border-radius:28px;background:rgba(255,255,255,.94);box-shadow:0 18px 40px rgba(10,20,80,.25);opacity:0"></div>
 <div class="cg" id="cg0"><span class="cw" id="cw0_0">Leads</span> <span class="cw" id="cw0_1">toh</span> <span class="cw" id="cw0_2">aa</span> </div>
 <div class="cg" id="cg1"><span class="cw" id="cw1_0">rahe</span> <span class="cw" id="cw1_1">hain...</span> </div>
 <div class="cg" id="cg2"><span class="cw" id="cw2_0">par</span> <span class="cw" id="cw2_1">site</span> <span class="cw" id="cw2_2">visits</span> </div>
@@ -73,6 +74,8 @@ CAPS.forEach((g,gi)=>{
   tl.set(gs,{opacity:0,visibility:"hidden"},g.end);
 });
 
+      tl.fromTo("#cap-pill",{opacity:0,scale:.9},{opacity:1,scale:1,duration:.2,ease:"back.out(2)"},6.33);
+      tl.to("#cap-pill",{opacity:0,duration:.15},9.15);
       tl.set({}, {}, 45.799);
       window.__timelines["captions"] = tl;
     })();
