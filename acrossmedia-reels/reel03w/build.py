@@ -124,7 +124,7 @@ open(os.path.join(ROOT, "compositions/captions.html"), "w").write(f"""<template>
     .cw {{ display:inline-block; padding:0 14px 2px; border-radius:6px; color:rgba(10,10,15,.32); }}
   </style>
   <div id="root" data-composition-id="captions" data-width="{W}" data-height="{H}" data-layout-allow-overlap>
-  <div id="cap-pill" style="position:absolute;left:110px;width:860px;top:1128px;height:112px;border-radius:28px;background:rgba(255,255,255,.94);box-shadow:0 18px 40px rgba(10,20,80,.25);opacity:0"></div>
+  <div id="cap-pill" style="position:absolute;left:30px;width:1020px;top:1128px;height:112px;border-radius:28px;background:rgba(255,255,255,.94);box-shadow:0 18px 40px rgba(10,20,80,.25);opacity:0"></div>
 {cap_html}
   </div>
   <script>
