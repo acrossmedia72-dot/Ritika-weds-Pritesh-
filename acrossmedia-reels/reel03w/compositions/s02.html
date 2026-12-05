@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .dp{position:absolute;width:26px;height:36px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#3D5CFF}
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s02-pulse"><div class="fig">FIG. 02 — <b>THE LEAK</b> — FUNNEL</div>
+<div class="hl">
+  <div id="s02-h1" class="hs"><span class="wm"><span class="w">Problem</span></span> <span class="wm"><span class="w">ads</span></span> <span class="wm"><span class="w">mein</span></span> <span class="wm"><span class="w">nahi<span class="stop">.</span></span></span></div>
+  <div id="s02-h2" class="hi"><span class="wm"><span class="w">System</span></span> <span class="wm"><span class="w">mein</span></span> <span class="wm"><span class="w">hai.</span></span></div>
+</div>
+<div class="stage">
+
+<div id="s02-card" class="card" style="left:170px;top:640px;width:740px;height:500px;overflow:hidden">
+  <svg width="740" height="500" style="position:absolute;left:0;top:0">
+    <path d="M150 60 L590 60 L420 250 L420 330 L320 330 L320 250 Z" fill="rgba(61,92,255,.14)" stroke="#3D5CFF" stroke-width="5" stroke-linejoin="round"/>
+  </svg>
+  <div style="position:absolute;left:0;right:0;top:85px;text-align:center;font-weight:800;font-size:34px;color:#3D5CFF">LEADS</div>
+  <div id="s02-leak" style="position:absolute;left:250px;top:290px;width:240px;text-align:center;font-weight:800;font-size:22px;color:#FF4D5E;letter-spacing:.1em">LEAK ↓</div>
+  <div class="dp" id="s02-d0" style="left:318px;top:330px"></div><div class="dp" id="s02-d1" style="left:354px;top:330px"></div><div class="dp" id="s02-d2" style="left:390px;top:330px"></div><div class="dp" id="s02-d3" style="left:318px;top:330px"></div><div class="dp" id="s02-d4" style="left:354px;top:330px"></div><div class="dp" id="s02-d5" style="left:390px;top:330px"></div><div class="dp" id="s02-d6" style="left:318px;top:330px"></div><div class="dp" id="s02-d7" style="left:354px;top:330px"></div><div class="dp" id="s02-d8" style="left:390px;top:330px"></div>
+  <div style="position:absolute;left:0;right:0;bottom:32px;text-align:center;font-weight:700;font-size:28px">Site visits: <span style="color:#FF4D5E">bahut kam</span></div>
+</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s02-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s02-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},1.45);
+tl.fromTo("#s02-card",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.05);
+gsap.utils.toArray("#s02-card .dp").forEach((el,i)=>{
+  tl.fromTo(el,{y:0,opacity:0},{y:150,opacity:1,duration:.55,ease:"power2.in",repeat:3,repeatDelay:.05},0.4+i*0.11);
+});
+tl.fromTo("#s02-leak",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.3,ease:"back.out(2)"},0.6);
+
+tl.fromTo("#s02-h1 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.05);
+tl.fromTo("#s02-h2 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},1.45);
+tl.fromTo("#s02-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.965);
+      tl.set({}, {}, 2.659);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

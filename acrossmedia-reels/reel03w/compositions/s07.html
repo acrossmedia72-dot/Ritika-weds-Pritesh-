@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s07-pulse"><div class="fig">FIG. 06 — STEP <b>04</b> — CALL</div>
+<div class="hl">
+  <div id="s07-h1" class="hs"><span class="wm"><span class="w">Step</span></span> <span class="wm"><span class="w">4.</span></span> <span class="wm"><span class="w">5</span></span> <span class="wm"><span class="w">minute<span class="stop">.</span></span></span></div>
+  <div id="s07-h2" class="hi"><span class="wm"><span class="w">Sales</span></span> <span class="wm"><span class="w">team</span></span> <span class="wm"><span class="w">ka</span></span> <span class="wm"><span class="w">call.</span></span></div>
+</div>
+<div class="stage">
+
+<div class="rail" id="s07-rail"><span class="done">✓</span><span class="done">✓</span><span class="done">✓</span><span class="on">4</span><span class="">5</span></div>
+<div class="bignum">04</div>
+<div id="s07-call" class="card" style="left:270px;top:640px;width:540px;height:520px;text-align:center">
+  <div id="s07-ring" style="position:absolute;left:170px;top:60px;width:200px;height:200px;border-radius:50%;border:6px solid rgba(61,92,255,.35)"></div>
+  <div style="position:absolute;left:200px;top:90px;width:140px;height:140px;border-radius:50%;background:#0A0A0F;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 400 400" width="96" height="96"><path d="M200 70 L120 330 M200 70 L280 330" stroke="#fff" stroke-width="30" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#3D5CFF" stroke-width="24"/></svg></div>
+  <div style="position:absolute;left:0;right:0;top:290px;font-weight:800;font-size:38px">Sales team</div>
+  <div id="s07-st" style="position:absolute;left:0;right:0;top:340px;font-size:26px;color:#6B7085">calling Rahul…</div>
+  <div style="position:absolute;left:0;right:0;bottom:40px;display:flex;justify-content:center;gap:60px">
+    <span style="width:86px;height:86px;border-radius:50%;background:#FF4D5E;color:#fff;font-size:40px;display:flex;align-items:center;justify-content:center">✆</span>
+    <span id="s07-ok" style="width:86px;height:86px;border-radius:50%;background:#22C55E;color:#fff;font-size:40px;display:flex;align-items:center;justify-content:center">✆</span>
+  </div>
+</div>
+<div id="s07-chip" class="chip" style="left:640px;top:620px;background:#22C55E;color:#fff;border-color:#22C55E">⏱ 4:12 · under 5 min ✓</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s07-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s07-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},2.0);
+tl.fromTo("#s07-rail span:nth-child(4)",{scale:.5},{scale:1,duration:.35,ease:"back.out(3)"},0.15);
+tl.fromTo(".bignum",{opacity:0,x:60},{opacity:1,x:0,duration:.6,ease:"expo.out"},0.15);
+tl.fromTo("#s07-call",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.25);
+tl.fromTo("#s07-ring",{scale:1,opacity:1},{scale:1.35,opacity:0,duration:.8,repeat:3,ease:"power2.out"},0.5);
+tl.fromTo("#s07-ok",{scale:1},{scale:1.12,duration:.25,yoyo:true,repeat:5,ease:"sine.inOut"},0.6);
+tl.set("#s07-st",{textContent:"calling Rahul…"},0);
+tl.set("#s07-st",{textContent:"connected · 00:04"},2.3);
+tl.fromTo("#s07-chip",{opacity:0,scale:.5,rotation:6},{opacity:1,scale:1,rotation:3,duration:.35,ease:"back.out(2.4)"},1.7);
+
+tl.fromTo("#s07-h1 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.05);
+tl.fromTo("#s07-h2 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},2.0);
+tl.fromTo("#s07-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.495);
+tl.fromTo("#s07-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.535);
+      tl.set({}, {}, 3.339);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

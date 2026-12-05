@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s09-pulse"><div class="fig">FIG. 08 — <b>COMMENT VISIT</b></div>
+<div class="hl" id="s09-hA">
+  <div class="hs" id="s09-h1">Leads ko site visit banana hai?</div>
+</div>
+<div class="hl" id="s09-hB">
+  <div class="hs">Follow AcrossMedia</div>
+  <div class="hi" id="s09-h4">for more insightful tips.</div>
+</div>
+<div class="stage">
+
+
+<div id="s09-cmt" class="card" style="left:120px;top:690px;width:840px;height:190px">
+  <div class="kick" style="position:absolute;left:40px;top:28px">Comment karo</div>
+  <div style="position:absolute;left:40px;top:84px;width:640px;height:76px;border-radius:38px;background:#F1F3F9;border:1.5px solid rgba(10,10,15,.08)">
+    <span id="s09-ph" style="position:absolute;left:30px;top:16px;font-size:30px;color:#6B7085">Add a comment...</span>
+    <span id="s09-typ" style="position:absolute;left:30px;top:10px;font-weight:800;font-size:40px;letter-spacing:.06em;color:#0A0A0F"></span>
+    <span id="s09-car" style="position:absolute;left:30px;top:16px;width:4px;height:44px;background:#0A0A0F"></span>
+  </div>
+  <div id="s09-send" style="position:absolute;left:700px;top:84px;width:100px;height:76px;border-radius:38px;background:#3D5CFF;color:#fff;display:flex;align-items:center;justify-content:center;font-size:36px">➤</div>
+</div>
+<div id="s09-dm" class="card" style="left:120px;top:910px;width:840px;height:150px">
+  <div style="position:absolute;left:30px;top:36px;width:78px;height:78px;border-radius:50%;background:#0A0A0F;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 400 400" width="54" height="54"><path d="M200 70 L120 330 M200 70 L280 330" stroke="#fff" stroke-width="34" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#3D5CFF" stroke-width="26"/></svg></div>
+  <div style="position:absolute;left:132px;top:34px;font-weight:700;font-size:30px">acrossmedia <span style="font-weight:400;color:#6B7085;font-size:24px">sent you a message</span></div>
+  <div style="position:absolute;left:132px;top:80px;font-size:28px;color:#4a4f60">Ye raha poora 5-step system 👇</div>
+</div>
+<div id="s09-prof" class="card" style="left:170px;top:700px;width:740px;height:400px">
+  <div style="position:absolute;left:300px;top:40px;width:140px;height:140px;border-radius:50%;background:#0A0A0F;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 400 400" width="96" height="96"><path d="M200 70 L120 330 M200 70 L280 330" stroke="#fff" stroke-width="30" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#3D5CFF" stroke-width="24"/></svg></div>
+  <div style="position:absolute;left:0;right:0;top:200px;text-align:center;font-weight:800;font-size:40px">AcrossMedia</div>
+  <div style="position:absolute;left:0;right:0;top:252px;text-align:center;font-size:24px;color:#6B7085">Reach. Resonate. Revolve.</div>
+  <div id="s09-fb" style="position:absolute;left:220px;top:302px;width:300px;height:72px;border-radius:18px;background:#3D5CFF;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:32px"><span id="s09-fl">Follow</span></div>
+</div>
+<div id="s09-cur" style="position:absolute;left:600px;top:1160px;width:70px;height:70px">
+  <svg viewBox="0 0 24 24" width="70" height="70"><path d="M4 2l16 9-7 2-3 7z" fill="#0A0A0F" stroke="#fff" stroke-width="1.4"/></svg>
+</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s09-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s09-cmt",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.15);
+tl.fromTo("#s09-car",{opacity:1},{opacity:0,duration:.01,repeat:7,yoyo:true,repeatDelay:.25},0.4);
+tl.set("#s09-ph",{opacity:0},2.15);
+const w="VISIT"; for(let i=1;i<=w.length;i++){ tl.set("#s09-typ",{textContent:w.slice(0,i)},2.2+i*0.09); }
+tl.set("#s09-typ",{textContent:""},0);
+tl.set("#s09-car",{opacity:0},2.2);
+tl.fromTo("#s09-send",{scale:1},{scale:.85,duration:.08,yoyo:true,repeat:1},2.85);
+tl.fromTo("#s09-dm",{opacity:0,y:40,scale:.9},{opacity:1,y:0,scale:1,duration:.35,ease:"back.out(1.8)"},3.0);
+tl.to(["#s09-cmt","#s09-dm"],{opacity:0,y:-40,duration:.22,ease:"power2.in"},5.05);
+tl.to("#s09-hA",{opacity:0,y:-30,duration:.25,ease:"power2.in"},5.1);
+tl.fromTo("#s09-hB",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},5.3);
+tl.fromTo("#s09-h4",{opacity:0},{opacity:1,duration:.3},6.2);
+tl.fromTo("#s09-prof",{opacity:0,y:60},{opacity:1,y:0,duration:.35,ease:"power3.out"},5.35);
+tl.fromTo("#s09-cur",{opacity:0,x:120,y:120},{opacity:1,x:-110,y:-176,duration:.5,ease:"power3.out"},5.6);
+tl.fromTo("#s09-fb",{scale:1},{scale:.9,duration:.08,yoyo:true,repeat:1},6.15);
+tl.set("#s09-fl",{textContent:"Follow"},0);
+tl.set("#s09-fl",{textContent:"Following ✓"},6.23);
+tl.to("#s09-fb",{background:"#22263a",duration:.01},6.23);
+tl.to("#s09-cur",{opacity:0,duration:.3},7.0);
+
+tl.fromTo("#s09-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.995);
+tl.fromTo("#s09-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.035);
+tl.fromTo("#s09-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},5.065);
+tl.fromTo("#s09-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},7.095);
+      tl.set({}, {}, 8.199);
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>

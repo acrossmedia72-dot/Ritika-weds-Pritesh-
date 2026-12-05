@@ -1,0 +1,62 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .u5{width:70px;height:70px;border-radius:50%;background:#c3c9d8;border:3px solid #fff;box-shadow:0 6px 14px rgba(30,40,90,.12)}
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s05-pulse"><div class="fig">FIG. 04 — STEP <b>02</b> — LEAD FORM</div>
+<div class="hl">
+  <div id="s05-h1" class="hs"><span class="wm"><span class="w">Step</span></span> <span class="wm"><span class="w">2.</span></span> <span class="wm"><span class="w">Budget</span></span> <span class="wm"><span class="w">poochho<span class="stop">.</span></span></span></div>
+  <div id="s05-h2" class="hi"><span class="wm"><span class="w">Timepass</span></span> <span class="wm"><span class="w">wahin</span></span> <span class="wm"><span class="w">filter.</span></span></div>
+</div>
+<div class="stage">
+
+<div class="rail" id="s05-rail"><span class="done">✓</span><span class="on">2</span><span class="">3</span><span class="">4</span><span class="">5</span></div>
+<div class="bignum">02</div>
+<div id="s05-form" class="card" style="left:150px;top:660px;width:560px;height:480px;padding:34px">
+  <div class="kick">Lead form</div>
+  <div class="field">Name <b>Rahul S.</b></div>
+  <div class="field" id="s05-f1">Budget <b id="s05-v1">Select ▾</b></div>
+  <div class="field" id="s05-f2">Timeline <b id="s05-v2">Select ▾</b></div>
+  <div style="margin-top:20px;height:70px;border-radius:16px;background:#3D5CFF;color:#fff;font-weight:700;font-size:28px;display:flex;align-items:center;justify-content:center">Submit</div>
+</div>
+<div id="s05-filter" class="card" style="left:730px;top:700px;width:220px;height:400px">
+  <div class="kick" style="position:absolute;left:24px;top:22px">Leads</div>
+  <div id="s05-us" style="position:absolute;left:24px;right:24px;top:80px;display:flex;flex-wrap:wrap;gap:14px"><span class="u5" id="s05-u0"></span><span class="u5 ok" id="s05-u1"></span><span class="u5" id="s05-u2"></span><span class="u5" id="s05-u3"></span><span class="u5 ok" id="s05-u4"></span><span class="u5" id="s05-u5"></span></div>
+  <div id="s05-out" style="position:absolute;left:0;right:0;bottom:24px;text-align:center;font-weight:800;font-size:24px;color:#FF4D5E">✕ FILTERED</div>
+</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s05-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s05-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},3.6);
+tl.fromTo("#s05-rail span",{scale:1},{scale:1,duration:.01},0);
+tl.fromTo("#s05-rail span:nth-child(2)",{scale:.5},{scale:1,duration:.35,ease:"back.out(3)"},0.15);
+tl.fromTo(".bignum",{opacity:0,x:60},{opacity:1,x:0,duration:.6,ease:"expo.out"},0.15);
+tl.fromTo("#s05-form",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.6);
+tl.fromTo("#s05-filter",{opacity:0,x:60},{opacity:1,x:0,duration:.45,ease:"power3.out"},1.0);
+tl.set("#s05-v1",{textContent:"Select ▾",color:"#6B7085"},0);
+tl.set("#s05-v1",{textContent:"₹80L – 1Cr ✓",color:"#3D5CFF"},1.8);
+tl.fromTo("#s05-f1",{boxShadow:"0 0 0 0px #3D5CFF"},{boxShadow:"0 0 0 3px #3D5CFF",duration:.15,yoyo:true,repeat:1},1.75);
+tl.set("#s05-v2",{textContent:"Select ▾",color:"#6B7085"},0);
+tl.set("#s05-v2",{textContent:"3–6 months ✓",color:"#3D5CFF"},2.45);
+tl.fromTo("#s05-f2",{boxShadow:"0 0 0 0px #3D5CFF"},{boxShadow:"0 0 0 3px #3D5CFF",duration:.15,yoyo:true,repeat:1},2.4);
+tl.fromTo("#s05-us .u5",{opacity:0,scale:0},{opacity:1,scale:1,duration:.22,stagger:.07,ease:"back.out(2.5)"},1.2);
+tl.to("#s05-us .u5:not(.ok)",{y:260,opacity:0,duration:.5,stagger:.06,ease:"power2.in"},4.6);
+tl.to("#s05-us .u5.ok",{background:"#22C55E",duration:.2},4.6);
+tl.fromTo("#s05-out",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.3,ease:"back.out(2)"},4.7);
+
+tl.fromTo("#s05-h1 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.05);
+tl.fromTo("#s05-h2 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},3.6);
+tl.fromTo("#s05-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.565);
+tl.fromTo("#s05-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.605);
+tl.fromTo("#s05-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},4.635);
+      tl.set({}, {}, 5.729);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

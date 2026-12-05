@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .slot{flex:1;height:130px;border-radius:20px;background:#F1F3F9;text-align:center;padding-top:22px;font-size:24px;color:#6B7085;line-height:1.5}
+.slot b{font-size:28px;color:#0A0A0F}
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s08-pulse"><div class="fig">FIG. 07 — STEP <b>05</b> — SITE VISIT</div>
+<div class="hl">
+  <div id="s08-h1" class="hs"><span class="wm"><span class="w">Step</span></span> <span class="wm"><span class="w">5.</span></span> <span class="wm"><span class="w">Weekend</span></span> <span class="wm"><span class="w">slot<span class="stop">.</span></span></span></div>
+  <div id="s08-h2" class="hi"><span class="wm"><span class="w">Ek</span></span> <span class="wm"><span class="w">din</span></span> <span class="wm"><span class="w">pehle</span></span> <span class="wm"><span class="w">reminder.</span></span></div>
+</div>
+<div class="stage">
+
+<div class="rail" id="s08-rail"><span class="done">✓</span><span class="done">✓</span><span class="done">✓</span><span class="done">✓</span><span class="on">5</span></div>
+<div class="bignum">05</div>
+<div id="s08-cal" class="card" style="left:150px;top:660px;width:780px;height:300px;padding:34px">
+  <div class="kick">Book your site visit</div>
+  <div style="display:flex;gap:18px;margin-top:26px">
+    <div class="slot">Sat<br/><b>11:00 AM</b></div><div class="slot" id="s08-pick">Sat<br/><b>4:00 PM</b></div><div class="slot">Sun<br/><b>11:00 AM</b></div><div class="slot">Sun<br/><b>4:00 PM</b></div>
+  </div>
+</div>
+<div id="s08-rem" class="card" style="left:150px;top:990px;width:780px;height:140px;display:flex;align-items:center;gap:22px;padding:0 30px">
+  <div style="width:76px;height:76px;border-radius:20px;background:#3D5CFF;color:#fff;font-size:40px;display:flex;align-items:center;justify-content:center;flex:none">📍</div>
+  <div><div style="font-weight:700;font-size:28px">Reminder · Skyline Residency</div><div style="font-size:26px;color:#4a4f60">Kal aapki site visit hai, 4:00 PM 🙂</div></div>
+</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s08-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s08-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},2.75);
+tl.fromTo("#s08-rail span:nth-child(5)",{scale:.5},{scale:1,duration:.35,ease:"back.out(3)"},0.15);
+tl.fromTo(".bignum",{opacity:0,x:60},{opacity:1,x:0,duration:.6,ease:"expo.out"},0.15);
+tl.fromTo("#s08-cal",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"power3.out"},0.4);
+tl.fromTo("#s08-cal .slot",{opacity:0,y:20},{opacity:1,y:0,duration:.25,stagger:.08,ease:"back.out(2)"},0.7);
+tl.to("#s08-pick",{background:"#3D5CFF",color:"#fff",scale:1.06,duration:.25,ease:"back.out(2)"},1.65);
+tl.to("#s08-pick b",{color:"#fff",duration:.2},1.65);
+tl.fromTo("#s08-rem",{opacity:0,y:50,scale:.9},{opacity:1,y:0,scale:1,duration:.4,ease:"back.out(1.8)"},2.8);
+tl.to("#s08-rail span:nth-child(5)",{background:"#22C55E",borderColor:"#22C55E",duration:.2},3.9);
+
+tl.fromTo("#s08-h1 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},0.05);
+tl.fromTo("#s08-h2 .w",{yPercent:115},{yPercent:0,duration:.55,stagger:.07,ease:"expo.out"},2.75);
+tl.fromTo("#s08-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.225);
+tl.fromTo("#s08-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.265);
+      tl.set({}, {}, 4.299);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

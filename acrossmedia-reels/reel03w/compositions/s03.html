@@ -1,0 +1,32 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s03-pulse">
+<div id="s03-flood" style="position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,#4a66ff 0%,#2c47f0 55%,#1a2fc4 100%)"></div>
+<div id="s03-k" style="position:absolute;left:0;width:1080px;top:330px;text-align:center;font-family:'JetBrains Mono';font-size:28px;letter-spacing:.2em;color:#fff">ACROSSMEDIA SYSTEM</div>
+<div id="s03-n" style="position:absolute;left:0;width:1080px;top:420px;text-align:center;font-weight:800;font-size:520px;line-height:1;letter-spacing:-.06em;color:#fff">5</div>
+<div id="s03-orb" style="position:absolute;left:190px;top:560px;width:700px;height:240px"><svg viewBox="0 0 700 240" width="700" height="240"><ellipse id="s03-el" cx="350" cy="120" rx="330" ry="90" transform="rotate(-10 350 120)" fill="none" stroke="#0A0A0F" stroke-width="22" stroke-dasharray="1700" stroke-dashoffset="1700"/></svg></div>
+<div id="s03-t" style="position:absolute;left:0;width:1080px;top:990px;text-align:center;font-weight:800;font-size:72px;letter-spacing:-.03em;color:#fff;text-transform:uppercase">Step site visit system</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s03-flood",{opacity:0,scale:1.12},{opacity:1,scale:1,duration:.3,ease:"power3.out"},0);
+tl.fromTo("#s03-k",{opacity:0,y:20},{opacity:1,y:0,duration:.3},0.1);
+tl.fromTo("#s03-n",{opacity:0,scale:.3,rotation:-12},{opacity:1,scale:1,rotation:0,duration:.6,ease:"back.out(1.8)"},0.95);
+tl.fromTo("#s03-el",{strokeDashoffset:1700},{strokeDashoffset:0,duration:.8,ease:"power2.inOut"},1.2);
+tl.fromTo("#s03-t",{opacity:0,y:40},{opacity:1,y:0,duration:.45,ease:"expo.out"},1.45);
+tl.fromTo("#s03-n",{y:0},{y:-12,duration:1.2,ease:"sine.inOut"},1.8);
+
+tl.fromTo("#s03-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.335);
+tl.fromTo("#s03-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.375);
+      tl.set({}, {}, 3.019);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

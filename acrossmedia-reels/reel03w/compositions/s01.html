@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s01-pulse"><div class="fig">FIG. 01 — <b>LEADS</b> VS <b>VISITS</b></div>
+<div class="hl">
+  <div id="s01-h1" class="hs"><span class="wm"><span class="w">Leads</span></span> <span class="wm"><span class="w">aa</span></span> <span class="wm"><span class="w">rahe</span></span> <span class="wm"><span class="w">hain..<span class="stop">.</span></span></span></div>
+  <div id="s01-h2" class="hi"><span class="wm"><span class="w">par</span></span> <span class="wm"><span class="w">site</span></span> <span class="wm"><span class="w">visit</span></span> <span style="color:#FF4D5E"><span class="wm"><span class="w">kyun</span></span> <span class="wm"><span class="w">nahi?</span></span></span></div>
+</div>
+<div class="stage">
+
+<div id="s01-card" class="card" style="left:170px;top:640px;width:740px;height:500px">
+  <div class="kick" style="position:absolute;left:40px;top:34px">This month</div>
+  <div style="position:absolute;left:120px;bottom:90px;width:180px;height:330px;display:flex;align-items:flex-end">
+    <div id="s01-b1" style="width:100%;height:100%;border-radius:18px 18px 6px 6px;background:linear-gradient(180deg,#6d86ff,#3D5CFF);transform-origin:50% 100%"></div></div>
+  <div style="position:absolute;left:440px;bottom:90px;width:180px;height:330px;display:flex;align-items:flex-end">
+    <div id="s01-b2" style="width:100%;height:30px;border-radius:12px 12px 6px 6px;background:#FF4D5E"></div></div>
+  <div style="position:absolute;left:120px;bottom:36px;width:180px;text-align:center;font-weight:700;font-size:30px">Leads ↑</div>
+  <div style="position:absolute;left:440px;bottom:36px;width:180px;text-align:center;font-weight:700;font-size:30px">Site visits</div>
+  <div id="s01-q" style="position:absolute;left:480px;top:220px;font-weight:800;font-size:120px;color:#FF4D5E">?</div>
+</div>
+</div>
+</div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      
+tl.fromTo("#s01-h1",{opacity:1,scale:1.04},{scale:1,duration:.5,ease:"power3.out"},0);
+tl.fromTo("#s01-h2",{opacity:1,scale:1.04},{scale:1,duration:.5,ease:"power3.out"},0);
+tl.fromTo("#s01-card",{opacity:1,y:20},{opacity:1,y:0,duration:.5,ease:"power3.out"},0);
+tl.fromTo("#s01-b1",{scaleY:.25},{scaleY:1,duration:1.4,ease:"power2.out"},0.2);
+tl.fromTo("#s01-q",{opacity:0,scale:.3,rotation:-20},{opacity:1,scale:1,rotation:0,duration:.45,ease:"back.out(2.5)"},2.6);
+tl.fromTo("#s01-q",{y:0},{y:-12,duration:.3,yoyo:true,repeat:1,ease:"sine.inOut"},3.05);
+
+tl.fromTo("#s01-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.515);
+tl.fromTo("#s01-pulse",{scale:1},{scale:1.022,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.545);
+      tl.set({}, {}, 3.619);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>
