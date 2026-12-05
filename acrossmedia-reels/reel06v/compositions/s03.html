@@ -1,0 +1,65 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    
+.tile{position:absolute;width:250px;height:300px;border-radius:30px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(150deg,#2b2e38 0%,#6b7286 30%,#e9edf5 48%,#8d95a8 62%,#20232b 100%);box-shadow:0 30px 70px rgba(0,0,0,.6),inset 0 0 0 3px rgba(255,255,255,.2)}
+.tile b{font-family:'Anton';font-size:220px;line-height:1;color:#0A0A0F;text-shadow:0 2px 0 rgba(255,255,255,.4)}
+.tile i{position:absolute;right:-20px;top:-20px;width:84px;height:84px;border-radius:50%;background:#FF4D5E;color:#fff;font-style:normal;font-weight:800;font-size:46px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 30px rgba(255,77,94,.7)}
+.gx{position:absolute;left:60px;top:440px;display:flex;align-items:center;gap:18px}
+.gx .bx{width:120px;height:120px;border-radius:24px;background:#FF4D5E;display:flex;align-items:center;justify-content:center;font-family:'Anton';font-size:90px;color:#fff;box-shadow:0 0 40px rgba(255,77,94,.6)}
+.gx .ok{position:absolute;left:0;top:0;width:120px;height:120px;border-radius:24px;background:#22C55E;display:flex;align-items:center;justify-content:center;font-size:80px;color:#fff;opacity:0;box-shadow:0 0 40px rgba(34,197,94,.7)}
+.gx .lb{font-family:'JetBrains Mono';font-size:26px;letter-spacing:.14em;color:#c9cfdc}
+.fixc{position:absolute;left:150px;width:780px;height:120px;border-radius:24px;background:rgba(34,197,94,.12);border:2px solid #22C55E;display:flex;align-items:center;gap:22px;padding:0 30px;font-weight:700;font-size:38px}
+.fixc span{width:64px;height:64px;border-radius:50%;background:#22C55E;display:flex;align-items:center;justify-content:center;font-size:34px;flex:none}
+.g3{position:relative;flex:1;height:330px;border-radius:18px;overflow:hidden}.g3 img{width:100%;height:100%;object-fit:cover}
+.g3 b{position:absolute;left:0;right:0;bottom:0;padding:12px 0;text-align:center;background:#FF4D5E;font-family:'Anton';font-size:40px;letter-spacing:.02em}
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s03-pulse">
+    
+<div class="vh"><div class="vh1">"Call now" spam</div><div class="vh2" id="s03-h2">Pehle value do</div></div>
+<div class="gx" id="s03-gx"><div style="position:relative"><div class="bx">2</div><div class="ok" id="s03-ok">✓</div></div><div class="lb">GALTI 02 / 03<br/><span style="color:#fff;font-size:30px">Hard selling</span></div></div>
+<div id="s03-row" style="position:absolute;left:150px;top:640px;width:780px;display:flex;gap:14px"><div class="g3"><img src="assets/photos/t2.jpg"/><b>CALL NOW</b></div><div class="g3"><img src="assets/photos/t1.jpg"/><b>CALL NOW</b></div><div class="g3"><img src="assets/photos/t3.jpg"/><b>CALL NOW</b></div></div>
+<div id="s03-fol" class="panel" style="left:150px;top:1010px;width:780px;height:150px;display:flex;align-items:center;gap:26px;padding:0 34px">
+  <div class="mono" style="font-size:24px;color:#9aa1b3">FOLLOWERS</div>
+  <div id="s03-n" style="font-family:'Anton';font-size:90px">12,480</div>
+  <div id="s03-dn" style="font-family:'Anton';font-size:70px;color:#FF4D5E">↓</div></div>
+<div class="fixc" id="s03-f1" style="top:1200px"><span>✓</span>Area guide</div>
+<div class="fixc" id="s03-f2" style="top:1340px"><span>✓</span>Home loan tips</div>
+<div class="fixc" id="s03-f3" style="top:1480px"><span>✓</span>Possession checklist</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s03-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s03-gx",{opacity:0,x:-60},{opacity:1,x:0,duration:.4,ease:"expo.out"},0.1);
+tl.fromTo("#s03-row .g3",{opacity:0,y:60},{opacity:1,y:0,duration:.35,stagger:.15,ease:"expo.out"},0.4);
+tl.fromTo("#s03-row .g3 b",{scaleY:0},{scaleY:1,duration:.2,stagger:.2,ease:"back.out(3)"},2.4);
+tl.to("#s03-row",{x:-12,duration:.05,yoyo:true,repeat:7,ease:"none"},3.3);
+tl.fromTo("#s03-fol",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out"},4.5);
+["12,480","12,102","11,640","11,017","10,390","9,804","9,211"].forEach((v,i)=>tl.set("#s03-n",{textContent:v},6.9+i*0.15));
+tl.set("#s03-n",{textContent:"12,480"},0);
+tl.fromTo("#s03-dn",{opacity:0,y:-20},{opacity:1,y:20,duration:.5,repeat:2,yoyo:true},6.9);
+tl.to(["#s03-row","#s03-fol"],{opacity:0,y:-40,duration:.3,ease:"power2.in"},8.55);
+tl.fromTo("#s03-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},8.6);
+tl.fromTo("#s03-ok",{opacity:0,rotationY:90},{opacity:1,rotationY:0,duration:.4,ease:"back.out(2)"},8.9);
+tl.fromTo("#s03-f1",{opacity:0,x:80},{opacity:1,x:0,y:-560,duration:.4,ease:"back.out(1.6)"},10.0);
+tl.fromTo("#s03-f2",{opacity:0,x:80},{opacity:1,x:0,y:-560,duration:.4,ease:"back.out(1.6)"},10.8);
+tl.fromTo("#s03-f3",{opacity:0,x:80},{opacity:1,x:0,y:-560,duration:.4,ease:"back.out(1.6)"},11.7);
+
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.165);
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.205);
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},5.235);
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},7.265);
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},9.305);
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},11.335);
+      tl.set({}, {}, 13.059);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

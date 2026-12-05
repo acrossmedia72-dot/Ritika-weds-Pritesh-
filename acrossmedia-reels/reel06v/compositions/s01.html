@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    
+.tile{position:absolute;width:250px;height:300px;border-radius:30px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(150deg,#2b2e38 0%,#6b7286 30%,#e9edf5 48%,#8d95a8 62%,#20232b 100%);box-shadow:0 30px 70px rgba(0,0,0,.6),inset 0 0 0 3px rgba(255,255,255,.2)}
+.tile b{font-family:'Anton';font-size:220px;line-height:1;color:#0A0A0F;text-shadow:0 2px 0 rgba(255,255,255,.4)}
+.tile i{position:absolute;right:-20px;top:-20px;width:84px;height:84px;border-radius:50%;background:#FF4D5E;color:#fff;font-style:normal;font-weight:800;font-size:46px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 30px rgba(255,77,94,.7)}
+.gx{position:absolute;left:60px;top:440px;display:flex;align-items:center;gap:18px}
+.gx .bx{width:120px;height:120px;border-radius:24px;background:#FF4D5E;display:flex;align-items:center;justify-content:center;font-family:'Anton';font-size:90px;color:#fff;box-shadow:0 0 40px rgba(255,77,94,.6)}
+.gx .ok{position:absolute;left:0;top:0;width:120px;height:120px;border-radius:24px;background:#22C55E;display:flex;align-items:center;justify-content:center;font-size:80px;color:#fff;opacity:0;box-shadow:0 0 40px rgba(34,197,94,.7)}
+.gx .lb{font-family:'JetBrains Mono';font-size:26px;letter-spacing:.14em;color:#c9cfdc}
+.fixc{position:absolute;left:150px;width:780px;height:120px;border-radius:24px;background:rgba(34,197,94,.12);border:2px solid #22C55E;display:flex;align-items:center;gap:22px;padding:0 30px;font-weight:700;font-size:38px}
+.fixc span{width:64px;height:64px;border-radius:50%;background:#22C55E;display:flex;align-items:center;justify-content:center;font-size:34px;flex:none}
+
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s01-pulse">
+    
+<div class="vh"><div class="vh1">Developers ki</div><div class="vh2" id="s01-h2">3 galtiyan</div></div>
+<div class="tile" id="s01-t1" style="left:60px;top:640px"><b>1</b><i>✕</i></div>
+<div class="tile" id="s01-t2" style="left:415px;top:640px"><b>2</b><i>✕</i></div>
+<div class="tile" id="s01-t3" style="left:770px;top:640px"><b>3</b><i>✕</i></div>
+<div id="s01-tag" class="stampv" style="left:530px;top:1010px;font-size:76px">SABSE MEHENGI</div>
+<div id="s01-pr" style="position:absolute;left:0;width:1080px;top:1180px;text-align:center"><span class="pill">INSTAGRAM <b>· REAL ESTATE</b></span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s01-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s01-h2",{opacity:1},{opacity:1,duration:.01},0);
+["#s01-t1","#s01-t2","#s01-t3"].forEach((s,i)=>tl.fromTo(s,{opacity:1,y:0,rotation:[-6,0,6][i]},{rotation:[-3,0,3][i],duration:1,ease:"expo.out"},0));
+tl.fromTo("#s01-t1 i,#s01-t2 i,#s01-t3 i",{scale:0},{scale:1,duration:.25,stagger:.2,ease:"back.out(3)"},2.45);
+tl.to(["#s01-t1","#s01-t2"],{opacity:.35,scale:.9,duration:.3},4.45);
+tl.to("#s01-t3",{scale:1.18,boxShadow:"0 0 0 8px #FF4D5E, 0 0 80px rgba(255,77,94,.7)",duration:.35,ease:"back.out(2)"},4.45);
+tl.fromTo("#s01-tag",{opacity:0,scale:2.4,rotation:-14},{opacity:1,scale:1,rotation:-6,duration:.26,ease:"power4.in"},5.45);
+tl.fromTo("#s01-pr",{opacity:0,y:20},{opacity:1,y:0,duration:.3},0.6);
+
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.515);
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.545);
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},4.585);
+      tl.set({}, {}, 6.499);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

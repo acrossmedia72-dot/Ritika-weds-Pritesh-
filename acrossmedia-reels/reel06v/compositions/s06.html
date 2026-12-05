@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s06-pulse">
+    
+<div id="s06-logo" style="position:absolute;left:390px;top:170px;width:300px;height:300px"><svg viewBox="0 0 400 400" width="300" height="300"><defs><linearGradient id="chrh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#9aa3b5"/><stop offset=".55" stop-color="#e9edf5"/><stop offset="1" stop-color="#5d6475"/></linearGradient></defs><path d="M200 70 L120 330 M200 70 L280 330" stroke="url(#chrh)" stroke-width="30" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#4D6BFF" stroke-width="22"/></svg></div>
+<div class="mono" style="position:absolute;left:0;width:1080px;top:470px;text-align:center;font-size:28px;color:#c9cfdc">AcrossMedia</div>
+<div id="s06-c" style="position:absolute;left:0;width:1080px;top:600px;text-align:center;font-family:'Anton';font-size:210px;line-height:1;color:#fff">COMMENT</div>
+<div id="s06-k" style="position:absolute;left:230px;width:620px;top:830px;height:220px;background:#4D6BFF;box-shadow:0 0 60px rgba(77,107,255,.6);display:flex;align-items:center;justify-content:center;font-family:'Anton';font-size:170px;color:#fff;letter-spacing:.04em">1 · 2 · 3</div>
+<div id="s06-f" style="position:absolute;left:400px;width:280px;top:1110px;height:66px;border-radius:999px;background:#4D6BFF;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px"><span id="s06-fl">Follow</span></div>
+<div class="mono" id="s06-sub" style="position:absolute;left:0;width:1080px;top:1210px;text-align:center;font-size:24px;color:#c9cfdc">— Fix DM mein milega</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s06-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s06-logo",{opacity:0,scale:.5,rotation:-25},{opacity:1,scale:1,rotation:0,duration:.6,ease:"back.out(1.6)"},0.05);
+tl.fromTo("#s06-c",{opacity:0,y:60,scale:1.1},{opacity:1,y:0,scale:1,duration:.4,ease:"expo.out"},0.15);
+tl.fromTo("#s06-k",{opacity:0,scaleX:0},{opacity:1,scaleX:1,duration:.35,ease:"expo.out"},0.35);
+tl.fromTo("#s06-f",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.35,ease:"back.out(2.4)"},0.25);
+tl.set("#s06-fl",{textContent:"Follow"},0);
+tl.set("#s06-fl",{textContent:"Following ✓"},0.75);
+tl.fromTo("#s06-f",{scale:1},{scale:.9,duration:.08,yoyo:true,repeat:1},0.67);
+tl.fromTo("#s06-sub",{opacity:0},{opacity:1,duration:.3},1.0);
+tl.to("#s06-logo",{rotation:8,duration:2,ease:"sine.inOut"},1.0);
+
+      tl.fromTo("#s06-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.285);
+      tl.fromTo("#s06-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.315);
+      tl.fromTo("#s06-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},4.355);
+      tl.set({}, {}, 6.319);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>
