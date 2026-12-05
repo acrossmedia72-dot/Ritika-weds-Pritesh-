@@ -81,7 +81,7 @@ html=r"""
 <div class="vh"><div class="vh1" id="s03-h1">Ad perfect hai</div><div class="vh2" id="s03-h2">Par click ke baad?</div></div>
 <div id="s03-ad" class="panel" style="left:220px;top:520px;width:640px;height:820px;overflow:hidden">
   <div style="height:86px;display:flex;align-items:center;gap:16px;padding:0 26px"><span style="width:50px;height:50px;border-radius:50%;background:#2a2d38"></span><b style="font-size:26px">skyline.residency</b><i style="font-style:normal;font-size:20px;color:#8a90a3;margin-left:auto">Sponsored</i></div>
-  <img src="assets/photos/p1.jpg" style="display:block;width:640px;height:520px;object-fit:cover"/>
+  <img src="assets/photos/t2.jpg" style="display:block;width:640px;height:520px;object-fit:cover;object-position:50% 30%"/>
   <div style="padding:22px 26px;display:flex;align-items:center;justify-content:space-between">
     <div><div style="font-weight:700;font-size:28px">2 & 3 BHK · Launch offer</div><div style="font-size:22px;color:#8a90a3">skylineresidency.in</div></div>
     <div id="s03-btn" style="padding:16px 28px;border-radius:14px;background:#4D6BFF;font-weight:700;font-size:26px">Learn more</div></div>
@@ -174,7 +174,7 @@ html=r"""
     <div style="position:absolute;left:0;right:0;top:350px"><div class="sk" style="width:60%"></div><div class="sk"></div><div class="sk" style="width:80%"></div>
       <div class="sk" style="height:120px"></div><div class="sk" style="width:70%"></div><div class="sk" style="height:60px;background:#dfe4f7"></div></div>
     <div id="s06-strip" style="position:absolute;left:0;top:0;width:488px">
-      <div class="lp" id="s06-a" style="height:330px;position:relative;overflow:hidden"><img src="assets/photos/p1.jpg" style="width:100%;height:100%;object-fit:cover"/>
+      <div class="lp" id="s06-a" style="height:330px;position:relative;overflow:hidden"><img src="assets/photos/t1.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 35%"/>
         <div style="position:absolute;left:0;right:0;bottom:0;padding:18px 22px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.8));color:#fff"><div style="font-weight:800;font-size:30px">Skyline Residency</div><div style="font-size:18px;opacity:.85">2 & 3 BHK · Baner, Pune</div></div>
         <div id="s06-sp" style="position:absolute;right:16px;top:60px;padding:6px 14px;border-radius:999px;background:#22C55E;color:#fff;font-weight:800;font-size:20px">⚡ 1.2s</div></div>
       <div class="lp" id="s06-b" style="padding:18px 22px;background:#f6f7fb"><div class="lk">Highlights</div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"><span class="lc">🏊 Pool</span><span class="lc">🏋 Gym</span><span class="lc">🚇 Metro 5 min</span><span class="lc">🌳 Garden</span></div></div>

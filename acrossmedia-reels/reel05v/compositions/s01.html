@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s01-pulse">
+    
+<div class="vh"><div class="vh1">50 ghar design</div><div class="vh2" id="s01-h2">Sirf <span class="red2">final photo?</span></div></div>
+<div id="s01-card" class="panel" style="left:140px;top:520px;width:440px;height:600px;overflow:hidden;transform-origin:50% 50%">
+  <img src="assets/photos/l1.jpg" style="width:100%;height:100%;object-fit:cover"/>
+  <div style="position:absolute;left:18px;top:18px;padding:6px 14px;border-radius:8px;background:rgba(0,0,0,.6);font-family:'JetBrains Mono';font-size:18px;letter-spacing:.12em">FINAL PHOTO</div>
+</div>
+<div id="s01-n" style="position:absolute;left:600px;top:520px;width:420px;text-align:center">
+  <div class="big" style="font-size:300px" id="s01-c">0</div>
+  <div class="mono" style="font-size:24px;color:#c9cfdc;margin-top:-10px">Homes designed</div></div>
+<div id="s01-pills" style="position:absolute;left:600px;top:1010px;width:420px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px">
+  <span class="pill">SITE <b>✓</b></span><span class="pill">DESIGN <b>✓</b></span><span class="pill">CONTENT <b style="color:#FF4D5E">✕</b></span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s01-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s01-h2",{opacity:1},{opacity:1,duration:.01},0);
+tl.fromTo("#s01-card",{opacity:1,rotation:-6,scale:.96},{rotation:-3,scale:1,duration:1.2,ease:"expo.out"},0);
+for(let i=0;i<=25;i++){ tl.set("#s01-c",{textContent:String(i*2)},0.15+i*0.05); }
+tl.set("#s01-c",{textContent:"0"},0);
+tl.fromTo("#s01-pills .pill",{opacity:0,y:20},{opacity:1,y:0,duration:.3,stagger:.25,ease:"back.out(2)"},1.6);
+tl.fromTo("#s01-card",{boxShadow:"0 0 0 0px #FF4D5E"},{boxShadow:"0 0 0 8px #FF4D5E",duration:.2,yoyo:true,repeat:3},4.1);
+
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.515);
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.545);
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},4.585);
+      tl.set({}, {}, 5.399);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

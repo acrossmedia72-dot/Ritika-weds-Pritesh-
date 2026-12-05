@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    .ct{height:72px;border-radius:12px;background:rgba(255,255,255,.06)}
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s07-pulse">
+    
+<div class="vh"><div class="vh1" id="s07-h1">1 project =</div><div class="vh2" id="s07-h2">30 din content</div></div>
+<div id="s07-cal" class="panel" style="left:150px;top:540px;width:780px;height:560px;padding:34px">
+  <div class="mono" style="font-size:22px;color:#9DB0FF">Content calendar · 30 days</div>
+  <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:22px"><div class="ct" id="s07-t0"></div><div class="ct" id="s07-t1"></div><div class="ct" id="s07-t2"></div><div class="ct" id="s07-t3"></div><div class="ct" id="s07-t4"></div><div class="ct" id="s07-t5"></div><div class="ct" id="s07-t6"></div><div class="ct" id="s07-t7"></div><div class="ct" id="s07-t8"></div><div class="ct" id="s07-t9"></div><div class="ct" id="s07-t10"></div><div class="ct" id="s07-t11"></div><div class="ct" id="s07-t12"></div><div class="ct" id="s07-t13"></div><div class="ct" id="s07-t14"></div><div class="ct" id="s07-t15"></div><div class="ct" id="s07-t16"></div><div class="ct" id="s07-t17"></div><div class="ct" id="s07-t18"></div><div class="ct" id="s07-t19"></div><div class="ct" id="s07-t20"></div><div class="ct" id="s07-t21"></div><div class="ct" id="s07-t22"></div><div class="ct" id="s07-t23"></div><div class="ct" id="s07-t24"></div><div class="ct" id="s07-t25"></div><div class="ct" id="s07-t26"></div><div class="ct" id="s07-t27"></div><div class="ct" id="s07-t28"></div><div class="ct" id="s07-t29"></div></div></div>
+<div id="s07-s" class="pill" style="position:absolute;left:180px;top:1160px;font-size:34px;padding:16px 30px;background:#4D6BFF;color:#fff">STYLE <b style="color:#fff">✓</b></div>
+<div id="s07-d" class="pill" style="position:absolute;left:600px;top:1160px;font-size:34px;padding:16px 30px;border-color:#FF4D5E;color:#FF4D5E;text-decoration:line-through">DISCOUNT</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s07-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.3);
+tl.fromTo("#s07-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},1.85);
+tl.fromTo("#s07-cal",{opacity:0,y:70},{opacity:1,y:0,duration:.45,ease:"expo.out"},0.1);
+tl.to("#s07-cal .ct",{background:"#4D6BFF",boxShadow:"0 0 18px rgba(77,107,255,.6)",duration:.12,stagger:.045,ease:"power1.out"},1.9);
+tl.fromTo("#s07-s",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.35,ease:"back.out(2.4)"},4.35);
+tl.fromTo("#s07-d",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.35,ease:"back.out(2.4)"},5.85);
+
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.445);
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.485);
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},4.515);
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},6.545);
+      tl.set({}, {}, 7.029);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

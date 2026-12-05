@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s08-pulse">
+    
+<div id="s08-logo" style="position:absolute;left:390px;top:170px;width:300px;height:300px"><svg viewBox="0 0 400 400" width="300" height="300"><defs><linearGradient id="chrg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#9aa3b5"/><stop offset=".55" stop-color="#e9edf5"/><stop offset="1" stop-color="#5d6475"/></linearGradient></defs><path d="M200 70 L120 330 M200 70 L280 330" stroke="url(#chrg)" stroke-width="30" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#4D6BFF" stroke-width="22"/></svg></div>
+<div class="mono" style="position:absolute;left:0;width:1080px;top:470px;text-align:center;font-size:28px;color:#c9cfdc">AcrossMedia</div>
+<div id="s08-c" style="position:absolute;left:0;width:1080px;top:600px;text-align:center;font-family:'Anton';font-size:210px;line-height:1;color:#fff">COMMENT</div>
+<div id="s08-k" style="position:absolute;left:230px;width:620px;top:830px;height:220px;background:#4D6BFF;box-shadow:0 0 60px rgba(77,107,255,.6);display:flex;align-items:center;justify-content:center;font-family:'Anton';font-size:190px;color:#fff">DESIGN</div>
+<div id="s08-in" style="position:absolute;left:190px;width:700px;top:1110px;height:84px;border-radius:42px;border:2px solid #4D6BFF;background:rgba(255,255,255,.04)">
+  <span id="s08-typ" style="position:absolute;left:34px;top:20px;font-weight:700;font-size:32px;color:#fff"></span>
+  <span id="s08-ph" style="position:absolute;left:34px;top:22px;font-size:30px;color:#8a90a3">Add a comment...</span>
+  <span style="position:absolute;right:10px;top:10px;width:64px;height:64px;border-radius:50%;background:#4D6BFF;display:flex;align-items:center;justify-content:center;font-size:28px">➤</span></div>
+<div id="s08-f" style="position:absolute;left:400px;width:280px;top:1230px;height:66px;border-radius:999px;background:#4D6BFF;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px"><span id="s08-fl">Follow</span></div>
+<div class="mono" id="s08-sub" style="position:absolute;left:0;width:1080px;top:1330px;text-align:center;font-size:24px;color:#c9cfdc">— Free page audit DM mein</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s08-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s08-logo",{opacity:0,scale:.5,rotation:-25},{opacity:1,scale:1,rotation:0,duration:.6,ease:"back.out(1.6)"},0.05);
+tl.fromTo("#s08-c",{opacity:0,y:60,scale:1.1},{opacity:1,y:0,scale:1,duration:.4,ease:"expo.out"},2.0);
+tl.fromTo("#s08-k",{opacity:0,scaleX:0},{opacity:1,scaleX:1,duration:.35,ease:"expo.out"},2.6);
+tl.fromTo("#s08-in",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},2.3);
+tl.set("#s08-ph",{opacity:0},2.65);
+const w="DESIGN"; for(let i=1;i<=w.length;i++){ tl.set("#s08-typ",{textContent:w.slice(0,i)},2.65+i*0.08); }
+tl.set("#s08-typ",{textContent:""},0);
+tl.fromTo("#s08-sub",{opacity:0},{opacity:1,duration:.3},0.8);
+tl.fromTo("#s08-f",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.35,ease:"back.out(2.4)"},3.5);
+tl.set("#s08-fl",{textContent:"Follow"},0);
+tl.set("#s08-fl",{textContent:"Following ✓"},4.1);
+tl.fromTo("#s08-f",{scale:1},{scale:.9,duration:.08,yoyo:true,repeat:1},4.02);
+tl.to("#s08-logo",{rotation:8,duration:2,ease:"sine.inOut"},1.0);
+
+      tl.fromTo("#s08-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.555);
+      tl.fromTo("#s08-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.585);
+      tl.fromTo("#s08-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},5.625);
+      tl.set({}, {}, 9.819);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

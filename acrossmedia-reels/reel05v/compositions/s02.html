@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    .pr{display:flex;align-items:center;gap:20px;margin-top:22px}
+.pb{flex:1;height:96px;border-radius:16px;background:rgba(255,255,255,.06);display:flex;align-items:center;padding-left:24px;font-weight:700;font-size:32px}
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s02-pulse">
+    
+<div class="vh"><div class="vh1" id="s02-h1">Kaam site pe</div><div class="vh2" id="s02-h2"><span class="red2">Content ka time nahi</span></div></div>
+<div id="s02-p" class="panel" style="left:150px;top:520px;width:780px;height:720px;padding:40px">
+  <div class="mono" style="font-size:22px;color:#9DB0FF">Designer's day</div>
+  <div style="margin-top:20px"><div class="pr" id="s02-r0"><span class="mono" style="font-size:22px;color:#9aa1b3;width:110px">09:00</span><span class="pb" style="border-left:6px solid #4D6BFF">Site visit — Baner</span></div><div class="pr" id="s02-r1"><span class="mono" style="font-size:22px;color:#9aa1b3;width:110px">12:00</span><span class="pb" style="border-left:6px solid #4D6BFF">Vendor meeting</span></div><div class="pr" id="s02-r2"><span class="mono" style="font-size:22px;color:#9aa1b3;width:110px">14:00</span><span class="pb" style="border-left:6px solid #4D6BFF">Client call</span></div><div class="pr" id="s02-r3"><span class="mono" style="font-size:22px;color:#9aa1b3;width:110px">16:00</span><span class="pb" style="border-left:6px solid #4D6BFF">Site visit — Wakad</span></div><div class="pr" id="s02-r4"><span class="mono" style="font-size:22px;color:#9aa1b3;width:110px">19:00</span><span class="pb" style="border-left:6px solid #FF4D5E">Content shoot</span></div></div>
+</div>
+<div id="s02-x" class="stampv" style="left:560px;top:1060px;font-size:72px">✕ SKIPPED</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s02-h1",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},0.05);
+tl.fromTo("#s02-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},4.3);
+tl.fromTo("#s02-p",{opacity:0,y:80},{opacity:1,y:0,duration:.5,ease:"expo.out"},0.1);
+tl.fromTo(".pr",{opacity:0,x:-60},{opacity:1,x:0,duration:.3,stagger:.45,ease:"power3.out"},0.6);
+tl.to("#s02-r4 .pb",{opacity:.4,textDecoration:"line-through",duration:.2},4.4);
+tl.fromTo("#s02-x",{opacity:0,scale:2.4,rotation:-14},{opacity:1,scale:1,rotation:-6,duration:.26,ease:"power4.in"},4.5);
+
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.215);
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.255);
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},5.285);
+      tl.set({}, {}, 5.899);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s05-pulse">
+    
+<div id="s05-k" class="mono" style="position:absolute;left:0;width:1080px;top:300px;text-align:center;font-size:30px;color:#fff">Ab socho...</div>
+<div id="s05-logo" style="position:absolute;left:340px;top:440px;width:400px;height:400px"><svg viewBox="0 0 400 400" width="400" height="400"><defs><linearGradient id="chrf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#9aa3b5"/><stop offset=".55" stop-color="#e9edf5"/><stop offset="1" stop-color="#5d6475"/></linearGradient></defs><path d="M200 70 L120 330 M200 70 L280 330" stroke="url(#chrf)" stroke-width="30" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#0A0A0F" stroke-width="22"/></svg></div>
+<div id="s05-w" style="position:absolute;left:0;width:1080px;top:870px;text-align:center;font-family:'Anton';font-size:150px;line-height:1;color:#fff">ACROSSMEDIA</div>
+<div id="s05-q" style="position:absolute;left:0;width:1080px;top:1040px;text-align:center;font-family:'Anton';font-size:84px;line-height:1;color:#0A0A0F">AAPKA PAGE HANDLE KARE?</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s05-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s05-k",{opacity:0,y:20},{opacity:1,y:0,duration:.3},0.1);
+tl.fromTo("#s05-logo",{opacity:0,scale:.4,rotation:-25},{opacity:1,scale:1,rotation:0,duration:.6,ease:"back.out(1.7)"},0.6);
+tl.fromTo("#s05-w",{opacity:0,y:60,scale:1.15},{opacity:1,y:0,scale:1,duration:.45,ease:"expo.out"},1.4);
+tl.fromTo("#s05-q",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out"},2.2);
+tl.to("#s05-logo",{y:-14,rotation:6,duration:1.6,ease:"sine.inOut"},1.8);
+
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.335);
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.365);
+      tl.set({}, {}, 3.659);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

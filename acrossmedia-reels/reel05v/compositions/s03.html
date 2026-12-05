@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    .mo{flex:1;text-align:center}.mo .mf{height:40px;border-radius:10px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
+.mo .mf::after{content:"";position:absolute;inset:0;background:#4D6BFF;transform:scaleX(var(--f,0));transform-origin:0 50%}
+.mo span{display:block;margin-top:10px;font-family:'JetBrains Mono';font-size:20px;color:#9aa1b3}
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s03-pulse">
+    
+<div class="vh"><div class="vh1">6 mahine project</div><div class="vh2" id="s03-h2"><span class="red2">Page chup.</span></div></div>
+<div id="s03-bar" class="panel" style="left:110px;top:540px;width:860px;height:300px;padding:40px">
+  <div class="mono" style="font-size:22px;color:#9DB0FF">Project timeline</div>
+  <div style="display:flex;gap:12px;margin-top:30px"><div class="mo" id="s03-m0"><div class="mf"></div><span>M1</span></div><div class="mo" id="s03-m1"><div class="mf"></div><span>M2</span></div><div class="mo" id="s03-m2"><div class="mf"></div><span>M3</span></div><div class="mo" id="s03-m3"><div class="mf"></div><span>M4</span></div><div class="mo" id="s03-m4"><div class="mf"></div><span>M5</span></div><div class="mo" id="s03-m5"><div class="mf"></div><span>M6</span></div></div></div>
+<div id="s03-ig" class="panel" style="left:230px;top:900px;width:620px;height:300px;padding:34px;display:flex;align-items:center;gap:30px">
+  <div style="width:130px;height:130px;border-radius:50%;border:4px solid #3a3d4a;display:flex;align-items:center;justify-content:center;font-size:60px;opacity:.6">👻</div>
+  <div><div style="font-weight:700;font-size:32px">studio.design</div><div class="mono" style="font-size:22px;color:#FF4D5E;margin-top:10px">Last post · <span id="s03-d">30</span> days ago</div></div></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s03-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s03-bar",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"expo.out"},0.05);
+for(let i=0;i<6;i++){ tl.fromTo("#s03-m"+i+" .mf",{"--f":0},{"--f":1,duration:.32,ease:"none"},0.5+i*0.3); }
+tl.fromTo("#s03-ig",{opacity:0,y:60},{opacity:1,y:0,duration:.45,ease:"expo.out"},1.6);
+[30,60,90,120,150,180].forEach((v,i)=>tl.set("#s03-d",{textContent:String(v)},1.9+i*0.25));
+tl.set("#s03-d",{textContent:"30"},0);
+tl.fromTo("#s03-h2",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power3.out"},3.4);
+
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.415);
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.455);
+      tl.set({}, {}, 4.159);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>
