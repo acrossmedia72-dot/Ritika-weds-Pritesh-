@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 960px; }
+    .tt{height:12px;border-radius:6px;background:#c9ccd6;margin-bottom:10px;width:100%}
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s04-pulse">
+    
+<div class="vh"><div class="vh1">Slow website</div><div class="vh2"><span class="red2">Form khulta hi nahi</span></div></div>
+<div id="s04-ph" class="phone" style="left:280px;top:480px;transform-origin:50% 0">
+  <div class="notch"></div>
+  <div class="scr" style="background:#e9eaee">
+    <div id="s04-spin" style="position:absolute;left:200px;top:180px;width:90px;height:90px;border-radius:50%;border:10px solid #c9ccd6;border-top-color:#6b7286"></div>
+    <div style="position:absolute;left:30px;right:30px;top:330px">
+      <div class="tt"></div><div class="tt" style="width:80%"></div><div class="tt" style="width:90%"></div><div class="tt" style="width:60%"></div>
+      <div class="tt"></div><div class="tt" style="width:75%"></div></div>
+    <div id="s04-form" style="position:absolute;left:40px;width:560px;top:560px;height:300px;border-radius:18px;background:#fff;border:2px solid #FF4D5E;padding:24px">
+      <div style="height:54px;border-radius:10px;background:#eef0f4;margin-bottom:16px"></div><div style="height:54px;border-radius:10px;background:#eef0f4;margin-bottom:16px"></div>
+      <div style="height:60px;border-radius:12px;background:#b9bfcc"></div></div>
+  </div>
+</div>
+<div id="s04-c1" class="stampv" style="left:60px;top:640px;font-size:64px">✕ SLOW</div>
+<div id="s04-c2" class="stampv" style="left:640px;top:880px;font-size:64px">✕ TINY TEXT</div>
+<div id="s04-c3" class="stampv" style="left:120px;top:1230px;font-size:64px">✕ FORM BROKEN</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-pulse",{scale:1.06},{scale:1,duration:.35,ease:"expo.out"},0);
+      
+tl.fromTo("#s04-ph",{opacity:0,y:120,rotation:4},{opacity:1,y:0,rotation:0,duration:.55,ease:"expo.out"},0.0);
+tl.fromTo("#s04-spin",{rotation:0},{rotation:1440,duration:5,ease:"none"},0);
+tl.fromTo("#s04-c1",{opacity:0,scale:2.2,rotation:-12},{opacity:1,scale:1,rotation:-5,duration:.24,ease:"power4.in"},0.33);
+tl.fromTo("#s04-c2",{opacity:0,scale:2.2,rotation:12},{opacity:1,scale:1,rotation:4,duration:.24,ease:"power4.in"},1.33);
+tl.fromTo("#s04-c3",{opacity:0,scale:2.2,rotation:-10},{opacity:1,scale:1,rotation:-4,duration:.24,ease:"power4.in"},2.6);
+tl.to("#s04-form",{x:220,duration:.4,ease:"power2.in"},3.2);
+tl.to("#s04-ph",{x:-10,duration:.05,yoyo:true,repeat:5,ease:"none"},4.45);
+
+      tl.fromTo("#s04-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.165);
+      tl.fromTo("#s04-pulse",{scale:1},{scale:1.025,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.205);
+      tl.set({}, {}, 5.199);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>
