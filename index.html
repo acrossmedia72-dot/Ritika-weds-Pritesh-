@@ -381,6 +381,8 @@ body.hi .tap,body.hi .scroll-cue{font-size:1rem}body.hi label{font-size:.95rem}
 #palace .scroll-cue em{background:rgba(255,251,246,.85);padding:4px 14px;border-radius:20px}
 #palace .scroll-cue span{background:linear-gradient(var(--rose),transparent)}
 
+.palace-info{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:16px;background:rgba(255,251,246,.9);border:1px solid rgba(201,162,74,.55);box-shadow:0 8px 22px rgba(90,40,20,.18);backdrop-filter:blur(3px)}
+#palace .palace-info .hero-date{margin-top:0;font-size:.95rem;letter-spacing:.22em;text-shadow:none}
 .palace-venue{font-style:italic;color:var(--ink);margin-top:6px;font-size:1.05rem;text-shadow:0 1px 8px #fffbf6}
 /* chapter cards */
 .chap{max-width:420px;margin:0 auto 30px;background:#fffbf5;border:1px solid rgba(201,162,74,.38);border-radius:26px;padding:12px 12px 26px;box-shadow:0 16px 36px rgba(110,40,30,.13);position:relative;z-index:2;overflow:hidden}
@@ -464,7 +466,7 @@ body.hi .chap-row .tm{white-space:normal}
         <svg class="ganesh-ico rv" viewBox="0 0 64 72" fill="none" stroke="#ecd59a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-label="Jain symbol"><circle cx="32" cy="4" r="2" fill="#ecd59a" stroke="none"/><path d="M22 10 q10 8 20 0"/><circle cx="24" cy="18" r="1.8" fill="#ecd59a" stroke="none"/><circle cx="32" cy="16.5" r="1.8" fill="#ecd59a" stroke="none"/><circle cx="40" cy="18" r="1.8" fill="#ecd59a" stroke="none"/><path d="M32 23 v12 M26 29 h12 M32 23 h6 M38 29 v6 M32 35 h-6 M26 29 v-6"/><path d="M23 70 V50 q0-3 2-3 t2 3 V45 q0-3 2-3 t2 3 v-1 q0-3 2-3 t2 3 v1 q0-3 2-3 t2 3 v4 q0-3 2-3 t2 3 v14 q0 9 -9 9 z"/><circle cx="32" cy="59" r="4.5"/><path d="M32 54.5 v9 M27.5 59 h9"/></svg>
         <div class="ganesh hindi rv">॥ श्री 1008 आदिनाथाय नमः ॥</div>
         <div class="rv d1"><div class="shubh hindi gold-text">शुभ विवाह</div></div>
-        <div class="rv d2"><div class="hero-names gold-text" id="heroNames" data-i18n="heroNames">Ritika<span class="amp">with</span>Pritesh</div></div>
+        <div class="rv d2"><div class="hero-names gold-text" id="heroNames" data-i18n="heroNames">Ritika<span class="amp">weds</span>Pritesh</div></div>
         <div class="hero-date rv d3">10 · 02 · 2027<small data-i18n="wed">Wednesday</small></div>
       </div>
     </div>
@@ -477,9 +479,11 @@ body.hi .chap-row .tm{white-space:normal}
     <div class="hero-haze"></div>
     <div class="hero-in">
       <div class="hero-kicker caps rv" data-i18n="theWedding">The wedding of</div>
-      <div class="rv d1"><div class="hero-names" data-i18n="heroNames">Ritika<span class="amp">with</span>Pritesh</div></div>
-      <div class="hero-date rv d2" data-i18n="bothDays">9 &amp; 10 February 2027</div>
-      <div class="palace-venue rv d3" data-i18n="palaceVenue">Harmony Garden · Banswara, Rajasthan</div>
+      <div class="rv d1"><div class="hero-names" data-i18n="heroNames">Ritika<span class="amp">weds</span>Pritesh</div></div>
+      <div class="palace-info rv d2">
+        <div class="hero-date" data-i18n="bothDays">9 &amp; 10 February 2027</div>
+        <div class="palace-venue" data-i18n="palaceVenue">Harmony Garden · Banswara, Rajasthan</div>
+      </div>
     </div>
   </section>
 
@@ -488,7 +492,7 @@ body.hi .chap-row .tm{white-space:normal}
     <div class="edge top"></div>
     <div class="toran" data-toran></div>
     <div class="mantra hindi rv">॥ श्री 1008 आदिनाथाय नमः ॥</div>
-    <div class="navkar rv" data-i18n="navkar">Namo Arihantanam<br>Namo Siddhanam<br>Namo Ayariyanam<br>Namo Uvajjhayanam<br>Namo Loe Savva Sahunam ॥</div>
+    <div class="navkar rv" data-i18n="navkar">Namo Arihantanam<br>Namo Siddhanam<br>Namo Ayariyanam<br>Namo Uvajjhayanam<br>Namo Loe Savva Sahunam <span class="hindi" style="font-style:normal">॥</span></div>
     <div class="kuldevi rv" data-i18n="kuldevi">॥ Shri Kuldevi / Kuldevta Prasanna ॥</div>
     <div class="values rv"><span data-i18n="v1">Live Pure</span><span data-i18n="v2">Be Kind</span><span data-i18n="v3">Be Non-Violent</span></div>
     <svg class="divider rv" data-divider></svg>
@@ -496,12 +500,12 @@ body.hi .chap-row .tm{white-space:normal}
     <div class="gp rv">
       <div data-i18n="gp1">Shri Shridhar Khasgiwala &amp; Shrimati Sumangala Khasgiwala</div>
       <div class="and" data-i18n="and">and</div>
-      <div data-i18n="gp2">Shri Chindu Ghanvat &amp; Shrimati Savitri Bai Ghanvat</div>
+      <div data-i18n="gp2">Shri Chindu Ghanvat &amp; Shrimati Savitra Bai Ghanvat</div>
     </div>
     <svg class="divider rv" data-divider></svg>
     <p class="parents rv" data-i18n="parents"><b>Shri Rajiv Khasgiwala &amp; Shrimati Ranjana Khasgiwala</b><br>cordially invite you to celebrate the wedding<br>of their beloved daughter</p>
     <div class="big-name rv" data-i18n="bride">Ritika</div>
-    <div class="with rv" data-i18n="with">with</div>
+    <div class="with rv" data-i18n="with">weds</div>
     <div class="big-name rv" style="margin-top:0" data-i18n="groom">Pritesh</div>
     <div class="son rv" data-i18n="son"><small>Son of</small>Shri Santosh Ghanvat &amp; Shrimati Shilpa Ghanvat</div>
     <p class="quote rv" data-i18n="quote">Two souls, one beautiful journey…<br>We would be honoured by your presence and blessings on this auspicious occasion.</p>
@@ -649,7 +653,7 @@ const CONFIG = {
   venueShort: "Harmony Garden, Banswara", venueShort_hi: "हार्मनी गार्डन, बांसवाड़ा",
   // Illustrated chapter cards (one per part of the celebration)
   chapters: [
-    { art:"rituals",
+    { img:"assets/family.webp", pos:"50% 40%", ratio:"3/2.2",
       label:"Chapter I · Auspicious Beginnings", label_hi:"अध्याय I · शुभ आरंभ",
       title:"Blessings & Beginnings", title_hi:"आशीर्वाद एवं शुभारंभ",
       sub:"Vanak · Mandap · Mamera", sub_hi:"वनक · मंडप · मामेरा",
@@ -767,7 +771,7 @@ $$("[data-ph]").forEach(el => { EN_PH[el.dataset.ph] = el.placeholder; });
 function renderSchedule() {
   $("#chapters").innerHTML = CONFIG.chapters.map((c, i) => `
     <article class="chap rv">
-      <div class="chap-art">${c.img ? `<img src="${c.img}" alt="" loading="lazy" style="object-position:${c.pos || "50% 50%"}">` : ART[c.art]()}</div>
+      <div class="chap-art"${c.ratio ? ` style="aspect-ratio:${c.ratio}"` : ""}>${c.img ? `<img src="${c.img}" alt="" loading="lazy" style="object-position:${c.pos || "50% 50%"}">` : ART[c.art]()}</div>
       <div class="chap-label">${esc(L(c,"label"))}</div>
       <h3 class="chap-title">${esc(L(c,"title"))}</h3>
       <div class="chap-sub">${esc(L(c,"sub"))}</div>
