@@ -254,7 +254,11 @@ p.lead{color:var(--muted);font-size:1.08rem;max-width:380px;margin:0 auto}
 .sw span{font-size:.95rem;color:var(--muted)}
 
 /* RSVP */
-#rsvp{padding-bottom:40px}
+#rsvp{padding-bottom:60px}
+.rsvp-card{max-width:420px;margin:44px auto 0;text-align:left;background:#fffbf5;border:1px solid rgba(201,162,74,.5);border-radius:22px;padding:8px 22px 24px;box-shadow:0 14px 32px rgba(110,40,30,.1);position:relative}
+.rsvp-card .rsvp-mini{width:70px;height:70px;margin:-44px auto 0;display:block}
+.rsvp-card .rsvp-mini svg{width:100%;height:100%;filter:drop-shadow(0 6px 10px rgba(90,15,28,.3))}
+.rsvp-card .btn{width:100%;justify-content:center;margin-top:24px;padding:14px}
 .rsvp-seal{width:130px;height:130px;margin:20px auto 6px;cursor:pointer;display:block;background:none;border:0;transition:transform .3s}
 .rsvp-seal:hover{transform:scale(1.06) rotate(-4deg)}
 .rsvp-seal svg{width:100%;height:100%;filter:drop-shadow(0 10px 14px rgba(90,15,28,.35))}
@@ -356,27 +360,28 @@ body.hi .tap,body.hi .scroll-cue{font-size:1rem}body.hi label{font-size:.95rem}
 #wMore{margin-top:18px;position:relative;z-index:2}
 @keyframes wishIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
-/* hero (palace illustration) */
-#hero{min-height:100svh;padding:0;display:block;background:#dbe8f4;color:var(--rose)}
+/* page 2: palace illustration */
+#palace{min-height:100svh;padding:0;display:block;background:#dbe8f4;color:var(--rose)}
 .hero-bg{position:absolute;inset:0;background:url(assets/hero.webp) 50% 100%/cover no-repeat;transform-origin:50% 75%}
-body.opened .hero-bg{animation:kenburns 10s cubic-bezier(.2,.7,.2,1) both}
+#palace.in .hero-bg{animation:kenburns 10s cubic-bezier(.2,.7,.2,1) both}
 @keyframes kenburns{from{transform:scale(1.16)}to{transform:none}}
 .hero-haze{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,251,246,0) 4%,rgba(255,251,246,.82) 20%,rgba(255,251,246,.72) 44%,rgba(255,251,246,0) 64%)}
-.hero-in{position:relative;z-index:2;padding:max(14svh,100px) 24px 0;text-align:center}
-.hero-in::before{content:"";position:absolute;left:50%;top:calc(max(14svh,100px) - 24px);width:min(118%,520px);height:min(400px,56svh);transform:translateX(-50%);background:radial-gradient(ellipse at 50% 48%,rgba(255,251,246,.92) 0%,rgba(255,251,246,.8) 45%,rgba(255,251,246,0) 72%);z-index:-1;pointer-events:none}
+.hero-in{position:relative;z-index:2;padding:max(17svh,120px) 24px 0;text-align:center}
+.hero-in::before{content:"";position:absolute;left:50%;top:calc(max(17svh,120px) - 30px);width:min(118%,520px);height:min(330px,44svh);transform:translateX(-50%);background:radial-gradient(ellipse at 50% 48%,rgba(255,251,246,.92) 0%,rgba(255,251,246,.8) 45%,rgba(255,251,246,0) 72%);z-index:-1;pointer-events:none}
 .jain-ico{width:38px;height:44px;display:block;margin:0 auto 4px}
 .hero-mantra{font-size:.95rem;color:var(--rose)}
 .hero-shubh{font-family:"Tiro Devanagari Hindi",serif;font-size:1.35rem;color:#a8792c;margin-top:2px}
 .hero-kicker{font-size:.66rem;letter-spacing:.34em;color:var(--muted);margin-top:10px}
-#hero .hero-names{color:var(--rose);text-shadow:0 2px 18px rgba(255,255,255,.95);margin:6px 0 4px;font-size:clamp(2.9rem,13.5vw,3.7rem)}
-#hero .hero-names .amp{color:#a8792c;-webkit-text-fill-color:#a8792c}
-#hero .hero-date{color:var(--rose);letter-spacing:.32em;text-shadow:0 1px 10px #fffbf6,0 0 4px #fffbf6}
-#hero .hero-date small{text-shadow:0 1px 8px #fffbf6}
-#hero .hero-date small{color:var(--muted)}
-#hero .scroll-cue{color:var(--rose);bottom:18px}
-#hero .scroll-cue em{background:rgba(255,251,246,.85);padding:4px 14px;border-radius:20px}
-#hero .scroll-cue span{background:linear-gradient(var(--rose),transparent)}
+#palace .hero-names{color:var(--rose);text-shadow:0 2px 18px rgba(255,255,255,.95);margin:6px 0 4px;font-size:clamp(2.9rem,13.5vw,3.7rem)}
+#palace .hero-names .amp{color:#a8792c;-webkit-text-fill-color:#a8792c}
+#palace .hero-date{color:var(--rose);letter-spacing:.32em;text-shadow:0 1px 10px #fffbf6,0 0 4px #fffbf6}
+#palace .hero-date small{text-shadow:0 1px 8px #fffbf6}
+#palace .hero-date small{color:var(--muted)}
+#palace .scroll-cue{color:var(--rose);bottom:18px}
+#palace .scroll-cue em{background:rgba(255,251,246,.85);padding:4px 14px;border-radius:20px}
+#palace .scroll-cue span{background:linear-gradient(var(--rose),transparent)}
 
+.palace-venue{font-style:italic;color:var(--ink);margin-top:6px;font-size:1.05rem;text-shadow:0 1px 8px #fffbf6}
 /* chapter cards */
 .chap{max-width:420px;margin:0 auto 30px;background:#fffbf5;border:1px solid rgba(201,162,74,.38);border-radius:26px;padding:12px 12px 26px;box-shadow:0 16px 36px rgba(110,40,30,.13);position:relative;z-index:2;overflow:hidden}
 .chap-art{border-radius:18px;overflow:hidden;aspect-ratio:1/1.08;background:#f6eadb;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
@@ -445,17 +450,37 @@ body.hi .chap-row .tm{white-space:normal}
 <main>
   <!-- ================= HERO ================= -->
   <section id="hero">
+    <div class="damask-bg damask" style="background-color:transparent"></div>
+    <div class="mandala-bg" data-mandala="#ecd59a"></div>
+    <div class="arch">
+      <svg class="frame" viewBox="0 0 300 460" preserveAspectRatio="none">
+        <defs><linearGradient id="gg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#9a7330"/><stop offset=".45" stop-color="#f4e1a8"/><stop offset="1" stop-color="#b68b3c"/></linearGradient></defs>
+        <path class="draw" pathLength="1" d="M14 456 V170 Q14 108 66 76 Q118 46 150 6 Q182 46 234 76 Q286 108 286 170 V456 Z" fill="rgba(30,4,8,.35)" stroke="url(#gg)" stroke-width="2"/>
+        <path class="draw d2" pathLength="1" d="M26 448 V174 Q26 118 74 88 Q122 60 150 24 Q178 60 226 88 Q274 118 274 174 V448 Z" fill="none" stroke="url(#gg)" stroke-width=".8"/>
+        <g fill="url(#gg)"><circle cx="150" cy="6" r="4"/><path d="M150 -6 q4 8 0 14 q-4 -6 0 -14z"/></g>
+        <g stroke="url(#gg)" stroke-width=".8" fill="none"><path d="M14 456 h272"/><path d="M40 448 q14-20 28 0 q14-20 28 0 q14-20 28 0 q14-20 26 0 q14-20 28 0 q14-20 28 0 q14-20 28 0 q14-20 26 0"/></g>
+      </svg>
+      <div class="arch-inner">
+        <svg class="ganesh-ico rv" viewBox="0 0 64 72" fill="none" stroke="#ecd59a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-label="Jain symbol"><circle cx="32" cy="4" r="2" fill="#ecd59a" stroke="none"/><path d="M22 10 q10 8 20 0"/><circle cx="24" cy="18" r="1.8" fill="#ecd59a" stroke="none"/><circle cx="32" cy="16.5" r="1.8" fill="#ecd59a" stroke="none"/><circle cx="40" cy="18" r="1.8" fill="#ecd59a" stroke="none"/><path d="M32 23 v12 M26 29 h12 M32 23 h6 M38 29 v6 M32 35 h-6 M26 29 v-6"/><path d="M23 70 V50 q0-3 2-3 t2 3 V45 q0-3 2-3 t2 3 v-1 q0-3 2-3 t2 3 v1 q0-3 2-3 t2 3 v4 q0-3 2-3 t2 3 v14 q0 9 -9 9 z"/><circle cx="32" cy="59" r="4.5"/><path d="M32 54.5 v9 M27.5 59 h9"/></svg>
+        <div class="ganesh hindi rv">॥ श्री 1008 आदिनाथाय नमः ॥</div>
+        <div class="rv d1"><div class="shubh hindi gold-text">शुभ विवाह</div></div>
+        <div class="rv d2"><div class="hero-names gold-text" id="heroNames" data-i18n="heroNames">Ritika<span class="amp">with</span>Pritesh</div></div>
+        <div class="hero-date rv d3">10 · 02 · 2027<small data-i18n="wed">Wednesday</small></div>
+      </div>
+    </div>
+    <div class="scroll-cue"><em data-i18n="scroll">Scroll up</em><span></span></div>
+  </section>
+
+  <!-- ================= PAGE 2: PALACE ================= -->
+  <section id="palace">
     <div class="hero-bg" role="img" aria-label="Palace mandap decorated with flowers"></div>
     <div class="hero-haze"></div>
     <div class="hero-in">
-      <svg class="jain-ico rv" viewBox="0 0 64 72" fill="none" stroke="#8c1d2c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-label="Jain symbol"><circle cx="32" cy="4" r="2" fill="#8c1d2c" stroke="none"/><path d="M22 10 q10 8 20 0"/><circle cx="24" cy="18" r="1.8" fill="#8c1d2c" stroke="none"/><circle cx="32" cy="16.5" r="1.8" fill="#8c1d2c" stroke="none"/><circle cx="40" cy="18" r="1.8" fill="#8c1d2c" stroke="none"/><path d="M32 23 v12 M26 29 h12 M32 23 h6 M38 29 v6 M32 35 h-6 M26 29 v-6"/><path d="M23 70 V50 q0-3 2-3 t2 3 V45 q0-3 2-3 t2 3 v-1 q0-3 2-3 t2 3 v1 q0-3 2-3 t2 3 v4 q0-3 2-3 t2 3 v14 q0 9 -9 9 z"/><circle cx="32" cy="59" r="4.5"/><path d="M32 54.5 v9 M27.5 59 h9"/></svg>
-      <div class="hero-mantra hindi rv">॥ श्री 1008 आदिनाथाय नमः ॥</div>
-      <div class="hero-shubh rv d1">शुभ विवाह</div>
-      <div class="hero-kicker caps rv d1" data-i18n="theWedding">The wedding of</div>
-      <div class="rv d2"><div class="hero-names" id="heroNames" data-i18n="heroNames">Ritika<span class="amp">with</span>Pritesh</div></div>
-      <div class="hero-date rv d3">10 · 02 · 2027<small data-i18n="wed">Wednesday</small></div>
+      <div class="hero-kicker caps rv" data-i18n="theWedding">The wedding of</div>
+      <div class="rv d1"><div class="hero-names" data-i18n="heroNames">Ritika<span class="amp">with</span>Pritesh</div></div>
+      <div class="hero-date rv d2" data-i18n="bothDays">9 &amp; 10 February 2027</div>
+      <div class="palace-venue rv d3" data-i18n="palaceVenue">Harmony Garden · Banswara, Rajasthan</div>
     </div>
-    <div class="scroll-cue"><em data-i18n="scroll">Scroll up</em><span></span></div>
   </section>
 
   <!-- ================= INVITATION ================= -->
@@ -470,6 +495,8 @@ body.hi .chap-row .tm{white-space:normal}
     <p class="blessing rv" data-i18n="blessing">With the blessings of our beloved Grandparents</p>
     <div class="gp rv">
       <div data-i18n="gp1">Shri Shridhar Khasgiwala &amp; Shrimati Sumangala Khasgiwala</div>
+      <div class="and" data-i18n="and">and</div>
+      <div data-i18n="gp2">Shri Chindu Ghanvat &amp; Shrimati Savitri Bai Ghanvat</div>
     </div>
     <svg class="divider rv" data-divider></svg>
     <p class="parents rv" data-i18n="parents"><b>Shri Rajiv Khasgiwala &amp; Shrimati Ranjana Khasgiwala</b><br>cordially invite you to celebrate the wedding<br>of their beloved daughter</p>
@@ -561,29 +588,9 @@ body.hi .chap-row .tm{white-space:normal}
     <h2 class="rv" data-i18n="rsvpTitle">Kindly confirm your presence</h2>
     <svg class="divider rv" data-divider></svg>
     <p class="lead rv" data-i18n="rsvpLead">To help us prepare for a joyful celebration, please let us know if you can join us.</p>
-    <button class="rsvp-seal rv" id="rsvpOpen" aria-label="Open RSVP form" data-seal="RSVP"></button>
-    <div class="tap rv" data-i18n="rsvpTap">Tap the seal to RSVP</div>
-  </section>
-
-  <!-- ================= CLOSING ================= -->
-  <section id="closing">
-    <div class="mandala-bg" data-mandala="#ecd59a" style="opacity:.1"></div>
-    <h2 class="rv" data-i18n="closeTitle">We can't wait to celebrate with you!</h2>
-    <svg class="divider rv" data-divider data-color="#ecd59a"></svg>
-    <p class="rv" style="opacity:.9;font-style:italic" data-i18n="closeP">Your presence will make our celebration more special.</p>
-    <div class="names gold-text rv" data-i18n="names">Ritika &amp; Pritesh</div>
-    <div class="tags rv" data-k="hashtag"></div>
-    <div class="tagline rv" style="color:var(--gold-l);opacity:.75" data-i18n="tag3">Grateful · Blessed · Together Always</div>
-    <button class="btn share rv" id="shareBtn" data-i18n="share">↗ Share invitation</button>
-  </section>
-</main>
-
-<!-- ================= RSVP MODAL ================= -->
-<div class="modal" id="modal" aria-hidden="true">
-  <div class="sheet-wrap"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="rsvpTitle">
-    <button class="x" id="rsvpClose" aria-label="Close">×</button>
+    <div class="rsvp-card rv">
+      <div class="rsvp-mini" data-seal="RSVP" aria-hidden="true"></div>
     <form id="rsvpForm">
-      <h3 id="rsvpTitle" data-i18n="fTitle">Confirm your attendance</h3>
       <label for="fName" data-i18n="fName">Your name</label>
       <input type="text" id="fName" required autocomplete="name" data-ph="fNamePh" placeholder="Full name">
       <label data-i18n="fAtt">Will you be attending?</label>
@@ -602,8 +609,21 @@ body.hi .chap-row .tm{white-space:normal}
       <button class="btn solid" type="submit" data-i18n="fSend">Send RSVP</button>
     </form>
     <div class="thanks" id="thanks" hidden><h3 data-i18n="thanks">Thank you!</h3><p id="thanksMsg">Your response has been noted.</p></div>
-  </div></div>
-</div>
+    </div>
+  </section>
+
+  <!-- ================= CLOSING ================= -->
+  <section id="closing">
+    <div class="mandala-bg" data-mandala="#ecd59a" style="opacity:.1"></div>
+    <h2 class="rv" data-i18n="closeTitle">We can't wait to celebrate with you!</h2>
+    <svg class="divider rv" data-divider data-color="#ecd59a"></svg>
+    <p class="rv" style="opacity:.9;font-style:italic" data-i18n="closeP">Your presence will make our celebration more special.</p>
+    <div class="names gold-text rv" data-i18n="names">Ritika &amp; Pritesh</div>
+    <div class="tags rv" data-k="hashtag"></div>
+    <div class="tagline rv" style="color:var(--gold-l);opacity:.75" data-i18n="tag3">Grateful · Blessed · Together Always</div>
+    <button class="btn share rv" id="shareBtn" data-i18n="share">↗ Share invitation</button>
+  </section>
+</main>
 
 <script src="assets/decor.js"></script>
 <script src="assets/i18n.js"></script>
@@ -880,7 +900,7 @@ if (CONFIG.introVideo) {              // AI-generated intro clip (Veo) replaces 
 function openEnvelope(){
   if (env.classList.contains("open")) return;
   env.classList.add("open");
-  bgm.play().catch(()=>{});
+  bgm.volume = 0; bgm.play().then(() => { let v = 0; const f = setInterval(() => { v = Math.min(.85, v + .05); bgm.volume = v; if (v >= .85) clearInterval(f); }, 150); }).catch(()=>{});
   if (env.classList.contains("video")) {
     let done = false;
     const finish = () => { if (done) return; done = true; $("#flash").classList.add("on"); setTimeout(revealInvite, 650); };
@@ -897,12 +917,6 @@ env.addEventListener("click", openEnvelope);
 env.addEventListener("keydown", e => { if (e.key==="Enter"||e.key===" ") { e.preventDefault(); openEnvelope(); } });
 
 /* RSVP */
-const modal = $("#modal");
-const showModal = v => { modal.classList.toggle("show", v); modal.setAttribute("aria-hidden", !v); document.body.style.overflow = v ? "hidden" : ""; if (v) setTimeout(()=>$("#fName").focus(), 350); };
-$("#rsvpOpen").onclick = () => showModal(true);
-$("#rsvpClose").onclick = () => showModal(false);
-modal.addEventListener("click", e => { if (e.target === modal || e.target.classList.contains("sheet-wrap")) showModal(false); });
-document.addEventListener("keydown", e => { if (e.key === "Escape") showModal(false); });
 $$("input[name=att]").forEach(r => r.onchange = () => $("#attendBlock").hidden = r.value === "no" && r.checked);
 $("#rsvpForm").onsubmit = e => {
   e.preventDefault();
