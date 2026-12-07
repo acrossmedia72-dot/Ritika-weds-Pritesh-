@@ -149,5 +149,41 @@
     return `<svg viewBox="0 0 360 120" aria-hidden="true"><defs>${G}</defs>${elephant(false)}${elephant(true)}${lotus()}</svg>`;
   }
 
-  window.ART = { icon, toran, corner, elephants };
+  /* ---------------- save-the-date parchment scroll ---------------- */
+  function scroll() {
+    const blooms = (y, flip) => `<g transform="${flip ? `translate(0 ${2 * y}) scale(1 -1)` : ""}">
+      ${leaf(128, y + 2, 26, -160, "#86ad62")}${leaf(272, y + 2, 26, -20, "#86ad62")}${leaf(150, y - 2, 22, -120)}${leaf(250, y - 2, 22, -60)}
+      ${flower(160, y, 11, "#f2a7b5", "#e47b92", 10)}${flower(200, y - 3, 14, "#cdbbe6", "#a98fd1", 0)}${flower(240, y, 11, "#f7c3cd", "#ec97a8", 20)}
+      ${flower(132, y + 3, 7, "#cdbbe6", "#a98fd1")}${flower(268, y + 3, 7, "#f2a7b5", "#e47b92")}
+      <g fill="#e8b83a"><circle cx="182" cy="${y + 10}" r="2"/><circle cx="220" cy="${y + 9}" r="2"/></g></g>`;
+    const roll = x => `<rect x="${x}" y="12" width="30" height="226" rx="15" fill="url(#rollG)" stroke="#c9a36a" stroke-width=".8"/>
+      <ellipse cx="${x + 15}" cy="16" rx="15" ry="5" fill="#f6e7c6" stroke="#c9a36a" stroke-width=".8"/><ellipse cx="${x + 15}" cy="16" rx="5" ry="1.8" fill="#d6b781"/>`;
+    return `<svg viewBox="0 0 400 250" aria-hidden="true"><defs>
+      <linearGradient id="parchG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8ecd2"/><stop offset=".5" stop-color="#f3e2bd"/><stop offset="1" stop-color="#ecd5a6"/></linearGradient>
+      <linearGradient id="rollG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9bd8c"/><stop offset=".45" stop-color="#fbefd2"/><stop offset="1" stop-color="#cfae78"/></linearGradient>
+      <radialGradient id="parchV" cx=".5" cy=".5" r=".7"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#8a5a1c" stop-opacity=".18"/></radialGradient></defs>
+      <path d="M50 26 Q120 18 200 24 Q280 30 350 22 L350 226 Q280 234 200 228 Q120 222 50 230 Z" fill="url(#parchG)"/>
+      <path d="M50 26 Q120 18 200 24 Q280 30 350 22 L350 226 Q280 234 200 228 Q120 222 50 230 Z" fill="url(#parchV)"/>
+      ${roll(30)}${roll(340)}
+      ${blooms(30, false)}${blooms(222, true)}
+    </svg>`;
+  }
+
+  /* ---------------- morning-rituals illustration ---------------- */
+  function rituals() {
+    const at = (name, x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})">${ICON[name]()}</g>`;
+    return `<svg viewBox="0 0 400 300" aria-hidden="true"><defs>${G}
+      <radialGradient id="ritBg" cx=".5" cy=".55" r=".75"><stop offset="0" stop-color="#fff4e2"/><stop offset=".7" stop-color="#fbe3d6"/><stop offset="1" stop-color="#f3d3cf"/></radialGradient></defs>
+      <rect width="400" height="300" fill="url(#ritBg)"/>
+      <g opacity=".5" fill="none" stroke="#d9b25e" stroke-width="1"><circle cx="200" cy="170" r="110"/><circle cx="200" cy="170" r="96" stroke-dasharray="3 5"/></g>
+      <path d="M0 0 h400 v18 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 q-20 22 -40 0 z" fill="#f2a7b5" opacity=".55"/>
+      ${bell(60, 0, 34, 0)}${bell(340, 0, 34, .6)}
+      <ellipse cx="200" cy="262" rx="150" ry="14" fill="#e9c9a9" opacity=".6"/>
+      ${at("mandap", 52, 150, 2.4)}${at("gift", 252, 168, 2.1)}${at("kalash", 132, 96, 3.5)}
+      <g transform="translate(0 300) scale(1 -1)">${leaf(8, 18, 40, -40)}${flower(30, 30, 18, "#f2a7b5", "#e47b92")}</g>
+      <g transform="translate(400 300) scale(-1 -1)">${leaf(8, 18, 40, -40)}${flower(30, 30, 18, "#f7c3cd", "#ec97a8")}</g>
+    </svg>`;
+  }
+
+  window.ART = { icon, toran, corner, elephants, scroll, rituals };
 })();

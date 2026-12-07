@@ -21,6 +21,8 @@ window.HI = {
   quote: "दो आत्माएँ, एक सुंदर सफ़र…<br>इस शुभ विवाह के मंगल अवसर पर आप सपरिवार सादर आमंत्रित हैं। आपकी उपस्थिति एवं आशीर्वाद हमारा सौभाग्य होगा।",
   bond: "समय से परे एक बंधन",
 
+  theWedding: "सादर आमंत्रण",
+  please: "कृपया नोट करें", saveDate: "शुभ तिथि", febYear: "फ़रवरी 2027",
   cdTitle: "उत्सव आरंभ होने में",
   days: "दिन", hours: "घंटे", mins: "मिनट", secs: "सेकंड",
   save: "✦ कैलेंडर में जोड़ें",
@@ -75,6 +77,7 @@ window.TXT = {
     rsvpYes: n => `We can't wait to celebrate with you, ${n}! 💐`,
     rsvpNo: n => `We'll miss you, ${n}. Thank you for your blessings 🙏`,
     copied: "✓ Link copied",
+    details: "Click for details", hideDetails: "Hide details",
   },
   hi: {
     wEmpty: "सबसे पहले आशीर्वाद आप दीजिए ✨",
@@ -85,5 +88,6 @@ window.TXT = {
     rsvpYes: n => `${n} जी, आपके साथ उत्सव मनाने की प्रतीक्षा है! 💐`,
     rsvpNo: n => `${n} जी, हमें आपकी कमी खलेगी। आपके आशीर्वाद के लिए धन्यवाद 🙏`,
     copied: "✓ लिंक कॉपी हो गया",
+    details: "विवरण देखें", hideDetails: "विवरण छुपाएँ",
   },
 };
