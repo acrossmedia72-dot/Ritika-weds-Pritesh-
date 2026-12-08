@@ -62,7 +62,8 @@ window.HI = {
   fName: "आपका नाम", fNamePh: "पूरा नाम",
   rs1: "अतिथि का नाम", rs2: "आधार कार्ड विवरण", rs3: "बांसवाड़ा आगमन", rs4: "बांसवाड़ा से प्रस्थान", rs5: "आरएसवीपी पुष्टि",
   date: "तारीख़", time: "समय",
-  aadhaarNote: "मुख्य अतिथि का 12 अंकों का आधार नंबर, होटल चेक-इन के लिए आवश्यक। यह केवल परिवार के साथ साझा होगा।",
+  aadhaarNote: "कृपया मुख्य अतिथि के आधार कार्ड (सामने की ओर) की साफ़ फ़ोटो अपलोड करें। यह होटल चेक-इन के लिए आवश्यक है और केवल परिवार के साथ साझा होगी।",
+  upTitle: "आधार कार्ड की फ़ोटो अपलोड करें", upSub: "फ़ोटो खींचने या गैलरी से चुनने के लिए टैप करें", upChange: "फ़ोटो बदलें",
   fAtt: "क्या आप पधारेंगे?",
   yes: "अवश्य आएँगे", no: "क्षमा करें, नहीं आ पाएँगे",
   fCount: "कितने लोग आएँगे",
@@ -84,7 +85,7 @@ window.TXT = {
     rsvpNo: n => `We'll miss you, ${n}. Thank you for your blessings 🙏`,
     copied: "✓ Link copied",
     details: "Click for details", hideDetails: "Hide details",
-    needName: "Please write the guest name.", needAadhaar: "Please enter the 12-digit Aadhaar number.",
+    needName: "Please write the guest name.", needAadhaar: "Please upload a photo of the Aadhaar card.", sending: "Sending…", rsvpFail: "Couldn't send right now. Please check your internet and try again.",
   },
   hi: {
     wEmpty: "सबसे पहले आशीर्वाद आप दीजिए ✨",
@@ -96,6 +97,6 @@ window.TXT = {
     rsvpNo: n => `${n} जी, हमें आपकी कमी खलेगी। आपके आशीर्वाद के लिए धन्यवाद 🙏`,
     copied: "✓ लिंक कॉपी हो गया",
     details: "विवरण देखें", hideDetails: "विवरण छुपाएँ",
-    needName: "कृपया अतिथि का नाम लिखें।", needAadhaar: "कृपया 12 अंकों का आधार नंबर लिखें।",
+    needName: "कृपया अतिथि का नाम लिखें।", needAadhaar: "कृपया आधार कार्ड की फ़ोटो अपलोड करें।", sending: "भेजा जा रहा है…", rsvpFail: "अभी भेजा नहीं जा सका। कृपया इंटरनेट जाँचें और दोबारा प्रयास करें।",
   },
 };

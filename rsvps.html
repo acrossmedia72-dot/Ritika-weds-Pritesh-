@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RSVP List · Ritika weds Pritesh</title>
+<link rel="icon" href="assets/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,600;1,600&family=Cinzel:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#8c1d2c;--gold:#c9a24a;--gold-d:#9a7330;--paper:#fbf3e3;--ink:#4a1a20;--muted:#7d5a55}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:18px/1.45 "Cormorant Garamond",Georgia,serif;padding:24px 16px 60px}
+.wrap{max-width:980px;margin:0 auto}
+h1{font:italic 600 2rem "Playfair Display",serif;color:var(--rose);text-align:center}
+.sub{text-align:center;color:var(--muted);font-style:italic;margin-top:4px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.stat{background:#fffbf5;border:1px solid rgba(201,162,74,.5);border-radius:16px;padding:14px;text-align:center}
+.stat b{display:block;font:600 2rem "Playfair Display",serif;color:var(--rose)}
+.stat span{font:500 .7rem "Cinzel",serif;letter-spacing:.16em;color:var(--gold-d);text-transform:uppercase}
+.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+button,.btn{border:1px solid var(--gold);background:#fffbf5;color:var(--rose);border-radius:30px;padding:10px 20px;font:500 .72rem "Cinzel",serif;letter-spacing:.14em;cursor:pointer;text-decoration:none}
+button.solid{background:var(--rose);color:#fff5e4;border-color:var(--rose)}
+.list{display:grid;gap:14px}
+.card{background:#fffbf5;border:1px solid rgba(201,162,74,.5);border-radius:18px;padding:16px;display:grid;grid-template-columns:1fr auto;gap:14px;box-shadow:0 8px 20px rgba(110,40,30,.07)}
+.card h3{font:600 1.25rem "Playfair Display",serif;color:var(--rose)}
+.pill{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:20px;font:500 .62rem "Cinzel",serif;letter-spacing:.12em;vertical-align:middle}
+.yes{background:#e7f3e1;color:#3d6b2c}.no{background:#f7e1e4;color:#8c1d2c}
+dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin-top:8px;font-size:1rem}
+dt{color:var(--muted);font-style:italic}
+.ph img{width:150px;height:100px;object-fit:cover;border-radius:10px;border:1px solid rgba(201,162,74,.6)}
+.ph a{display:block;text-align:center;font-size:.9rem;color:var(--rose)}
+.empty,.msg{text-align:center;font-style:italic;color:var(--muted);margin-top:30px}
+@media (max-width:560px){.card{grid-template-columns:1fr}.ph img{width:100%;height:auto;max-height:220px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>RSVP List</h1>
+  <p class="sub">Ritika weds Pritesh · private — please don't share this link</p>
+  <div class="stats" id="stats"></div>
+  <div class="bar"><button class="solid" id="dl">⬇ Download Excel (CSV)</button><button id="re">↻ Refresh</button></div>
+  <div class="list" id="list"><p class="msg">Loading…</p></div>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let KEY = new URLSearchParams(location.search).get("key") || "";
+try { if (KEY) { sessionStorage.setItem("rkey", KEY); history.replaceState(null, "", location.pathname); } KEY = KEY || sessionStorage.getItem("rkey") || ""; } catch (_) {}
+let DATA = [];
+async function load() {
+  if (!KEY) { $("#list").innerHTML = '<p class="msg">Open this page using your private link.</p>'; return; }
+  $("#list").innerHTML = '<p class="msg">Loading…</p>';
+  try {
+    const r = await fetch("/api/rsvp", { headers: { "x-admin-key": KEY }, cache: "no-store" });
+    if (r.status === 403) throw new Error("This link is not valid.");
+    if (!r.ok) throw new Error("Couldn't load RSVPs. Please try again.");
+    DATA = await r.json(); render();
+  } catch (e) { $("#list").innerHTML = `<p class="msg">${esc(e.message)}</p>`; }
+}
+function render() {
+  const yes = DATA.filter(d => d.attending === "yes");
+  const guests = yes.reduce((n, d) => n + (+d.guests || 0), 0);
+  $("#stats").innerHTML = [["Responses", DATA.length], ["Attending", yes.length], ["Total guests", guests], ["Declined", DATA.length - yes.length]]
+    .map(([l, v]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("");
+  if (!DATA.length) { $("#list").innerHTML = '<p class="empty">No RSVPs yet.</p>'; return; }
+  $("#list").innerHTML = DATA.map(d => `<div class="card"><div>
+    <h3>${esc(d.name)}<span class="pill ${d.attending === "yes" ? "yes" : "no"}">${d.attending === "yes" ? "ATTENDING" : "DECLINED"}</span></h3>
+    <dl>${d.attending === "yes" ? `<dt>Guests</dt><dd>${esc(d.guests)}</dd><dt>Arrival</dt><dd>${esc(d.arrival) || "—"}</dd><dt>Departure</dt><dd>${esc(d.departure) || "—"}</dd><dt>Days</dt><dd>${esc(d.days) || "—"}</dd>` : ""}
+    ${d.message ? `<dt>Message</dt><dd>${esc(d.message)}</dd>` : ""}<dt>Received</dt><dd>${new Date(d.at).toLocaleString("en-IN")}</dd></dl></div>
+    ${d.photoUrl ? `<div class="ph"><a href="${esc(d.photoUrl)}" target="_blank" rel="noopener"><img src="${esc(d.photoUrl)}" alt="Aadhaar card of ${esc(d.name)}" loading="lazy">Open Aadhaar photo</a></div>` : ""}</div>`).join("");
+}
+$("#re").onclick = load;
+$("#dl").onclick = () => {
+  const cols = ["Guest name", "RSVP", "Guests", "Arrival in Banswara", "Departure from Banswara", "Days attending", "Message", "Aadhaar photo", "Received"];
+  const rows = DATA.map(d => [d.name, d.attending === "yes" ? "Attending" : "Declined", d.attending === "yes" ? d.guests : 0, d.arrival, d.departure, d.days, d.message, d.photoUrl || "", new Date(d.at).toLocaleString("en-IN")]);
+  const csv = [cols, ...rows].map(r => r.map(v => `"${String(v ?? "").replace(/"/g, '""')}"`).join(",")).join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv" }));
+  a.download = "RSVP-Ritika-weds-Pritesh.csv"; a.click();
+};
+load();
+</script>
+</body>
+</html>

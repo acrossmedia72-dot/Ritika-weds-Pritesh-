@@ -276,7 +276,21 @@ section.in .venue-art .vfill{opacity:1}
 .rs-two label{margin-top:4px}
 .rs input[type=date],.rs input[type=time]{padding:10px 10px;font-size:1rem;min-height:46px;-webkit-appearance:none;appearance:none}
 .rs-note{margin-top:6px;font-size:.9rem;font-style:italic;color:var(--muted);line-height:1.35}
-#fAadhaar{letter-spacing:.18em;font-family:"Cinzel",serif}
+.up-input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.up-box{display:flex!important;flex-direction:column;align-items:center;gap:4px;margin:4px 0 0!important;padding:18px 14px;border:1.5px dashed rgba(168,121,44,.6);border-radius:14px;background:#fffaf1;cursor:pointer;text-align:center;text-transform:none!important;letter-spacing:0!important;transition:background .25s,border-color .25s}
+.up-box[hidden]{display:none!important}
+.up-box:hover,.up-box.drag{background:#fdf1dc;border-color:var(--gold)}
+.up-ic{width:44px;height:44px;display:block}
+.up-ic svg{width:100%;height:100%}
+.up-t{font:600 1.02rem "Playfair Display",serif;color:var(--rose)}
+.up-s{font:italic .92rem "Cormorant Garamond",serif;color:var(--muted)}
+.up-box.bad{border-color:#b3263a;background:#fff3f3}
+.up-prev{display:flex;gap:12px;align-items:center;margin-top:6px;padding:10px;border:1px solid rgba(201,162,74,.5);border-radius:14px;background:#fffaf1}
+.up-prev img{width:96px;height:64px;object-fit:cover;border-radius:8px;border:1px solid rgba(201,162,74,.5)}
+.up-meta{min-width:0;display:grid;gap:4px}
+.up-meta b{font:600 .92rem "Playfair Display",serif;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.up-chg{justify-self:start;border:0;background:none;padding:0;color:var(--rose);font:italic 1rem "Cormorant Garamond",serif;text-decoration:underline;cursor:pointer}
+body.hi .up-t,body.hi .up-s,body.hi .up-chg,body.hi .up-meta b{font-family:"Tiro Devanagari Hindi",serif;font-style:normal}
 .rs-err{color:#b3263a;font-style:italic;min-height:1.2em;margin-top:10px;text-align:center}
 .rs input.bad{border-color:#b3263a;box-shadow:0 0 0 2px rgba(179,38,58,.15)}
 body.hi .rs legend{font-family:"Tiro Devanagari Hindi",serif}
@@ -614,8 +628,17 @@ body.hi .chap-row .tm{white-space:normal}
       <div id="travelBlock">
         <fieldset class="rs">
           <legend><span class="rs-n">2</span><span data-i18n="rs2">Aadhaar Card Details</span></legend>
-          <input type="text" id="fAadhaar" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="XXXX XXXX XXXX" aria-label="Aadhaar number" aria-describedby="aadhaarNote">
-          <p class="rs-note" id="aadhaarNote" data-i18n="aadhaarNote">12-digit Aadhaar number of the main guest, needed for hotel check-in. Shared only with the family.</p>
+          <input type="file" id="fAadhaar" accept="image/*" class="up-input" aria-describedby="aadhaarNote">
+          <label for="fAadhaar" class="up-box" id="upBox">
+            <span class="up-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#a8792c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="11" width="36" height="27" rx="4"/><circle cx="17" cy="22" r="4.5"/><path d="M11 33c1.5-4 4-6 6-6s4.5 2 6 6"/><path d="M27 20h10M27 25h10M27 30h6"/></svg></span>
+            <span class="up-t" data-i18n="upTitle">Upload Aadhaar card photo</span>
+            <span class="up-s" data-i18n="upSub">Tap to take a photo or choose from gallery</span>
+          </label>
+          <div class="up-prev" id="upPrev" hidden>
+            <img id="upImg" alt="Aadhaar photo preview">
+            <div class="up-meta"><b id="upName"></b><button type="button" class="up-chg" id="upChg" data-i18n="upChange">Change photo</button></div>
+          </div>
+          <p class="rs-note" id="aadhaarNote" data-i18n="aadhaarNote">Please upload a clear photo of the front of the main guest’s Aadhaar card. It is needed for hotel check-in and is shared only with the family.</p>
         </fieldset>
         <fieldset class="rs">
           <legend><span class="rs-n">3</span><span data-i18n="rs3">Arrival in Banswara</span></legend>
@@ -683,6 +706,8 @@ const CONFIG = {
   rsvpBy: "",                           // e.g. " by 20th January 2027"
   // WhatsApp number that receives RSVPs (country code, no + or spaces). Leave "" to disable.
   whatsapp: "",
+  // Every RSVP is emailed here (via FormSubmit)
+  rsvpEmail: "Pritika10feb@gmail.com",
   venueName: "Harmony Garden",
   venueAddress: "Sindhi Colony, Ratlam Road, Banswara, Rajasthan",
   mapsQuery: "Harmony Garden, Sindhi Colony, Ratlam Road, Banswara, Rajasthan",
@@ -699,7 +724,7 @@ const CONFIG = {
       events:[
         { name:"Vanak", name_hi:"वनक", time:"10:00 AM", time_hi:"सुबह 10:00", icon:"kalash" },
         { name:"Mandap Muhurat", name_hi:"मंडप मुहूर्त", time:"11:00 AM", time_hi:"सुबह 11:00", icon:"mandap" },
-        { name:"Mamera", name_hi:"मामेरा", time:"12:00 PM", time_hi:"दोपहर 12:00", icon:"gift" },
+        { name:"Mamera", name_hi:"मामेरा", time:"12:05 PM", time_hi:"दोपहर 12:05", icon:"gift" },
         { name:"Lunch", name_hi:"भोजन", time:"12:30 PM", time_hi:"दोपहर 12:30", sub:"onwards", sub_hi:"से", icon:"thali" },
       ]},
     { img:"assets/haldi.webp", pos:"50% 30%",
@@ -964,33 +989,76 @@ function syncAttend() {
   $("#attendBlock").hidden = no; $("#travelBlock").hidden = no;
 }
 $$("input[name=att]").forEach(r => r.onchange = syncAttend);
-$("#fAadhaar").addEventListener("input", e => {
-  const d = e.target.value.replace(/\D/g, "").slice(0, 12);
-  e.target.value = d.replace(/(\d{4})(?=\d)/g, "$1 ");
-  e.target.classList.remove("bad");
-});
+let aadhaarFile = null;
+function setAadhaar(file) {
+  if (!file || !/^image\//.test(file.type)) return;
+  aadhaarFile = file;
+  $("#upImg").src = URL.createObjectURL(file);
+  $("#upName").textContent = file.name || "aadhaar.jpg";
+  $("#upPrev").hidden = false; $("#upBox").hidden = true; $("#upBox").classList.remove("bad");
+}
+$("#fAadhaar").addEventListener("change", e => setAadhaar(e.target.files[0]));
+$("#upChg").onclick = () => $("#fAadhaar").click();
+["dragenter", "dragover"].forEach(t => $("#upBox").addEventListener(t, e => { e.preventDefault(); $("#upBox").classList.add("drag"); }));
+["dragleave", "drop"].forEach(t => $("#upBox").addEventListener(t, e => { e.preventDefault(); $("#upBox").classList.remove("drag"); }));
+$("#upBox").addEventListener("drop", e => setAadhaar(e.dataTransfer.files[0]));
+// shrink big phone photos so they upload quickly (max 1600px, JPEG)
+function compressImage(file) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, 1600 / Math.max(img.width, img.height));
+      const c = document.createElement("canvas");
+      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      resolve(c.toDataURL("image/jpeg", .82));
+    };
+    img.onerror = reject;
+    img.src = URL.createObjectURL(file);
+  });
+}
 const fmtDate = v => v ? new Date(v + "T00:00").toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short", year: "numeric" }) : "—";
 const fmtTime = v => { if (!v) return ""; const [h, m] = v.split(":").map(Number); return `${(h % 12) || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`; };
-$("#rsvpForm").onsubmit = e => {
+$("#rsvpForm").onsubmit = async e => {
   e.preventDefault();
   const err = m => { $("#rsErr").textContent = m; };
   const name = $("#fName").value.trim(), yes = $("input[name=att]:checked").value === "yes";
-  const aadhaar = $("#fAadhaar").value.replace(/\D/g, "");
   if (name.length < 2) { $("#fName").focus(); return err(T("needName")); }
-  if (yes && aadhaar.length !== 12) { $("#fAadhaar").classList.add("bad"); $("#fAadhaar").focus(); return err(T("needAadhaar")); }
+  if (yes && !aadhaarFile) { $("#upBox").classList.add("bad"); $("#upBox").scrollIntoView({ block: "center", behavior: "smooth" }); return err(T("needAadhaar")); }
   err("");
-  const evs = $$("#evChecks input:checked").map(i => i.value).join(", ");
+  const btn = $("#rsvpForm button[type=submit]"), label = btn.innerHTML;
+  btn.disabled = true; btn.textContent = T("sending");
+  const days = $$("#evChecks input:checked").map(i => i.value).join(", ");
   const msg = $("#fMsg").value.trim();
-  const text = `💌 RSVP — ${CONFIG.bride} weds ${CONFIG.groom}\n\nGuest name: ${name}\nRSVP: ${yes ? "Joyfully accepts 🎉" : "Regretfully declines 🙏"}`
-    + (yes ? `\nGuests: ${$("#fCount").value}\nAadhaar: ${aadhaar.replace(/(\d{4})(?=\d)/g, "$1 ")}`
-      + `\nArrival in Banswara: ${fmtDate($("#fArrD").value)} ${fmtTime($("#fArrT").value)}`
-      + `\nDeparture from Banswara: ${fmtDate($("#fDepD").value)} ${fmtTime($("#fDepT").value)}`
-      + `\nDays attending: ${evs || "—"}` : "")
-    + (msg ? `\n\nMessage: ${msg}` : "");
-  if (CONFIG.whatsapp) window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`, "_blank");
-  $("#rsvpForm").hidden = true; $("#thanks").hidden = false;
-  $("#thanksMsg").textContent = yes ? T("rsvpYes")(name) : T("rsvpNo")(name);
-  if (yes) petalBurst(40);
+  const arrival = yes ? `${fmtDate($("#fArrD").value)} ${fmtTime($("#fArrT").value)}`.trim() : "";
+  const departure = yes ? `${fmtDate($("#fDepD").value)} ${fmtTime($("#fDepT").value)}`.trim() : "";
+  const guests = yes ? $("#fCount").value : "0";
+  try {
+    // 1) save details + Aadhaar photo on the website
+    const photo = yes ? await compressImage(aadhaarFile) : "";
+    const r = await fetch("/api/rsvp", { method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ name, guests, attending: yes ? "yes" : "no", arrival, departure, days: yes ? days : "", message: msg, photo, website: "" }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.error || T("rsvpFail"));
+    // 2) email the RSVP to the family
+    if (CONFIG.rsvpEmail) {
+      const mail = { _subject: `RSVP: ${name} — ${yes ? "Attending" : "Not attending"} (Ritika weds Pritesh)`, _template: "table", _captcha: "false",
+        "Guest name": name, "RSVP": yes ? "Joyfully accepts" : "Regretfully declines" };
+      if (yes) Object.assign(mail, { "Number of guests": guests, "Aadhaar card photo": j.photoUrl, "Arrival in Banswara": arrival, "Departure from Banswara": departure, "Days attending": days || "—" });
+      if (msg) mail["Message"] = msg;
+      try { await fetch(`https://formsubmit.co/ajax/${CONFIG.rsvpEmail}`, { method: "POST", headers: { "content-type": "application/json", accept: "application/json" }, body: JSON.stringify(mail) }); } catch (_) {}
+    }
+    if (CONFIG.whatsapp) {
+      const text = `💌 RSVP — ${CONFIG.bride} weds ${CONFIG.groom}\n\nGuest name: ${name}\nRSVP: ${yes ? "Joyfully accepts 🎉" : "Regretfully declines 🙏"}`
+        + (yes ? `\nGuests: ${guests}\nArrival in Banswara: ${arrival}\nDeparture from Banswara: ${departure}\nDays attending: ${days || "—"}` : "") + (msg ? `\n\nMessage: ${msg}` : "");
+      window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`, "_blank");
+    }
+    $("#rsvpForm").hidden = true; $("#thanks").hidden = false;
+    $("#thanksMsg").textContent = yes ? T("rsvpYes")(name) : T("rsvpNo")(name);
+    if (yes) petalBurst(40);
+  } catch (ex) {
+    err(ex.message || T("rsvpFail"));
+  } finally { btn.disabled = false; btn.innerHTML = label; }
 };
 
 /* share */
