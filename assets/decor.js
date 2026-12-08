@@ -185,5 +185,57 @@
     </svg>`;
   }
 
-  window.ART = { icon, toran, corner, elephants, scroll, rituals };
+  /* ---------------- royal venue palace (gold line art) ---------------- */
+  function palace() {
+    const cusp = (x, w, top, bot) => `M${x - w} ${bot} V${top + w * .95} C${x - w} ${top + w * .45} ${x - w * .45} ${top + w * .22} ${x} ${top} C${x + w * .45} ${top + w * .22} ${x + w} ${top + w * .45} ${x + w} ${top + w * .95} V${bot}`;
+    const dome = (x, w, base, tip) => `M${x - w} ${base} C${x - w} ${base - (base - tip) * .55} ${x - w * .35} ${base - (base - tip) * .78} ${x} ${tip} C${x + w * .35} ${base - (base - tip) * .78} ${x + w} ${base - (base - tip) * .55} ${x + w} ${base}Z`;
+    const finial = (x, y, h) => `<path d="M${x} ${y} v${-h}"/><circle cx="${x}" cy="${y - h - 2}" r="1.8" fill="url(#vG)" stroke="none"/>`;
+    const minaret = x => `
+      <path class="draw" pathLength="1" d="M${x - 9} 198 L${x - 7} 98 H${x + 7} L${x + 9} 198"/>
+      <path d="M${x - 12} 152 h24 M${x - 12} 148 h24 M${x - 11} 114 h22 M${x - 11} 110 h22 M${x - 10} 98 h20 l-2 -5 h-16z"/>
+      <path d="${cusp(x, 3, 126, 138)}"/><path d="${cusp(x, 3.5, 166, 182)}"/>
+      <path class="vfill" fill="#fbf1dd" d="${dome(x, 8, 93, 72)}"/>${finial(x, 72, 6)}`;
+    const chhatri = x => `
+      <path d="M${x - 14} 116 V101 M${x - 5} 116 V101 M${x + 5} 116 V101 M${x + 14} 116 V101 M${x - 17} 101 h34"/>
+      <path class="vfill" fill="#fbf1dd" d="${dome(x, 14, 101, 76)}"/>${finial(x, 76, 7)}
+      <path d="M${x - 12} 101 q3 -5 6 0 q3 -5 6 0 q3 -5 6 0 q3 -5 6 0" />`;
+    const lantern = x => `
+      <path d="M${x} 214 V168"/><path d="M${x - 6} 168 h12 l-2 -14 h-8z"/><path d="M${x - 3} 154 l3 -5 l3 5"/>
+      <circle class="vfill" cx="${x}" cy="161" r="9" fill="rgba(255,196,96,.28)" stroke="none"/>
+      <circle cx="${x}" cy="161" r="2.2" fill="#f0a93b" stroke="none"/>`;
+    let dentils = "";
+    for (let x = 94; x <= 266; x += 8) dentils += `M${x} 120 v4 `;
+    const arches = [112, 140, 220, 248].map(x => `<path d="${cusp(x, 9, 158, 198)}"/><path d="M${x - 9} 198 h18" />`).join("");
+    const windows = [104, 124, 236, 256].map(x => `<path d="${cusp(x, 6, 128, 146)}"/><path d="M${x - 8} 146 h16"/>`).join("");
+    return `<svg viewBox="0 0 360 226" aria-hidden="true"><defs>
+      <linearGradient id="vG" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9a7330"/><stop offset=".3" stop-color="#d9b25e"/><stop offset=".5" stop-color="#f1d98f"/><stop offset=".7" stop-color="#d9b25e"/><stop offset="1" stop-color="#9a7330"/></linearGradient>
+      <radialGradient id="vGlow" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#f6e3b0" stop-opacity=".55"/><stop offset="1" stop-color="#f6e3b0" stop-opacity="0"/></radialGradient></defs>
+      <ellipse class="vfill" cx="180" cy="128" rx="170" ry="96" fill="url(#vGlow)"/>
+      <g fill="none" stroke="url(#vG)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+        ${minaret(66)}${minaret(294)}
+        <path class="draw" pathLength="1" d="M90 198 V120 H270 V198"/>
+        <path d="M86 120 H274 M90 116 H270 ${dentils}"/>
+        ${chhatri(108)}${chhatri(252)}
+        <path d="M146 116 V107 H214 V116"/>
+        <path class="vfill" fill="#fbf1dd" d="${dome(180, 34, 107, 50)}"/>
+        <path class="draw d2" pathLength="1" d="${dome(180, 34, 107, 50)}"/>
+        <path d="M150 107 q5 -8 10 0 q5 -8 10 0 q5 -8 10 0 q5 -8 10 0 q5 -8 10 0 q5 -8 10 0"/>
+        <path d="M180 50 V36"/><path d="M175 31 q5 -7 10 0"/><circle cx="180" cy="34" r="2.4" fill="url(#vG)" stroke="none"/>
+        ${windows}${arches}
+        <path class="vfill" fill="rgba(140,29,44,.07)" d="${cusp(180, 18, 136, 198)}Z"/>
+        <path class="draw d2" pathLength="1" d="${cusp(180, 18, 136, 198)}"/>
+        <path d="${cusp(180, 12, 148, 198)}"/>
+        <path d="M160 132 h40 M166 128 h28"/>
+        <circle cx="180" cy="124" r="3" fill="#8c1d2c" stroke="none" opacity=".75"/>
+        <path class="draw d3" pathLength="1" d="M60 198 H300 M70 204 H290 M80 210 H280"/>
+        ${lantern(30)}${lantern(330)}
+        <path class="draw d3" pathLength="1" d="M10 218 H150 M210 218 H350"/>
+        <path d="M180 220 c-8 -2 -14 -8 -14 -14 c6 2 11 6 14 14 c3 -8 8 -12 14 -14 c0 6 -6 12 -14 14z M180 220 c-3 -6 -3 -13 0 -19 c3 6 3 13 0 19z" fill="rgba(236,143,163,.35)"/>
+      </g>
+      <g fill="#ec8fa3"><circle cx="48" cy="196" r="2.6"/><circle cx="54" cy="193" r="2"/><circle cx="312" cy="196" r="2.6"/><circle cx="306" cy="193" r="2"/></g>
+      <g fill="#6f9a4f"><ellipse cx="44" cy="199" rx="4" ry="1.6"/><ellipse cx="316" cy="199" rx="4" ry="1.6"/></g>
+    </svg>`;
+  }
+
+  window.ART = { icon, toran, corner, elephants, scroll, rituals, palace };
 })();

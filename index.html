@@ -168,7 +168,8 @@ p.lead{color:var(--muted);font-size:1.08rem;max-width:380px;margin:0 auto}
 .blessing{font-style:italic;color:var(--muted);margin-bottom:12px}
 .gp{display:grid;gap:6px;font-size:1.05rem;color:var(--ink);line-height:1.4}
 .gp .and{font-style:italic;color:var(--gold-d)}
-.parents{color:var(--ink);font-size:1.08rem;line-height:1.45;max-width:400px;margin:0 auto}
+.parents{color:var(--ink);font-size:1.08rem;line-height:1.45;max-width:400px;margin:14px auto 0}
+.gp{margin-top:2px}
 .parents b{font-weight:600}
 .big-name{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(2.8rem,13vw,3.4rem);line-height:1.1;color:var(--rose);margin-top:14px}
 .with{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--gold-d);line-height:1.3}
@@ -240,7 +241,10 @@ p.lead{color:var(--muted);font-size:1.08rem;max-width:380px;margin:0 auto}
 .venue-card{margin:8px auto 0;max-width:420px}
 .venue-name{font-family:"Cinzel";font-size:1.15rem;color:var(--rose);letter-spacing:.06em}
 .venue-addr{color:var(--muted);margin:6px 0 18px}
-.venue-art{width:100%;max-width:360px;height:auto;margin:0 auto 18px;display:block}
+.venue-art{width:100%;max-width:380px;margin:0 auto 14px}
+.venue-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 4px 10px rgba(154,115,48,.18))}
+.venue-art .vfill{opacity:0;transition:opacity 1.6s ease 1.2s}
+section.in .venue-art .vfill{opacity:1}
 .map{width:100%;height:240px;border:0;border-radius:14px;box-shadow:0 0 0 1px var(--gold),0 0 0 6px var(--paper),0 0 0 7px rgba(201,162,74,.5);filter:sepia(.25) saturate(.9)}
 .map-btn{margin-top:22px}
 
@@ -258,7 +262,24 @@ p.lead{color:var(--muted);font-size:1.08rem;max-width:380px;margin:0 auto}
 .rsvp-card{max-width:420px;margin:44px auto 0;text-align:left;background:#fffbf5;border:1px solid rgba(201,162,74,.5);border-radius:22px;padding:8px 22px 24px;box-shadow:0 14px 32px rgba(110,40,30,.1);position:relative}
 .rsvp-card .rsvp-mini{width:70px;height:70px;margin:-44px auto 0;display:block}
 .rsvp-card .rsvp-mini svg{width:100%;height:100%;filter:drop-shadow(0 6px 10px rgba(90,15,28,.3))}
-.rsvp-card .btn{width:100%;justify-content:center;margin-top:24px;padding:14px}
+.rsvp-card .btn{width:100%;justify-content:center;margin-top:18px;padding:14px}
+.rs{border:1px solid rgba(201,162,74,.45);border-radius:16px;padding:14px 16px 16px;margin:18px 0 0;background:rgba(255,255,255,.55);min-width:0}
+.rs legend{display:flex;align-items:center;gap:10px;padding:0 8px;font-family:"Playfair Display",serif;font-weight:600;font-size:1.08rem;color:var(--rose)}
+.rs-n{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#d9b25e,#a87b2c);color:#fffaf0;font:600 .8rem "Cinzel",serif;box-shadow:0 2px 6px rgba(154,115,48,.35)}
+.rs label{margin-top:12px}
+.rs input,.rs textarea{margin-top:2px}
+.rs .choice{margin-top:4px}
+.rs-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.rs-two>div{min-width:0}
+.rs-two input{width:100%;max-width:100%;box-sizing:border-box}
+.rs input[type=date]::-webkit-calendar-picker-indicator,.rs input[type=time]::-webkit-calendar-picker-indicator{opacity:.55;margin-left:0}
+.rs-two label{margin-top:4px}
+.rs input[type=date],.rs input[type=time]{padding:10px 10px;font-size:1rem;min-height:46px;-webkit-appearance:none;appearance:none}
+.rs-note{margin-top:6px;font-size:.9rem;font-style:italic;color:var(--muted);line-height:1.35}
+#fAadhaar{letter-spacing:.18em;font-family:"Cinzel",serif}
+.rs-err{color:#b3263a;font-style:italic;min-height:1.2em;margin-top:10px;text-align:center}
+.rs input.bad{border-color:#b3263a;box-shadow:0 0 0 2px rgba(179,38,58,.15)}
+body.hi .rs legend{font-family:"Tiro Devanagari Hindi",serif}
 .rsvp-seal{width:130px;height:130px;margin:20px auto 6px;cursor:pointer;display:block;background:none;border:0;transition:transform .3s}
 .rsvp-seal:hover{transform:scale(1.06) rotate(-4deg)}
 .rsvp-seal svg{width:100%;height:100%;filter:drop-shadow(0 10px 14px rgba(90,15,28,.35))}
@@ -280,7 +301,7 @@ p.lead{color:var(--muted);font-size:1.08rem;max-width:380px;margin:0 auto}
 .sheet .x{position:absolute;right:18px;top:14px;border:0;background:none;font-size:1.8rem;color:var(--muted);cursor:pointer}
 .sheet-wrap{position:relative;width:100%;max-width:520px}
 label{display:block;font-family:"Cinzel";font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d);margin:18px 0 6px}
-input[type=text],input[type=number],textarea,select{width:100%;padding:12px 14px;border:1px solid rgba(154,115,48,.45);border-radius:10px;background:#fffaf1;font:inherit;font-size:1.05rem;color:var(--ink)}
+input[type=text],input[type=number],input[type=date],input[type=time],textarea,select{width:100%;padding:12px 14px;border:1px solid rgba(154,115,48,.45);border-radius:10px;background:#fffaf1;font:inherit;font-size:1.05rem;color:var(--ink)}
 input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
 .choice{display:flex;gap:10px}
 .choice label{flex:1;margin:0;text-transform:none;letter-spacing:0;font:1rem "Cormorant Garamond";color:var(--ink);border:1px solid rgba(154,115,48,.45);border-radius:10px;padding:11px 12px;cursor:pointer;display:flex;gap:8px;align-items:center;background:#fffaf1}
@@ -407,6 +428,8 @@ body.hi .tap,body.hi .scroll-cue{font-size:1rem}body.hi label{font-size:.95rem}
 .chap-row b{font-family:"Playfair Display",serif;font-weight:600;color:var(--rose);font-size:1.06rem;line-height:1.25}
 .chap-row .tm{font-family:"Playfair Display",serif;font-weight:600;color:var(--ink);font-size:.95rem;text-align:right;white-space:nowrap}
 .chap-row .tm small{display:block;font-family:"Cormorant Garamond",serif;font-weight:400;font-style:italic;color:var(--muted)}
+.chap-when{text-align:center;font-family:"Playfair Display",serif;font-weight:600;color:var(--ink);font-size:1rem}
+body.hi .chap-when{font-family:"Tiro Devanagari Hindi",serif}
 .chap-venue{text-align:center;color:var(--muted);font-size:1rem;margin-top:2px}
 body.hi .chap-title,body.hi .chap-sub,body.hi .chap-label,body.hi .chap-desc,body.hi .chap-date,body.hi .chap-btn,body.hi .chap-row b,body.hi .chap-row .tm,body.hi .chap-row .tm small,body.hi .chap-venue,body.hi .hero-kicker,body.hi .std-title,body.hi .std-please,body.hi .std-month,body.hi .cd-kicker{font-family:"Tiro Devanagari Hindi","Playfair Display",serif;font-style:normal;letter-spacing:0;text-transform:none}
 body.hi .chap-sub,body.hi .chap-label,body.hi .chap-btn,body.hi .std-please,body.hi .std-month,body.hi .cd-kicker,body.hi .hero-kicker{font-size:.9rem}
@@ -463,8 +486,7 @@ body.hi .chap-row .tm{white-space:normal}
         <g stroke="url(#gg)" stroke-width=".8" fill="none"><path d="M14 456 h272"/><path d="M40 448 q14-20 28 0 q14-20 28 0 q14-20 28 0 q14-20 26 0 q14-20 28 0 q14-20 28 0 q14-20 28 0 q14-20 26 0"/></g>
       </svg>
       <div class="arch-inner">
-        <svg class="ganesh-ico rv" viewBox="0 0 64 72" fill="none" stroke="#ecd59a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-label="Jain symbol"><circle cx="32" cy="4" r="2" fill="#ecd59a" stroke="none"/><path d="M22 10 q10 8 20 0"/><circle cx="24" cy="18" r="1.8" fill="#ecd59a" stroke="none"/><circle cx="32" cy="16.5" r="1.8" fill="#ecd59a" stroke="none"/><circle cx="40" cy="18" r="1.8" fill="#ecd59a" stroke="none"/><path d="M32 23 v12 M26 29 h12 M32 23 h6 M38 29 v6 M32 35 h-6 M26 29 v-6"/><path d="M23 70 V50 q0-3 2-3 t2 3 V45 q0-3 2-3 t2 3 v-1 q0-3 2-3 t2 3 v1 q0-3 2-3 t2 3 v4 q0-3 2-3 t2 3 v14 q0 9 -9 9 z"/><circle cx="32" cy="59" r="4.5"/><path d="M32 54.5 v9 M27.5 59 h9"/></svg>
-        <div class="ganesh hindi rv">॥ श्री 1008 आदिनाथाय नमः ॥</div>
+        
         <div class="rv d1"><div class="shubh hindi gold-text">शुभ विवाह</div></div>
         <div class="rv d2"><div class="hero-names gold-text" id="heroNames" data-i18n="heroNames">Ritika<span class="amp">weds</span>Pritesh</div></div>
         <div class="hero-date rv d3">10 · 02 · 2027<small data-i18n="wed">Wednesday</small></div>
@@ -491,22 +513,17 @@ body.hi .chap-row .tm{white-space:normal}
   <section id="invite" class="paper deco">
     <div class="edge top"></div>
     <div class="toran" data-toran></div>
-    <div class="mantra hindi rv">॥ श्री 1008 आदिनाथाय नमः ॥</div>
-    <div class="navkar rv" data-i18n="navkar">Namo Arihantanam<br>Namo Siddhanam<br>Namo Ayariyanam<br>Namo Uvajjhayanam<br>Namo Loe Savva Sahunam <span class="hindi" style="font-style:normal">॥</span></div>
-    <div class="kuldevi rv" data-i18n="kuldevi">॥ Shri Kuldevi / Kuldevta Prasanna ॥</div>
     <div class="values rv"><span data-i18n="v1">Live Pure</span><span data-i18n="v2">Be Kind</span><span data-i18n="v3">Be Non-Violent</span></div>
     <svg class="divider rv" data-divider></svg>
     <p class="blessing rv" data-i18n="blessing">With the blessings of our beloved Grandparents</p>
-    <div class="gp rv">
-      <div data-i18n="gp1">Shri Shridhar Khasgiwala &amp; Shrimati Sumangala Khasgiwala</div>
-      <div class="and" data-i18n="and">and</div>
-      <div data-i18n="gp2">Shri Chindu Ghanvat &amp; Shrimati Savitra Bai Ghanvat</div>
-    </div>
-    <svg class="divider rv" data-divider></svg>
+    <div class="gp rv" data-i18n="gp1">Shri Shridhar Khasgiwala &amp; Shrimati Sumangala Khasgiwala</div>
     <p class="parents rv" data-i18n="parents"><b>Shri Rajiv Khasgiwala &amp; Shrimati Ranjana Khasgiwala</b><br>cordially invite you to celebrate the wedding<br>of their beloved daughter</p>
+    <svg class="divider rv" data-divider></svg>
     <div class="big-name rv" data-i18n="bride">Ritika</div>
     <div class="with rv" data-i18n="with">weds</div>
     <div class="big-name rv" style="margin-top:0" data-i18n="groom">Pritesh</div>
+    <svg class="divider rv" data-divider></svg>
+    <div class="son rv" data-i18n="grandson"><small>Grandson of</small>Shri Chindu Ghanvat &amp; Shrimati Savitra Bai Ghanvat</div>
     <div class="son rv" data-i18n="son"><small>Son of</small>Shri Santosh Ghanvat &amp; Shrimati Shilpa Ghanvat</div>
     <p class="quote rv" data-i18n="quote">Two souls, one beautiful journey…<br>We would be honoured by your presence and blessings on this auspicious occasion.</p>
     <div class="rp rv">R <span>♥</span> P</div>
@@ -553,14 +570,7 @@ body.hi .chap-row .tm{white-space:normal}
     <h2 class="rv" data-i18n="venue">The venue</h2>
     <svg class="divider rv" data-divider></svg>
     <div class="venue-card">
-      <svg class="venue-art rv" viewBox="0 0 360 150" fill="none" stroke="#9a7330" stroke-width="1.1">
-        <path d="M10 140 H350"/><path d="M40 140 V80 H320 V140"/><path d="M30 80 H330 L320 70 H40 Z"/>
-        <path d="M150 70 Q150 30 180 18 Q210 30 210 70"/><path d="M180 18 V6"/><circle cx="180" cy="5" r="2" fill="#9a7330"/>
-        <path d="M70 70 Q70 52 82 46 Q94 52 94 70"/><path d="M266 70 Q266 52 278 46 Q290 52 290 70"/><path d="M82 46 V38"/><path d="M278 46 V38"/>
-        <path d="M160 140 V108 Q180 88 200 108 V140"/>
-        <g><path d="M60 140 V112 Q72 98 84 112 V140"/><path d="M104 140 V112 Q116 98 128 112 V140"/><path d="M232 140 V112 Q244 98 256 112 V140"/><path d="M276 140 V112 Q288 98 300 112 V140"/></g>
-        <path d="M20 140 V60 M14 60 Q20 44 26 60 Z M340 140 V60 M334 60 Q340 44 346 60 Z"/>
-      </svg>
+      <div class="venue-art rv" data-palace></div>
       <div class="venue-sub rv" data-i18n="venueSub">Venue for all functions</div>
       <div class="venue-name rv" data-i18n="venueName">Harmony Garden</div>
       <div class="venue-addr rv" data-i18n="venueAddr">Sindhi Colony, Ratlam Road, Banswara, Rajasthan</div>
@@ -594,22 +604,48 @@ body.hi .chap-row .tm{white-space:normal}
     <p class="lead rv" data-i18n="rsvpLead">To help us prepare for a joyful celebration, please let us know if you can join us.</p>
     <div class="rsvp-card rv">
       <div class="rsvp-mini" data-seal="RSVP" aria-hidden="true"></div>
-    <form id="rsvpForm">
-      <label for="fName" data-i18n="fName">Your name</label>
-      <input type="text" id="fName" required autocomplete="name" data-ph="fNamePh" placeholder="Full name">
-      <label data-i18n="fAtt">Will you be attending?</label>
-      <div class="choice">
-        <label><input type="radio" name="att" value="yes" checked> <span data-i18n="yes">Joyfully accept</span></label>
-        <label><input type="radio" name="att" value="no"> <span data-i18n="no">Regretfully decline</span></label>
-      </div>
-      <div id="attendBlock">
+    <form id="rsvpForm" novalidate>
+      <fieldset class="rs">
+        <legend><span class="rs-n">1</span><span data-i18n="rs1">Guest Name</span></legend>
+        <input type="text" id="fName" required autocomplete="name" maxlength="80" data-ph="fNamePh" placeholder="Full name" aria-label="Guest name">
         <label for="fCount" data-i18n="fCount">Number of guests</label>
         <input type="number" id="fCount" min="1" max="20" value="1" inputmode="numeric">
-        <label data-i18n="fEvents">Which days will you attend?</label>
-        <div class="events-check" id="evChecks"></div>
+      </fieldset>
+      <div id="travelBlock">
+        <fieldset class="rs">
+          <legend><span class="rs-n">2</span><span data-i18n="rs2">Aadhaar Card Details</span></legend>
+          <input type="text" id="fAadhaar" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="XXXX XXXX XXXX" aria-label="Aadhaar number" aria-describedby="aadhaarNote">
+          <p class="rs-note" id="aadhaarNote" data-i18n="aadhaarNote">12-digit Aadhaar number of the main guest, needed for hotel check-in. Shared only with the family.</p>
+        </fieldset>
+        <fieldset class="rs">
+          <legend><span class="rs-n">3</span><span data-i18n="rs3">Arrival in Banswara</span></legend>
+          <div class="rs-two">
+            <div><label for="fArrD" data-i18n="date">Date</label><input type="date" id="fArrD" min="2027-02-01" max="2027-02-15" value="2027-02-09"></div>
+            <div><label for="fArrT" data-i18n="time">Time</label><input type="time" id="fArrT"></div>
+          </div>
+        </fieldset>
+        <fieldset class="rs">
+          <legend><span class="rs-n">4</span><span data-i18n="rs4">Departure from Banswara</span></legend>
+          <div class="rs-two">
+            <div><label for="fDepD" data-i18n="date">Date</label><input type="date" id="fDepD" min="2027-02-01" max="2027-02-20" value="2027-02-10"></div>
+            <div><label for="fDepT" data-i18n="time">Time</label><input type="time" id="fDepT"></div>
+          </div>
+        </fieldset>
       </div>
-      <label for="fMsg" data-i18n="fMsg">Blessings for the couple (optional)</label>
-      <textarea id="fMsg" rows="3" data-ph="fMsgPh" placeholder="Write a little note…"></textarea>
+      <fieldset class="rs">
+        <legend><span class="rs-n">5</span><span data-i18n="rs5">RSVP Confirmation</span></legend>
+        <div class="choice">
+          <label><input type="radio" name="att" value="yes" checked> <span data-i18n="yes">Joyfully accept</span></label>
+          <label><input type="radio" name="att" value="no"> <span data-i18n="no">Regretfully decline</span></label>
+        </div>
+        <div id="attendBlock">
+          <label data-i18n="fEvents">Which days will you attend?</label>
+          <div class="events-check" id="evChecks"></div>
+        </div>
+        <label for="fMsg" data-i18n="fMsg">Blessings for the couple (optional)</label>
+        <textarea id="fMsg" rows="3" data-ph="fMsgPh" placeholder="Write a little note…"></textarea>
+      </fieldset>
+      <div class="rs-err" id="rsErr" role="alert"></div>
       <button class="btn solid" type="submit" data-i18n="fSend">Send RSVP</button>
     </form>
     <div class="thanks" id="thanks" hidden><h3 data-i18n="thanks">Thank you!</h3><p id="thanksMsg">Your response has been noted.</p></div>
@@ -672,7 +708,7 @@ const CONFIG = {
       sub:"Haldi & Carnival", sub_hi:"हल्दी एवं कार्निवल",
       desc:"A splash of turmeric, a riot of colours, games and laughter under the afternoon sun.",
       desc_hi:"हल्दी के रंग, खेल-मस्ती और ढेर सारी हँसी — दोपहर की सुनहरी धूप में।",
-      date:"Tuesday, 9 February 2027 · 2:00 PM onwards", date_hi:"मंगलवार, 9 फ़रवरी 2027 · दोपहर 2:00 से",
+      date:"Tuesday, 9 February 2027", date_hi:"मंगलवार, 9 फ़रवरी 2027", hideDate:true,
       events:[ { name:"Haldi & Carnival", name_hi:"हल्दी एवं कार्निवल", time:"2:00 PM", time_hi:"दोपहर 2:00", sub:"onwards", sub_hi:"से", icon:"haldi" } ]},
     { img:"assets/sangeet.webp", pos:"50% 40%",
       label:"Chapter III · The Sangeet", label_hi:"अध्याय III · संगीत",
@@ -680,7 +716,7 @@ const CONFIG = {
       sub:"Sangeet Evening & Dinner", sub_hi:"संगीत संध्या एवं रात्रि भोज",
       desc:"An evening of music, dance and dinner — come ready to celebrate!",
       desc_hi:"संगीत, नृत्य और रात्रि भोज की एक यादगार शाम — झूमने के लिए तैयार रहिए!",
-      date:"Tuesday, 9 February 2027 · 6:00 PM onwards", date_hi:"मंगलवार, 9 फ़रवरी 2027 · शाम 6:00 से",
+      date:"Tuesday, 9 February 2027", date_hi:"मंगलवार, 9 फ़रवरी 2027", hideDate:true,
       events:[ { name:"Sangeet Evening & Dinner", name_hi:"संगीत संध्या एवं रात्रि भोज", time:"6:00 PM", time_hi:"शाम 6:00", sub:"onwards", sub_hi:"से", icon:"music" } ]},
     { img:"assets/wedding.webp", pos:"50% 50%",
       label:"Chapter IV · The Sacred Union", label_hi:"अध्याय IV · पवित्र बंधन",
@@ -691,7 +727,7 @@ const CONFIG = {
       date:"Wednesday, 10 February 2027", date_hi:"बुधवार, 10 फ़रवरी 2027",
       events:[
         { name:"Baraat Welcome", name_hi:"बारात स्वागत", time:"11:00 AM", time_hi:"सुबह 11:00", icon:"horse" },
-        { name:"Lagna Muhurat", name_hi:"लग्न मुहूर्त", time:"12:30 PM", time_hi:"दोपहर 12:30", icon:"fire", main:true },
+        { name:"Lagna Muhurat", name_hi:"लग्न मुहूर्त", time:"12:10 PM", time_hi:"दोपहर 12:10", icon:"fire", main:true },
         { name:"Ashirwad & Lunch", name_hi:"आशीर्वाद एवं भोजन", time:"12:30 PM", time_hi:"दोपहर 12:30", sub:"onwards", sub_hi:"से", icon:"namaste" },
       ]},
   ],
@@ -756,6 +792,7 @@ $$("[data-divider]").forEach(el => {
 /* decorations */
 $$("[data-toran]").forEach(el => el.innerHTML = ART.toran());
 $$("[data-scroll]").forEach(el => el.innerHTML = ART.scroll());
+$$("[data-palace]").forEach(el => el.innerHTML = ART.palace());
 $$("[data-corner]").forEach(el => el.innerHTML = ART.corner());
 $$("[data-elephants]").forEach(el => el.innerHTML = ART.elephants());
 
@@ -777,9 +814,10 @@ function renderSchedule() {
       <div class="chap-sub">${esc(L(c,"sub"))}</div>
       <div class="chap-dia"></div>
       <p class="chap-desc">${esc(L(c,"desc"))}</p>
-      <div class="chap-date">${esc(L(c,"date"))}</div>
+      ${c.hideDate ? "" : `<div class="chap-date">${esc(L(c,"date"))}</div>`}
       <button class="chap-btn" type="button" aria-expanded="false" aria-controls="chap${i}">${T("details")}</button>
       <div class="chap-more" id="chap${i}" hidden>
+        <div class="chap-when">🗓 ${esc(L(c,"date"))}</div>
         ${c.events.map(e => `<div class="chap-row ${e.main ? "main" : ""}"><div class="ic">${ART.icon(e.icon)}</div><b>${esc(L(e,"name"))}</b><div class="tm">${esc(L(e,"time"))}${e.sub ? `<small>${esc(L(e,"sub"))}</small>` : ""}</div></div>`).join("")}
         <div class="chap-venue">📍 ${esc(L(CONFIG,"venueShort"))}</div>
       </div>
@@ -921,14 +959,33 @@ env.addEventListener("click", openEnvelope);
 env.addEventListener("keydown", e => { if (e.key==="Enter"||e.key===" ") { e.preventDefault(); openEnvelope(); } });
 
 /* RSVP */
-$$("input[name=att]").forEach(r => r.onchange = () => $("#attendBlock").hidden = r.value === "no" && r.checked);
+function syncAttend() {
+  const no = $("input[name=att][value=no]").checked;
+  $("#attendBlock").hidden = no; $("#travelBlock").hidden = no;
+}
+$$("input[name=att]").forEach(r => r.onchange = syncAttend);
+$("#fAadhaar").addEventListener("input", e => {
+  const d = e.target.value.replace(/\D/g, "").slice(0, 12);
+  e.target.value = d.replace(/(\d{4})(?=\d)/g, "$1 ");
+  e.target.classList.remove("bad");
+});
+const fmtDate = v => v ? new Date(v + "T00:00").toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short", year: "numeric" }) : "—";
+const fmtTime = v => { if (!v) return ""; const [h, m] = v.split(":").map(Number); return `${(h % 12) || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`; };
 $("#rsvpForm").onsubmit = e => {
   e.preventDefault();
+  const err = m => { $("#rsErr").textContent = m; };
   const name = $("#fName").value.trim(), yes = $("input[name=att]:checked").value === "yes";
+  const aadhaar = $("#fAadhaar").value.replace(/\D/g, "");
+  if (name.length < 2) { $("#fName").focus(); return err(T("needName")); }
+  if (yes && aadhaar.length !== 12) { $("#fAadhaar").classList.add("bad"); $("#fAadhaar").focus(); return err(T("needAadhaar")); }
+  err("");
   const evs = $$("#evChecks input:checked").map(i => i.value).join(", ");
   const msg = $("#fMsg").value.trim();
-  const text = `💌 RSVP — ${CONFIG.bride} weds ${CONFIG.groom}\n\nName: ${name}\nAttending: ${yes ? "Yes, joyfully! 🎉" : "Sorry, can't make it 🙏"}`
-    + (yes ? `\nGuests: ${$("#fCount").value}\nEvents: ${evs || "—"}` : "")
+  const text = `💌 RSVP — ${CONFIG.bride} weds ${CONFIG.groom}\n\nGuest name: ${name}\nRSVP: ${yes ? "Joyfully accepts 🎉" : "Regretfully declines 🙏"}`
+    + (yes ? `\nGuests: ${$("#fCount").value}\nAadhaar: ${aadhaar.replace(/(\d{4})(?=\d)/g, "$1 ")}`
+      + `\nArrival in Banswara: ${fmtDate($("#fArrD").value)} ${fmtTime($("#fArrT").value)}`
+      + `\nDeparture from Banswara: ${fmtDate($("#fDepD").value)} ${fmtTime($("#fDepT").value)}`
+      + `\nDays attending: ${evs || "—"}` : "")
     + (msg ? `\n\nMessage: ${msg}` : "");
   if (CONFIG.whatsapp) window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`, "_blank");
   $("#rsvpForm").hidden = true; $("#thanks").hidden = false;
