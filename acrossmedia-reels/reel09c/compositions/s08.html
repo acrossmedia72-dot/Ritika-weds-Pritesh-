@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s08-pulse">
+    
+<div class="ch"><div class="ch1">Search kare</div><div class="ch2">toh lage...</div></div>
+<div id="s08-res" class="box" style="left:80px;top:500px;width:920px;height:230px;padding:22px 30px">
+  <div style="font-family:Bangers;font-size:56px;color:#3D5CFF">YOUR BRAND · OFFICIAL SITE</div>
+  <div style="font-family:Bangers;font-size:50px;color:#0A0A0F"><span style="color:#FFD400;-webkit-text-stroke:3px #0A0A0F;paint-order:stroke fill">★★★★★</span> 4.9 · RERA ✓ · 12 DELIVERED</div></div>
+<div id="s08-p" style="position:absolute;left:90px;top:900px"><svg viewBox="0 0 200 300" width="330" height="495"><g stroke="#0A0A0F" stroke-width="8" stroke-linejoin="round"><path d="M20 300 v-70 q0 -60 80 -60 q80 0 80 60 v70 z" fill="#3D5CFF"/><path d="M100 172 l-14 22 14 70 14 -70 z" fill="#FFD400"/><circle cx="100" cy="100" r="62" fill="#F4C9A0"/><path d="M40 92 q10 -64 70 -58 q50 6 50 58 q-30 -26 -66 -20 q-30 4 -54 20z" fill="#0A0A0F"/><circle cx="80" cy="108" r="7" fill="#0A0A0F" stroke="none"/><circle cx="120" cy="108" r="7" fill="#0A0A0F" stroke="none"/><path d="M80 134 q20 16 40 0" fill="none"/></g></svg></div>
+<div id="s08-t" class="bub" style="left:420px;top:780px;width:600px;height:380px"><svg viewBox="0 0 600 380" width="600" height="380" style="position:absolute;left:0;top:0;overflow:visible"><ellipse cx="309.0" cy="200.0" rx="292.0" ry="182.0" fill="#0A0A0F"/><ellipse cx="300.0" cy="190.0" rx="292.0" ry="182.0" fill="#fff" stroke="#0A0A0F" stroke-width="8"/><circle cx="132" cy="402" r="18" fill="#fff" stroke="#0A0A0F" stroke-width="7"/><circle cx="108" cy="442" r="11" fill="#fff" stroke="#0A0A0F" stroke-width="6"/></svg><span style="font-size:80px;color:#0A0A0F">YE SERIOUS BUILDER HAI!</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s08-pulse",{x:0,y:0},0);
+      tl.fromTo("#s08-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s08-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s08-res",{opacity:0,y:100},{opacity:1,y:0,duration:0.4,ease:"expo.out"},1.0);
+tl.fromTo("#s08-p",{opacity:0,y:200},{opacity:1,y:0,duration:.45,ease:"expo.out"},0.2);
+tl.fromTo("#s08-t",{opacity:0,scale:.3,rotation:-15},{opacity:1,scale:1,rotation:-3,duration:0.38,ease:"back.out(2.6)"},3.0);
+tl.to("#s08-pulse",{keyframes:[{x:-10,y:4,duration:.035},{x:8,y:-5,duration:.035},{x:-6,y:3,duration:.035},{x:3,y:-2,duration:.035},{x:0,y:0,duration:.04}]},3.3);
+
+      tl.fromTo("#s08-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},0.895);
+      tl.fromTo("#s08-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},2.925);
+      tl.set({}, {}, 4.749);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

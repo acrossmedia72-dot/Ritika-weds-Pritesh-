@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s10-pulse">
+    
+<div class="ch"><div class="ch1" style="font-size:128px">Shoot plan</div><div class="ch2" style="font-size:128px">chahiye?</div></div>
+<div id="s10-cm" class="box" style="left:80px;top:520px;width:920px;height:230px;border-radius:30px">
+  <div style="position:absolute;left:30px;top:40px;width:140px;height:140px;border-radius:50%;background:#FFD400;border:7px solid #0A0A0F"></div>
+  <div style="position:absolute;left:200px;top:34px;font-family:Bangers;font-size:40px;color:#56586a;letter-spacing:.04em">ADD A COMMENT…</div>
+  <div style="position:absolute;left:200px;top:84px;font-family:Bangers;font-size:110px;line-height:1;color:#3D5CFF;text-shadow:5px 5px 0 #0A0A0F"><span id="s10-ty"></span><span id="s10-car" style="color:#0A0A0F">|</span></div>
+</div>
+<div id="s10-b" class="burst" style="left:560px;top:690px;width:460px;height:377px;"><svg viewBox="0 0 460 377" width="460" height="377" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="230.0,9.0 261.4,85.0 338.9,20.0 320.9,105.1 415.5,84.5 350.0,151.5 449.4,166.9 360.3,201.4 449.0,256.0 342.8,251.8 379.5,325.5 289.7,280.8 282.9,362.8 230.0,295.1 173.9,373.2 166.3,287.1 80.5,325.5 124.4,247.7 23.4,252.2 99.7,201.4 -2.6,165.6 101.8,149.0 44.5,84.5 144.9,110.5 127.3,29.6 198.6,85.0" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="230.0,9.0 261.4,85.0 338.9,20.0 320.9,105.1 415.5,84.5 350.0,151.5 449.4,166.9 360.3,201.4 449.0,256.0 342.8,251.8 379.5,325.5 289.7,280.8 282.9,362.8 230.0,295.1 173.9,373.2 166.3,287.1 80.5,325.5 124.4,247.7 23.4,252.2 99.7,201.4 -2.6,165.6 101.8,149.0 44.5,84.5 144.9,110.5 127.3,29.6 198.6,85.0" fill="#F2263F" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:70px;color:#fff">COMMENT<br>SHOOT!</span></div>
+<div id="s10-f" class="box" style="left:140px;top:1000px;width:800px;height:340px;border-radius:34px;background:#3D5CFF">
+  <div style="position:absolute;left:34px;top:40px;width:150px;height:150px;border-radius:50%;background:#fff;border:7px solid #0A0A0F;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 400 400" width="120" height="120"><path d="M200 70 L120 330 M200 70 L280 330" stroke="#0A0A0F" stroke-width="34" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#3D5CFF" stroke-width="26"/></svg></div>
+  <div style="position:absolute;left:214px;top:38px;font-family:Bangers;font-size:72px;line-height:1;color:#fff;text-shadow:5px 5px 0 #0A0A0F">ACROSSMEDIA</div>
+  <div style="position:absolute;left:216px;top:118px;font-family:Bangers;font-size:36px;color:#FFD400;letter-spacing:.05em">REAL ESTATE MARKETING TIPS</div>
+  <div id="s10-btn" style="position:absolute;left:214px;top:200px;width:330px;height:96px;border-radius:20px;background:#FFD400;border:7px solid #0A0A0F;box-shadow:7px 7px 0 #0A0A0F;font-family:Bangers;font-size:60px;text-align:center;line-height:84px;color:#0A0A0F">FOLLOW</div>
+</div>
+<div id="s10-cur" style="position:absolute;left:600px;top:1250px"><svg viewBox="0 0 24 24" width="110" height="110"><path d="M4 2l16 9-7 2-3 7z" fill="#fff" stroke="#0A0A0F" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s10-pulse",{x:0,y:0},0);
+      tl.fromTo("#s10-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s10-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s10-cm",{opacity:0,y:80},{opacity:1,y:0,duration:0.4,ease:"expo.out"},0.2);
+tl.set("#s10-ty",{textContent:""},0);
+["S","SH","SHO","SHOO","SHOOT"].forEach((t,i)=>tl.set("#s10-ty",{textContent:t},2.7+i*.1));
+tl.fromTo("#s10-car",{opacity:1},{opacity:0,duration:.3,yoyo:true,repeat:14,ease:"steps(1)"},0.3);
+tl.fromTo("#s10-b",{opacity:0,scale:2.4,rotation:16},{opacity:1,scale:1,rotation:8,duration:0.22,ease:"power4.in"},3.1);
+tl.to("#s10-pulse",{keyframes:[{x:-14,y:6,duration:.035},{x:12,y:-7,duration:.035},{x:-8,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},3.32);
+tl.fromTo("#s10-f",{opacity:0,y:160},{opacity:1,y:0,duration:0.4,ease:"expo.out"},3.65);
+tl.fromTo("#s10-cur",{opacity:0,x:260,y:200},{opacity:1,x:-180,y:0,duration:.5,ease:"power3.out"},4.3);
+tl.fromTo("#s10-btn",{scale:1},{scale:.86,duration:.08,yoyo:true,repeat:1},4.85);
+tl.set("#s10-btn",{textContent:"FOLLOWING ✓",background:"#ffffff",fontSize:"46px"},4.95);
+tl.to("#s10-pulse",{keyframes:[{x:-8,y:3,duration:.035},{x:7,y:-4,duration:.035},{x:-4,y:2,duration:.035},{x:2,y:-1,duration:.035},{x:0,y:0,duration:.04}]},4.95);
+
+      tl.fromTo("#s10-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},0.775);
+      tl.fromTo("#s10-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},2.805);
+      tl.fromTo("#s10-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},4.835);
+      tl.set({}, {}, 7.039);
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>

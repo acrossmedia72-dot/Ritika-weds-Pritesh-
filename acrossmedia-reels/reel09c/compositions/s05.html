@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s05-pulse">
+    
+<div class="ch"><div class="ch1">Trust</div><div class="ch1 red" id="s05-h2">toot gaya!</div></div>
+<div id="s05-l" style="position:absolute;left:310px;top:540px;width:460px;height:560px;clip-path:polygon(0 0,52% 0,44% 30%,56% 50%,42% 72%,50% 100%,0 100%)"><svg viewBox="0 0 300 360" width="460" height="552" style="overflow:visible"><g stroke="#0A0A0F" stroke-width="14" stroke-linejoin="round">
+<path d="M150 14 L280 64 V170 Q280 290 150 346 Q20 290 20 170 V64 Z" fill="#3D5CFF"/></g>
+<text x="150" y="215" text-anchor="middle" font-family="Bangers" font-size="96" fill="#fff" stroke="#0A0A0F" stroke-width="6" paint-order="stroke">TRUST</text></svg></div>
+<div id="s05-r" style="position:absolute;left:310px;top:540px;width:460px;height:560px;clip-path:polygon(52% 0,100% 0,100% 100%,50% 100%,42% 72%,56% 50%,44% 30%)"><svg viewBox="0 0 300 360" width="460" height="552" style="overflow:visible"><g stroke="#0A0A0F" stroke-width="14" stroke-linejoin="round">
+<path d="M150 14 L280 64 V170 Q280 290 150 346 Q20 290 20 170 V64 Z" fill="#3D5CFF"/></g>
+<text x="150" y="215" text-anchor="middle" font-family="Bangers" font-size="96" fill="#fff" stroke="#0A0A0F" stroke-width="6" paint-order="stroke">TRUST</text></svg></div>
+<div id="s05-b" class="burst" style="left:100px;top:1000px;width:460px;height:377px;"><svg viewBox="0 0 460 377" width="460" height="377" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="230.0,9.0 259.2,84.6 331.6,17.1 315.5,101.4 406.2,74.3 345.6,143.3 445.5,148.6 361.3,188.5 458.4,230.8 353.5,236.8 406.2,302.7 310.0,270.0 325.9,350.2 259.2,292.4 230.0,378.8 199.5,297.1 132.2,353.5 150.0,270.0 57.2,300.4 111.7,234.8 1.6,230.8 92.9,188.5 10.2,147.8 114.4,143.3 57.2,76.6 148.2,105.1 128.4,17.1 199.5,79.9" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="230.0,9.0 259.2,84.6 331.6,17.1 315.5,101.4 406.2,74.3 345.6,143.3 445.5,148.6 361.3,188.5 458.4,230.8 353.5,236.8 406.2,302.7 310.0,270.0 325.9,350.2 259.2,292.4 230.0,378.8 199.5,297.1 132.2,353.5 150.0,270.0 57.2,300.4 111.7,234.8 1.6,230.8 92.9,188.5 10.2,147.8 114.4,143.3 57.2,76.6 148.2,105.1 128.4,17.1 199.5,79.9" fill="#F2263F" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:110px;color:#fff">CRACK!</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s05-pulse",{x:0,y:0},0);
+      tl.fromTo("#s05-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s05-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s05-l, #s05-r",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.35,ease:"back.out(2)"},0.05);
+tl.fromTo("#s05-l",{x:0,rotation:0},{x:-70,y:40,rotation:-12,duration:.3,ease:"power3.out",immediateRender:false},1.4);
+tl.fromTo("#s05-r",{x:0,rotation:0},{x:70,y:60,rotation:12,duration:.3,ease:"power3.out",immediateRender:false},1.4);
+tl.fromTo("#s05-h2",{opacity:0,scale:2.2,rotation:-6},{opacity:1,scale:1,rotation:-3,duration:0.22,ease:"power4.in"},1.4);
+tl.fromTo("#s05-b",{opacity:0,scale:.3,rotation:-20},{opacity:1,scale:1,rotation:-8,duration:0.32,ease:"back.out(2.6)"},1.45);
+tl.to("#s05-pulse",{keyframes:[{x:-20,y:8,duration:.035},{x:17,y:-10,duration:.035},{x:-11,y:6,duration:.035},{x:6,y:-3,duration:.035},{x:0,y:0,duration:.04}]},1.5);
+
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},2.155);
+      tl.set({}, {}, 2.479);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

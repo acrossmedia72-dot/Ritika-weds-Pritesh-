@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s02-pulse">
+    
+<div id="s02-q" class="bub" style="left:110px;top:400px;width:860px;height:480px"><svg viewBox="0 0 860 480" width="860" height="480" style="position:absolute;left:0;top:0;overflow:visible"><ellipse cx="439.0" cy="250.0" rx="422.0" ry="232.0" fill="#0A0A0F"/><polygon points="636,450 757,550 499,458" fill="#fff" stroke="#0A0A0F" stroke-width="8" stroke-linejoin="round"/><ellipse cx="430.0" cy="240.0" rx="422.0" ry="232.0" fill="#fff" stroke="#0A0A0F" stroke-width="8"/><polygon points="636,450 757,550 499,458" fill="#fff"/></svg><span style="font-size:120px;color:#0A0A0F">WAHAN KYA MILTA HAI?</span></div>
+<div id="s02-m" class="sfx" style="left:0;width:1080px;text-align:center;top:930px;font-size:420px">?!</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s02-pulse",{x:0,y:0},0);
+      tl.fromTo("#s02-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s02-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s02-q",{opacity:0,scale:.3,rotation:-15},{opacity:1,scale:1,rotation:-3,duration:0.36,ease:"back.out(2.6)"},0.05);
+tl.fromTo("#s02-m",{opacity:0,scale:2.6,rotation:12},{opacity:1,scale:1,rotation:6,duration:0.2,ease:"power4.in"},0.9);
+tl.to("#s02-pulse",{keyframes:[{x:-18,y:7,duration:.035},{x:15,y:-9,duration:.035},{x:-10,y:5,duration:.035},{x:5,y:-3,duration:.035},{x:0,y:0,duration:.04}]},1.1);
+
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},0.585);
+      tl.set({}, {}, 1.649);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

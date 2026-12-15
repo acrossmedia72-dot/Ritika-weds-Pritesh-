@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s09-pulse">
+    
+<div class="ch"><div class="ch1">Trust jeet rahi</div><div class="ch2 red" id="s09-h2">ya kho rahi?</div></div>
+<div id="s09-sw" style="position:absolute;left:90px;top:620px;width:900px;height:300px;border-radius:150px;border:10px solid #0A0A0F;box-shadow:14px 14px 0 #0A0A0F;overflow:hidden;display:flex">
+  <div style="flex:1;background:#3D5CFF;font-family:Bangers;font-size:110px;color:#fff;text-align:center;line-height:280px;text-shadow:5px 5px 0 #0A0A0F">JEET</div>
+  <div style="flex:1;background:#F2263F;font-family:Bangers;font-size:110px;color:#fff;text-align:center;line-height:280px;text-shadow:5px 5px 0 #0A0A0F">KHO</div></div>
+<div id="s09-k" style="position:absolute;left:470px;top:600px;width:340px;height:340px;border-radius:50%;background:#fff;border:10px solid #0A0A0F;box-shadow:10px 10px 0 #0A0A0F;
+  display:flex;align-items:center;justify-content:center;font-family:Bangers;font-size:190px;color:#0A0A0F">?</div>
+<div id="s09-b" class="burst" style="left:300px;top:1010px;width:480px;height:393px;"><svg viewBox="0 0 480 393" width="480" height="393" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="240.0,9.0 272.8,88.4 353.8,20.5 335.0,109.4 433.9,87.9 365.4,157.9 469.3,173.9 376.2,209.9 468.9,267.0 357.9,262.6 396.2,339.7 302.3,292.9 295.3,378.6 240.0,307.9 181.4,389.5 173.4,299.5 83.8,339.7 129.6,258.4 24.0,263.0 103.8,209.9 -3.1,172.5 106.0,155.3 46.1,87.9 151.0,115.0 132.6,30.5 207.2,88.4" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="240.0,9.0 272.8,88.4 353.8,20.5 335.0,109.4 433.9,87.9 365.4,157.9 469.3,173.9 376.2,209.9 468.9,267.0 357.9,262.6 396.2,339.7 302.3,292.9 295.3,378.6 240.0,307.9 181.4,389.5 173.4,299.5 83.8,339.7 129.6,258.4 24.0,263.0 103.8,209.9 -3.1,172.5 106.0,155.3 46.1,87.9 151.0,115.0 132.6,30.5 207.2,88.4" fill="#FFD400" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:68px;color:#0A0A0F">AAPKI WEBSITE?</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s09-pulse",{x:0,y:0},0);
+      tl.fromTo("#s09-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s09-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s09-sw",{opacity:0,y:100},{opacity:1,y:0,duration:0.4,ease:"expo.out"},0.1);
+tl.fromTo("#s09-k",{x:-330},{x:-330,duration:.01},0);
+tl.to("#s09-k",{x:-200,duration:.3,ease:"back.out(2)"},0.3);
+tl.to("#s09-k",{x:-400,duration:.3,ease:"back.out(2)"},1.65);
+tl.fromTo("#s09-h2",{opacity:0,scale:2,rotation:-6},{opacity:1,scale:1,rotation:-3,duration:0.22,ease:"power4.in"},2.62);
+tl.to("#s09-k",{x:0,duration:.35,ease:"back.out(2)"},2.62);
+tl.to("#s09-k",{x:-100,duration:.45,ease:"elastic.out(1,.4)"},3.0);
+tl.fromTo("#s09-b",{opacity:0,scale:.3,rotation:-16},{opacity:1,scale:1,rotation:-4,duration:0.32,ease:"back.out(2.6)"},1.0);
+
+      tl.fromTo("#s09-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},2.245);
+      tl.set({}, {}, 3.649);
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>

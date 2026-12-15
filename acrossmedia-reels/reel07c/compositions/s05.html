@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s05-pulse">
+    
+<div class="ch"><div class="ch1">Detail</div><div class="ch2">shots!</div></div>
+<div id="s05-a" class="box" style="left:80px;top:520px;width:420px;height:300px;background:#fff"><div style="position:absolute;left:150px;top:36px"><svg viewBox="0 0 120 120" width="120" height="120"><path d="M20 50 h50 a22 22 0 0 1 22 22 v10" fill="none" stroke="#0A0A0F" stroke-width="16" stroke-linecap="round"/><path d="M20 50 h50 a22 22 0 0 1 22 22 v10" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><rect x="34" y="26" width="26" height="14" rx="4" fill="#FFD400" stroke="#0A0A0F" stroke-width="5"/><path d="M92 92 q-6 10 0 14 q6 -4 0 -14" fill="#3D5CFF" stroke="#0A0A0F" stroke-width="3"/></svg></div><div class="plab" style="left:-14px;bottom:22px">FITTINGS</div></div>
+<div id="s05-b" class="box" style="left:560px;top:540px;width:420px;height:300px;background:#fff"><div style="position:absolute;left:150px;top:36px"><svg viewBox="0 0 120 120" width="120" height="120"><g stroke="#0A0A0F" stroke-width="6"><rect x="12" y="12" width="48" height="48" fill="#fff"/><rect x="60" y="12" width="48" height="48" fill="#FFD400"/><rect x="12" y="60" width="48" height="48" fill="#FFD400"/><rect x="60" y="60" width="48" height="48" fill="#fff"/></g></svg></div><div class="plab" style="left:-14px;bottom:22px">FLOORING</div></div>
+<div id="s05-c" class="box" style="left:80px;top:900px;width:420px;height:300px;background:#fff"><div style="position:absolute;left:150px;top:36px"><svg viewBox="0 0 120 120" width="120" height="120"><rect x="22" y="14" width="76" height="92" rx="12" fill="#fff" stroke="#0A0A0F" stroke-width="7"/><rect x="44" y="34" width="32" height="52" rx="8" fill="#FFD400" stroke="#0A0A0F" stroke-width="6"/><rect x="48" y="38" width="24" height="22" rx="5" fill="#0A0A0F"/></svg></div><div class="plab" style="left:-14px;bottom:22px">SWITCHES</div></div>
+<div id="s05-d" class="box" style="left:560px;top:920px;width:420px;height:300px;background:#fff"><div style="position:absolute;left:150px;top:36px"><svg viewBox="0 0 120 120" width="120" height="120"><rect x="20" y="10" width="80" height="100" rx="6" fill="#fff" stroke="#0A0A0F" stroke-width="7"/><line x1="60" y1="10" x2="60" y2="110" stroke="#0A0A0F" stroke-width="6"/><circle cx="52" cy="62" r="5" fill="#0A0A0F"/><circle cx="68" cy="62" r="5" fill="#0A0A0F"/></svg></div><div class="plab" style="left:-14px;bottom:22px">WARDROBE</div></div>
+<div id="s05-mag" style="position:absolute;left:380px;top:640px;width:320px;height:420px">
+  <svg viewBox="0 0 200 260" width="320" height="416"><g stroke="#0A0A0F" stroke-width="10">
+  <line x1="138" y1="150" x2="190" y2="240" stroke-width="30" stroke-linecap="round"/><line x1="138" y1="150" x2="190" y2="240" stroke="#F2263F" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="86" cy="90" r="74" fill="rgba(255,255,255,.35)"/><path d="M44 70 q14 -34 50 -40" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/></g></svg></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s05-pulse",{x:0,y:0},0);
+      tl.fromTo("#s05-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s05-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s05-a",{opacity:0,scale:.3,rotation:-15},{opacity:1,scale:1,rotation:-3,duration:0.32,ease:"back.out(2.6)"},1.46);
+tl.fromTo("#s05-b",{opacity:0,scale:.3,rotation:-9},{opacity:1,scale:1,rotation:3,duration:0.32,ease:"back.out(2.6)"},2.18);
+tl.fromTo("#s05-c",{opacity:0,scale:.3,rotation:-10},{opacity:1,scale:1,rotation:2,duration:0.32,ease:"back.out(2.6)"},2.9);
+tl.fromTo("#s05-d",{opacity:0,scale:.3,rotation:-14},{opacity:1,scale:1,rotation:-2,duration:0.32,ease:"back.out(2.6)"},3.54);
+tl.fromTo("#s05-mag",{opacity:0,x:-300,y:-120,rotation:-20},{opacity:1,x:-260,y:-130,rotation:0,duration:.4,ease:"expo.out"},0.6);
+tl.to("#s05-mag",{x:200,y:-110,duration:.35,ease:"power3.inOut"},2.0);
+tl.to("#s05-mag",{x:-250,y:250,duration:.35,ease:"power3.inOut"},2.72);
+tl.to("#s05-mag",{x:220,y:270,duration:.35,ease:"power3.inOut"},3.36);
+
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},1.485);
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},3.525);
+      tl.set({}, {}, 4.399);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

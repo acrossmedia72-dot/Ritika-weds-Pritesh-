@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s08-pulse">
+    
+<div class="ch"><div class="ch1">Sales team</div><div class="ch2">short tips</div></div>
+<div id="s08-p" style="position:absolute;left:370px;top:1010px"><svg viewBox="0 0 200 300" width="340" height="510"><g stroke="#0A0A0F" stroke-width="8" stroke-linejoin="round"><path d="M20 300 v-70 q0 -60 80 -60 q80 0 80 60 v70 z" fill="#3D5CFF"/><path d="M100 172 l-14 22 14 70 14 -70 z" fill="#F2263F"/><circle cx="100" cy="100" r="62" fill="#F4C9A0"/><path d="M40 92 q10 -64 70 -58 q50 6 50 58 q-30 -26 -66 -20 q-30 4 -54 20z" fill="#0A0A0F"/><circle cx="80" cy="108" r="7" fill="#0A0A0F" stroke="none"/><circle cx="120" cy="108" r="7" fill="#0A0A0F" stroke="none"/><path d="M80 134 q20 16 40 0" fill="none"/></g></svg></div>
+<div id="s08-a" class="bub" style="left:60px;top:520px;width:440px;height:300px"><svg viewBox="0 0 440 300" width="440" height="300" style="position:absolute;left:0;top:0;overflow:visible"><ellipse cx="229.0" cy="160.0" rx="212.0" ry="142.0" fill="#0A0A0F"/><polygon points="326,270 387,370 255,278" fill="#fff" stroke="#0A0A0F" stroke-width="8" stroke-linejoin="round"/><ellipse cx="220.0" cy="150.0" rx="212.0" ry="142.0" fill="#fff" stroke="#0A0A0F" stroke-width="8"/><polygon points="326,270 387,370 255,278" fill="#fff"/></svg><span style="font-size:110px;color:#0A0A0F">2 BHK?</span></div>
+<div id="s08-b" class="bub" style="left:580px;top:520px;width:440px;height:300px"><svg viewBox="0 0 440 300" width="440" height="300" style="position:absolute;left:0;top:0;overflow:visible"><ellipse cx="229.0" cy="160.0" rx="212.0" ry="142.0" fill="#0A0A0F"/><polygon points="114,270 53,370 185,278" fill="#fff" stroke="#0A0A0F" stroke-width="8" stroke-linejoin="round"/><ellipse cx="220.0" cy="150.0" rx="212.0" ry="142.0" fill="#fff" stroke="#0A0A0F" stroke-width="8"/><polygon points="114,270 53,370 185,278" fill="#fff"/></svg><span style="font-size:110px;color:#0A0A0F">3 BHK?</span></div>
+<div id="s08-vs" class="burst" style="left:430px;top:600px;width:220px;height:180px;"><svg viewBox="0 0 220 180" width="220" height="180" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="110.0,9.0 126.9,43.8 167.9,17.8 157.4,57.1 203.7,55.7 168.1,83.3 210.0,101.5 164.6,110.0 190.9,146.2 143.9,132.3 139.0,169.3 110.0,137.0 81.5,167.7 77.6,130.5 29.1,146.2 53.0,110.9 8.0,101.8 51.9,83.3 18.1,56.4 64.7,58.5 52.1,17.8 92.3,41.8" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="110.0,9.0 126.9,43.8 167.9,17.8 157.4,57.1 203.7,55.7 168.1,83.3 210.0,101.5 164.6,110.0 190.9,146.2 143.9,132.3 139.0,169.3 110.0,137.0 81.5,167.7 77.6,130.5 29.1,146.2 53.0,110.9 8.0,101.8 51.9,83.3 18.1,56.4 64.7,58.5 52.1,17.8 92.3,41.8" fill="#F2263F" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:90px;color:#fff">VS</span></div>
+<div id="s08-q" class="sfx" style="left:0;width:1080px;text-align:center;top:845px;font-size:120px;color:#fff;text-shadow:9px 9px 0 #F2263F">KAUNSA LEIN?</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s08-pulse",{x:0,y:0},0);
+      tl.fromTo("#s08-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s08-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s08-p",{opacity:0,y:300},{opacity:1,y:0,duration:.5,ease:"expo.out"},0.6);
+tl.fromTo("#s08-a",{opacity:0,scale:.3,rotation:-16},{opacity:1,scale:1,rotation:-4,duration:0.32,ease:"back.out(2.6)"},2.42);
+tl.fromTo("#s08-b",{opacity:0,scale:.3,rotation:-8},{opacity:1,scale:1,rotation:4,duration:0.32,ease:"back.out(2.6)"},3.46);
+tl.fromTo("#s08-vs",{opacity:0,scale:2.6,rotation:-16},{opacity:1,scale:1,rotation:-8,duration:0.22,ease:"power4.in"},3.1);
+tl.fromTo("#s08-q",{opacity:0,scale:2.2,rotation:-6},{opacity:1,scale:1,rotation:-3,duration:0.22,ease:"power4.in"},4.14);
+tl.to("#s08-pulse",{keyframes:[{x:-14,y:6,duration:.035},{x:12,y:-7,duration:.035},{x:-8,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},4.36);
+
+      tl.fromTo("#s08-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},1.595);
+      tl.fromTo("#s08-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},3.625);
+      tl.set({}, {}, 4.959);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

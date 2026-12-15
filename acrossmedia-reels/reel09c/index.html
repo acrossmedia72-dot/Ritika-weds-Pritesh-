@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait"
+  data-composition-variables='[{"id":"color-accent","type":"color","label":"Accent","default":"#3D5CFF"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:block;src:url('assets/fonts/JetBrainsMono-500.woff2') format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:500;font-display:block;src:url('assets/fonts/PlayfairDisplay-500i.woff2') format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:600;font-display:block;src:url('assets/fonts/PlayfairDisplay-600i.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/Poppins-400.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:block;src:url('assets/fonts/Poppins-500.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/Poppins-600.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/Poppins-700.woff2') format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:block;src:url('assets/fonts/Poppins-800.woff2') format('woff2');}
+@font-face{font-family:'Bangers';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/Bangers-400.woff2') format('woff2');}
+@font-face{font-family:'Marker';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/PermanentMarker-Regular.ttf') format('truetype');}
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/Anton-400.woff2') format('woff2');}
+:root{--ink:#0A0A0F;--blue:#3D5CFF;--yel:#FFD400;--red:#F2263F;--paper:#F6EED8}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F6EED8}
+body{font-family:'Poppins',sans-serif;color:#0A0A0F;-webkit-font-smoothing:antialiased}
+.ch{position:absolute;left:70px;width:940px;top:150px;text-align:center}
+.ch1{font-family:'Bangers';font-size:150px;line-height:.92;letter-spacing:.02em;text-transform:uppercase;color:#0A0A0F;text-shadow:7px 7px 0 #3D5CFF}
+.ch2{font-family:'Bangers';font-size:120px;line-height:.95;letter-spacing:.02em;text-transform:uppercase;color:#3D5CFF;text-shadow:6px 6px 0 #0A0A0F}
+.red{color:#D9102C;text-shadow:6px 6px 0 #0A0A0F}
+.wht{color:#ffffff;text-shadow:7px 7px 0 #0A0A0F}
+.yel{color:#FFD400;text-shadow:7px 7px 0 #0A0A0F}
+.mk{font-family:'Marker';text-transform:none}
+.mono{font-family:'JetBrains Mono';font-weight:500;letter-spacing:.12em;text-transform:uppercase}
+.sfx{position:absolute;font-family:'Bangers';line-height:1;letter-spacing:.03em;color:#FFD400;-webkit-text-stroke:6px #0A0A0F;paint-order:stroke fill;text-shadow:9px 9px 0 #3D5CFF}
+.burst{position:absolute}
+.burst span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Bangers';line-height:.95;letter-spacing:.02em;padding:0 12%}
+.bub{position:absolute}
+.bub span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Bangers';line-height:1;letter-spacing:.02em;padding:0 14%}
+.nbox{position:absolute;font-family:'Bangers';letter-spacing:.04em;padding:8px 22px;border:6px solid #0A0A0F;box-shadow:8px 8px 0 #0A0A0F;white-space:nowrap}
+.cp{position:absolute;background:#fff;border:9px solid #0A0A0F;box-shadow:16px 16px 0 #0A0A0F;overflow:hidden}
+.cp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.25) contrast(1.08)}
+.cp.ht::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(20,30,140,.30) 32%,transparent 35%) 0 0/10px 10px;mix-blend-mode:multiply}
+.plab{position:absolute;z-index:3;font-family:'Bangers';font-size:50px;letter-spacing:.04em;background:#FFD400;color:#0A0A0F;border:6px solid #0A0A0F;padding:2px 20px;box-shadow:6px 6px 0 #0A0A0F}
+.box{position:absolute;background:#fff;border:9px solid #0A0A0F;box-shadow:16px 16px 0 #0A0A0F}
+.tick{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border:6px solid #0A0A0F;background:#fff;font-family:'Bangers';font-size:56px;color:#3D5CFF;flex:none}
+.lines{position:absolute;inset:-400px;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(10,10,15,.10) 0deg 2.2deg,transparent 2.2deg 9deg)}
+
+      .dd { position:absolute; filter:drop-shadow(5px 5px 0 #0A0A0F); }
+      .cwipe { position:absolute; left:-460px; top:-300px; width:2000px; height:2520px; pointer-events:none; }
+      .cwipe > div { position:absolute; inset:0; transform:skewX(-14deg); border-left:16px solid #0A0A0F; border-right:16px solid #0A0A0F; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="41.5" data-width="1080" data-height="1920">
+
+      <div id="cbg" class="clip" data-start="0" data-duration="41.5" data-track-index="0" style="position:absolute;inset:0;z-index:1;overflow:hidden" data-layout-ignore>
+        <div style="position:absolute;inset:0;background:#F6EED8"></div>
+        <div id="cbg-lines" class="lines"></div>
+        <div style="position:absolute;inset:0;background:radial-gradient(circle,rgba(61,92,255,.30) 30%,transparent 33%) 0 0/24px 24px;-webkit-mask-image:radial-gradient(circle at 100% 100%,#000 0,transparent 58%);mask-image:radial-gradient(circle at 100% 100%,#000 0,transparent 58%)"></div>
+        <div style="position:absolute;inset:0;background:radial-gradient(circle,rgba(242,38,63,.22) 30%,transparent 33%) 0 0/20px 20px;-webkit-mask-image:radial-gradient(circle at 0 0,#000 0,transparent 45%);mask-image:radial-gradient(circle at 0 0,#000 0,transparent 45%)"></div>
+      </div>
+      <div id="cflood" class="clip" data-start="0" data-duration="41.5" data-track-index="4" style="position:absolute;inset:0;z-index:1;opacity:0;overflow:hidden;background:#3D5CFF" data-layout-ignore>
+        <div id="cflood-lines" style="position:absolute;inset:-500px;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.16) 0deg 2.5deg,transparent 2.5deg 8deg)"></div>
+        <div style="position:absolute;inset:0;background:radial-gradient(circle,rgba(255,212,0,.55) 30%,transparent 33%) 0 0/26px 26px;-webkit-mask-image:radial-gradient(circle at 100% 100%,#000 0,transparent 55%);mask-image:radial-gradient(circle at 100% 100%,#000 0,transparent 55%)"></div>
+        <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.22),transparent 55%)"></div>
+      </div>
+      <div id="cdecor" class="clip" data-start="0" data-duration="41.5" data-track-index="5" style="position:absolute;inset:0;z-index:3;pointer-events:none" data-layout-ignore>
+        <div class="dd" id="dd1" style="left:28px;top:560px"><svg viewBox="0 0 60 100" width="50" height="84"><path d="M34 2 L6 56 L28 56 L20 98 L54 38 L32 38 L42 2 Z" fill="#FFD400" stroke="#0A0A0F" stroke-width="5" stroke-linejoin="round"/></svg></div>
+        <div class="dd" id="dd2" style="left:990px;top:470px"><svg viewBox="0 0 100 100" width="62" height="62"><polygon points="50.0,4.0 61.4,34.4 93.7,35.8 68.4,56.0 77.0,87.2 50.0,69.3 23.0,87.2 31.6,56.0 6.3,35.8 38.6,34.4" fill="#3D5CFF" stroke="#0A0A0F" stroke-width="6" stroke-linejoin="round"/></svg></div>
+        <div class="dd" id="dd3" style="left:18px;top:1180px"><svg viewBox="0 0 100 100" width="54" height="54"><polygon points="50.0,4.0 61.4,34.4 93.7,35.8 68.4,56.0 77.0,87.2 50.0,69.3 23.0,87.2 31.6,56.0 6.3,35.8 38.6,34.4" fill="#F2263F" stroke="#0A0A0F" stroke-width="6" stroke-linejoin="round"/></svg></div>
+        <div class="dd" id="dd4" style="left:1012px;top:1080px"><svg viewBox="0 0 40 100" width="32" height="80"><path d="M8 4 H32 L27 66 H13 Z" fill="#FFD400" stroke="#0A0A0F" stroke-width="5" stroke-linejoin="round"/><circle cx="20" cy="84" r="10" fill="#FFD400" stroke="#0A0A0F" stroke-width="5"/></svg></div>
+        <div class="dd" id="dd5" style="left:990px;top:1330px"><svg viewBox="0 0 100 100" width="56" height="56"><circle cx="50" cy="50" r="38" fill="none" stroke="#0A0A0F" stroke-width="22"/><circle cx="50" cy="50" r="38" fill="none" stroke="#3D5CFF" stroke-width="12"/></svg></div>
+        <div class="dd" id="dd6" style="left:30px;top:880px"><svg viewBox="0 0 100 100" width="44" height="44"><circle cx="50" cy="50" r="38" fill="none" stroke="#0A0A0F" stroke-width="22"/><circle cx="50" cy="50" r="38" fill="none" stroke="#FFD400" stroke-width="12"/></svg></div>
+      </div>
+      <div id="cframe" class="clip" data-start="0" data-duration="41.5" data-track-index="3" style="position:absolute;inset:0;z-index:20;pointer-events:none" data-layout-ignore>
+        <div style="position:absolute;left:18px;top:18px;right:18px;bottom:18px;border:9px solid #0A0A0F"></div>
+        <div style="position:absolute;left:44px;top:34px;display:flex;align-items:center;gap:12px;background:#3D5CFF;border:6px solid #0A0A0F;box-shadow:7px 7px 0 #0A0A0F;padding:4px 22px 4px 12px">
+          <div style="width:62px;height:62px;border-radius:50%;background:#fff;border:5px solid #0A0A0F;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 400 400" width="50" height="50"><path d="M200 70 L120 330 M200 70 L280 330" stroke="#0A0A0F" stroke-width="34" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#3D5CFF" stroke-width="26"/></svg></div>
+          <div style="font-family:'Bangers';font-size:52px;letter-spacing:.05em;color:#fff;text-shadow:4px 4px 0 #0A0A0F;line-height:1">ACROSSMEDIA <span style="color:#FFD400">COMICS</span></div>
+        </div>
+        <div id="cissue" style="position:absolute;right:44px;top:26px;width:104px;height:104px;border-radius:50%;background:#FFD400;border:6px solid #0A0A0F;box-shadow:6px 6px 0 #0A0A0F;text-align:center;font-family:'Bangers';color:#0A0A0F">
+          <div style="font-size:20px;letter-spacing:.1em;margin-top:14px">ISSUE</div><div style="font-size:52px;line-height:.9">#09</div></div>
+        <div style="position:absolute;left:27px;right:27px;bottom:27px;height:130px;background:#3D5CFF;border-top:9px solid #0A0A0F;overflow:hidden">
+          <div style="position:absolute;inset:0;background:radial-gradient(circle,rgba(255,212,0,.5) 30%,transparent 33%) 0 0/22px 22px"></div>
+          <div id="cmarq" style="position:absolute;left:0;top:30px;white-space:nowrap;font-family:'Bangers';font-size:56px;letter-spacing:.06em;color:#fff;text-shadow:4px 4px 0 #0A0A0F">&nbsp;★&nbsp; ACROSSMEDIA COMICS &nbsp;★&nbsp; REAL ESTATE MARKETING &nbsp;★&nbsp; TO BE CONTINUED…&nbsp;★&nbsp; ACROSSMEDIA COMICS &nbsp;★&nbsp; REAL ESTATE MARKETING &nbsp;★&nbsp; TO BE CONTINUED…&nbsp;★&nbsp; ACROSSMEDIA COMICS &nbsp;★&nbsp; REAL ESTATE MARKETING &nbsp;★&nbsp; TO BE CONTINUED…</div>
+        </div>
+      </div>
+
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" class="clip"
+        data-start="0.0" data-duration="4.0" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" class="clip"
+        data-start="4.0" data-duration="1.65" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" class="clip"
+        data-start="5.65" data-duration="3.65" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" class="clip"
+        data-start="9.3" data-duration="3.3" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" class="clip"
+        data-start="12.6" data-duration="2.48" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06.html" class="clip"
+        data-start="15.08" data-duration="2.97" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s07" data-composition-id="s07" data-composition-src="compositions/s07.html" class="clip"
+        data-start="18.05" data-duration="10.05" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08.html" class="clip"
+        data-start="28.1" data-duration="4.75" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09.html" class="clip"
+        data-start="32.85" data-duration="3.65" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10.html" class="clip"
+        data-start="36.5" data-duration="5.0" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920" style="z-index:5"></div>
+
+      <div id="cwipes" class="clip" data-start="0" data-duration="41.5" data-track-index="6" style="position:absolute;inset:0;z-index:9;pointer-events:none;overflow:hidden" data-layout-ignore>
+        <div class="cwipe" id="cwipeA"><div style="background:radial-gradient(circle,rgba(10,10,15,.22) 30%,transparent 33%) 0 0/22px 22px,#3D5CFF"></div></div>
+        <div class="cwipe" id="cwipeB"><div style="background:radial-gradient(circle,rgba(10,10,15,.22) 30%,transparent 33%) 0 0/22px 22px,#FFD400"></div></div>
+      </div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" class="clip"
+        data-start="0" data-duration="41.5" data-track-index="2" data-track-kind="captions"
+        data-width="1080" data-height="1920" style="z-index:10"></div>
+      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-track-index="10" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/music.mp3" data-start="0" data-duration="41.5" data-track-index="11" data-volume="0.16" data-fade-out="2.0"></audio>
+      <audio id="sfx00" class="clip" src="assets/sfx/whoosh.ogg" data-start="3.96" data-duration="0.426" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx01" class="clip" src="assets/sfx/whoosh.ogg" data-start="5.61" data-duration="0.426" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx02" class="clip" src="assets/sfx/whoosh.ogg" data-start="9.26" data-duration="0.426" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx03" class="clip" src="assets/sfx/whoosh.ogg" data-start="12.56" data-duration="0.426" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx04" class="clip" src="assets/sfx/whoosh.ogg" data-start="15.04" data-duration="0.426" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx05" class="clip" src="assets/sfx/whoosh.ogg" data-start="18.01" data-duration="0.426" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx06" class="clip" src="assets/sfx/whoosh.ogg" data-start="28.06" data-duration="0.426" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx07" class="clip" src="assets/sfx/whoosh.ogg" data-start="32.81" data-duration="0.426" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx08" class="clip" src="assets/sfx/whoosh.ogg" data-start="36.46" data-duration="0.426" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx09" class="clip" src="assets/sfx/typing.ogg" data-start="0.35" data-duration="0.9" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="sfx10" class="clip" src="assets/sfx/impact.ogg" data-start="2.71" data-duration="0.273" data-track-index="12" data-volume="0.55"></audio>
+      <audio id="sfx11" class="clip" src="assets/sfx/pop3.ogg" data-start="3.09" data-duration="0.1" data-track-index="12" data-volume="0.4"></audio>
+      <audio id="sfx12" class="clip" src="assets/sfx/pop3.ogg" data-start="3.21" data-duration="0.1" data-track-index="12" data-volume="0.4"></audio>
+      <audio id="sfx13" class="clip" src="assets/sfx/pop3.ogg" data-start="3.33" data-duration="0.1" data-track-index="12" data-volume="0.4"></audio>
+      <audio id="sfx14" class="clip" src="assets/sfx/pop.ogg" data-start="4.025" data-duration="0.116" data-track-index="13" data-volume="0.45"></audio>
+      <audio id="sfx15" class="clip" src="assets/sfx/impact.ogg" data-start="4.89" data-duration="0.273" data-track-index="12" data-volume="0.6"></audio>
+      <audio id="sfx16" class="clip" src="assets/sfx/whoosh2.ogg" data-start="6.645" data-duration="0.282" data-track-index="12" data-volume="0.4"></audio>
+      <audio id="sfx17" class="clip" src="assets/sfx/impact.ogg" data-start="7.39" data-duration="0.273" data-track-index="12" data-volume="0.6"></audio>
+      <audio id="sfx18" class="clip" src="assets/sfx/error.ogg" data-start="9.395" data-duration="0.027" data-track-index="13" data-volume="0.5"></audio>
+      <audio id="sfx19" class="clip" src="assets/sfx/whoosh2.ogg" data-start="11.245" data-duration="0.282" data-track-index="12" data-volume="0.4"></audio>
+      <audio id="sfx20" class="clip" src="assets/sfx/impact.ogg" data-start="11.79" data-duration="0.273" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="sfx21" class="clip" src="assets/sfx/glitch.ogg" data-start="13.9" data-duration="1.2" data-track-index="13" data-volume="0.25"></audio>
+      <audio id="sfx22" class="clip" src="assets/sfx/impact.ogg" data-start="13.99" data-duration="0.273" data-track-index="12" data-volume="0.65"></audio>
+      <audio id="sfx23" class="clip" src="assets/sfx/pop.ogg" data-start="15.675" data-duration="0.116" data-track-index="12" data-volume="0.35"></audio>
+      <audio id="sfx24" class="clip" src="assets/sfx/impact.ogg" data-start="17.07" data-duration="0.273" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx25" class="clip" src="assets/sfx/impact.ogg" data-start="19.91" data-duration="0.273" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="sfx26" class="clip" src="assets/sfx/pop3.ogg" data-start="20.53" data-duration="0.1" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="sfx27" class="clip" src="assets/sfx/impact.ogg" data-start="21.83" data-duration="0.273" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="sfx28" class="clip" src="assets/sfx/pop3.ogg" data-start="23.89" data-duration="0.1" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="sfx29" class="clip" src="assets/sfx/impact.ogg" data-start="25.03" data-duration="0.273" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="sfx30" class="clip" src="assets/sfx/pop3.ogg" data-start="26.69" data-duration="0.1" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="sfx31" class="clip" src="assets/sfx/pop2.ogg" data-start="29.04" data-duration="0.211" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="sfx32" class="clip" src="assets/sfx/pop.ogg" data-start="31.075" data-duration="0.116" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx33" class="clip" src="assets/sfx/impact.ogg" data-start="35.46" data-duration="0.273" data-track-index="12" data-volume="0.5"></audio>
+      <audio id="sfx34" class="clip" src="assets/sfx/pop.ogg" data-start="33.825" data-duration="0.116" data-track-index="12" data-volume="0.4"></audio>
+      <audio id="sfx35" class="clip" src="assets/sfx/typing.ogg" data-start="36.7" data-duration="0.9" data-track-index="13" data-volume="0.5"></audio>
+      <audio id="sfx36" class="clip" src="assets/sfx/impact.ogg" data-start="37.19" data-duration="0.273" data-track-index="12" data-volume="0.55"></audio>
+      <audio id="sfx37" class="clip" src="assets/sfx/click.ogg" data-start="38.655" data-duration="0.092" data-track-index="12" data-volume="0.6"></audio>
+      <audio id="sfx38" class="clip" src="assets/sfx/ding.ogg" data-start="38.61" data-duration="0.526" data-track-index="13" data-volume="0.4"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#cbg-lines",{rotation:0},{rotation:24,duration:41.5,ease:"none"},0);
+      tl.fromTo("#cflood-lines",{rotation:0},{rotation:-60,duration:41.5,ease:"none"},0);
+      tl.fromTo("#cmarq",{x:0},{x:-1400,duration:41.5,ease:"none"},0);
+      tl.fromTo("#cissue",{rotation:-8},{rotation:8,duration:.9,yoyo:true,repeat:46,ease:"sine.inOut"},0);
+      tl.fromTo("#dd1",{y:0,rotation:0},{y:14,rotation:10,duration:1.60,yoyo:true,repeat:25,ease:"sine.inOut"},0);
+      tl.fromTo("#dd2",{y:0,rotation:0},{y:-20,rotation:30,duration:1.83,yoyo:true,repeat:22,ease:"sine.inOut"},0);
+      tl.fromTo("#dd3",{y:0,rotation:0},{y:18,rotation:-25,duration:2.06,yoyo:true,repeat:20,ease:"sine.inOut"},0);
+      tl.fromTo("#dd4",{y:0,rotation:0},{y:-12,rotation:12,duration:2.29,yoyo:true,repeat:18,ease:"sine.inOut"},0);
+      tl.fromTo("#dd5",{y:0,rotation:0},{y:16,rotation:40,duration:2.52,yoyo:true,repeat:16,ease:"sine.inOut"},0);
+      tl.fromTo("#dd6",{y:0,rotation:0},{y:-14,rotation:-30,duration:2.75,yoyo:true,repeat:15,ease:"sine.inOut"},0);
+      tl.set("#cflood",{opacity:0},0);tl.set("#cwipeA",{x:-2300},0);tl.set("#cwipeB",{x:-2300},0);
+      tl.set("#cflood",{opacity:1},4.0);tl.set("#cflood",{opacity:0},5.65);
+      tl.set("#cflood",{opacity:1},15.08);tl.set("#cflood",{opacity:0},18.05);
+      tl.fromTo("#cwipeA",{x:-2300},{x:2300,duration:.5,ease:"power2.inOut",immediateRender:false},3.750);
+      tl.fromTo("#cwipeB",{x:-2300},{x:2300,duration:.5,ease:"power2.inOut",immediateRender:false},5.400);
+      tl.fromTo("#cwipeA",{x:-2300},{x:2300,duration:.5,ease:"power2.inOut",immediateRender:false},9.050);
+      tl.fromTo("#cwipeB",{x:-2300},{x:2300,duration:.5,ease:"power2.inOut",immediateRender:false},12.350);
+      tl.fromTo("#cwipeA",{x:-2300},{x:2300,duration:.5,ease:"power2.inOut",immediateRender:false},14.830);
+      tl.fromTo("#cwipeB",{x:-2300},{x:2300,duration:.5,ease:"power2.inOut",immediateRender:false},17.800);
+      tl.fromTo("#cwipeA",{x:-2300},{x:2300,duration:.5,ease:"power2.inOut",immediateRender:false},27.850);
+      tl.fromTo("#cwipeB",{x:-2300},{x:2300,duration:.5,ease:"power2.inOut",immediateRender:false},32.600);
+      tl.fromTo("#cwipeA",{x:-2300},{x:2300,duration:.5,ease:"power2.inOut",immediateRender:false},36.250);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,620 @@
+[
+{
+"id": "w0",
+"text": "Buyer",
+"start": 0.16,
+"end": 0.48
+},
+{
+"id": "w1",
+"text": "aapko",
+"start": 0.52,
+"end": 0.8
+},
+{
+"id": "w2",
+"text": "call",
+"start": 0.88,
+"end": 1.04
+},
+{
+"id": "w3",
+"text": "karne",
+"start": 1.12,
+"end": 1.36
+},
+{
+"id": "w4",
+"text": "se",
+"start": 1.4,
+"end": 1.52
+},
+{
+"id": "w5",
+"text": "pehle...",
+"start": 1.56,
+"end": 2.24
+},
+{
+"id": "w6",
+"text": "aapko",
+"start": 2.32,
+"end": 2.64
+},
+{
+"id": "w7",
+"text": "Google",
+"start": 2.72,
+"end": 3.04
+},
+{
+"id": "w8",
+"text": "karta",
+"start": 3.12,
+"end": 3.36
+},
+{
+"id": "w9",
+"text": "hai.",
+"start": 3.4,
+"end": 3.92
+},
+{
+"id": "w10",
+"text": "Aur",
+"start": 4.0,
+"end": 4.08
+},
+{
+"id": "w11",
+"text": "wahan",
+"start": 4.16,
+"end": 4.347
+},
+{
+"id": "w12",
+"text": "use",
+"start": 4.373,
+"end": 4.56
+},
+{
+"id": "w13",
+"text": "kya",
+"start": 4.64,
+"end": 4.76
+},
+{
+"id": "w14",
+"text": "milta",
+"start": 4.8,
+"end": 5.04
+},
+{
+"id": "w15",
+"text": "hai?",
+"start": 5.08,
+"end": 5.28
+},
+{
+"id": "w16",
+"text": "Purani",
+"start": 5.733,
+"end": 6.04
+},
+{
+"id": "w17",
+"text": "website,",
+"start": 6.08,
+"end": 6.8
+},
+{
+"id": "w18",
+"text": "jisme",
+"start": 6.96,
+"end": 7.36
+},
+{
+"id": "w19",
+"text": "teen",
+"start": 7.4,
+"end": 7.68
+},
+{
+"id": "w20",
+"text": "saal",
+"start": 7.76,
+"end": 8.0
+},
+{
+"id": "w21",
+"text": "purane",
+"start": 8.08,
+"end": 8.36
+},
+{
+"id": "w22",
+"text": "projects.",
+"start": 8.4,
+"end": 9.12
+},
+{
+"id": "w23",
+"text": "Ya",
+"start": 9.36,
+"end": 9.44
+},
+{
+"id": "w24",
+"text": "phir",
+"start": 9.52,
+"end": 9.6
+},
+{
+"id": "w25",
+"text": "koi",
+"start": 9.64,
+"end": 9.76
+},
+{
+"id": "w26",
+"text": "website",
+"start": 9.84,
+"end": 10.24
+},
+{
+"id": "w27",
+"text": "hi",
+"start": 10.267,
+"end": 10.32
+},
+{
+"id": "w28",
+"text": "nahi...",
+"start": 10.36,
+"end": 10.88
+},
+{
+"id": "w29",
+"text": "sirf",
+"start": 10.92,
+"end": 11.16
+},
+{
+"id": "w30",
+"text": "ek",
+"start": 11.18,
+"end": 11.28
+},
+{
+"id": "w31",
+"text": "Facebook",
+"start": 11.36,
+"end": 11.76
+},
+{
+"id": "w32",
+"text": "page.",
+"start": 11.92,
+"end": 12.56
+},
+{
+"id": "w33",
+"text": "Wahin",
+"start": 12.64,
+"end": 12.96
+},
+{
+"id": "w34",
+"text": "buyer",
+"start": 13.04,
+"end": 13.28
+},
+{
+"id": "w35",
+"text": "ka",
+"start": 13.36,
+"end": 13.52
+},
+{
+"id": "w36",
+"text": "trust",
+"start": 13.72,
+"end": 13.92
+},
+{
+"id": "w37",
+"text": "toot",
+"start": 14.0,
+"end": 14.16
+},
+{
+"id": "w38",
+"text": "jaata",
+"start": 14.24,
+"end": 14.48
+},
+{
+"id": "w39",
+"text": "hai.",
+"start": 14.52,
+"end": 15.04
+},
+{
+"id": "w40",
+"text": "Ek",
+"start": 15.12,
+"end": 15.28
+},
+{
+"id": "w41",
+"text": "developer",
+"start": 15.48,
+"end": 15.68
+},
+{
+"id": "w42",
+"text": "ki",
+"start": 15.76,
+"end": 15.88
+},
+{
+"id": "w43",
+"text": "website",
+"start": 15.92,
+"end": 16.4
+},
+{
+"id": "w44",
+"text": "uska",
+"start": 16.48,
+"end": 16.72
+},
+{
+"id": "w45",
+"text": "digital",
+"start": 16.88,
+"end": 17.2
+},
+{
+"id": "w46",
+"text": "office",
+"start": 17.28,
+"end": 17.52
+},
+{
+"id": "w47",
+"text": "hai.",
+"start": 17.56,
+"end": 18.0
+},
+{
+"id": "w48",
+"text": "Usmein",
+"start": 18.08,
+"end": 18.36
+},
+{
+"id": "w49",
+"text": "hona",
+"start": 18.4,
+"end": 18.56
+},
+{
+"id": "w50",
+"text": "chahiye...",
+"start": 18.64,
+"end": 19.28
+},
+{
+"id": "w51",
+"text": "aapki",
+"start": 19.36,
+"end": 19.68
+},
+{
+"id": "w52",
+"text": "story,",
+"start": 19.92,
+"end": 20.48
+},
+{
+"id": "w53",
+"text": "delivered",
+"start": 20.56,
+"end": 20.88
+},
+{
+"id": "w54",
+"text": "projects,",
+"start": 20.96,
+"end": 21.76
+},
+{
+"id": "w55",
+"text": "ongoing",
+"start": 21.84,
+"end": 22.24
+},
+{
+"id": "w56",
+"text": "projects",
+"start": 22.44,
+"end": 22.64
+},
+{
+"id": "w57",
+"text": "ke",
+"start": 22.68,
+"end": 22.88
+},
+{
+"id": "w58",
+"text": "live",
+"start": 23.0,
+"end": 23.12
+},
+{
+"id": "w59",
+"text": "updates,",
+"start": 23.36,
+"end": 23.84
+},
+{
+"id": "w60",
+"text": "RERA",
+"start": 23.92,
+"end": 24.16
+},
+{
+"id": "w61",
+"text": "details,",
+"start": 24.24,
+"end": 24.96
+},
+{
+"id": "w62",
+"text": "buyer",
+"start": 25.04,
+"end": 25.28
+},
+{
+"id": "w63",
+"text": "testimonials,",
+"start": 25.36,
+"end": 26.32
+},
+{
+"id": "w64",
+"text": "aur",
+"start": 26.36,
+"end": 26.44
+},
+{
+"id": "w65",
+"text": "ek",
+"start": 26.48,
+"end": 26.64
+},
+{
+"id": "w66",
+"text": "clear",
+"start": 26.72,
+"end": 26.96
+},
+{
+"id": "w67",
+"text": "contact.",
+"start": 27.12,
+"end": 28.08
+},
+{
+"id": "w68",
+"text": "Jab",
+"start": 28.16,
+"end": 28.32
+},
+{
+"id": "w69",
+"text": "buyer",
+"start": 28.4,
+"end": 28.64
+},
+{
+"id": "w70",
+"text": "aapko",
+"start": 28.72,
+"end": 29.04
+},
+{
+"id": "w71",
+"text": "Google",
+"start": 29.16,
+"end": 29.28
+},
+{
+"id": "w72",
+"text": "kare...",
+"start": 29.36,
+"end": 29.84
+},
+{
+"id": "w73",
+"text": "toh",
+"start": 29.867,
+"end": 29.92
+},
+{
+"id": "w74",
+"text": "use",
+"start": 29.96,
+"end": 30.16
+},
+{
+"id": "w75",
+"text": "lagna",
+"start": 30.2,
+"end": 30.44
+},
+{
+"id": "w76",
+"text": "chahiye,",
+"start": 30.48,
+"end": 31.12
+},
+{
+"id": "w77",
+"text": "\"ye",
+"start": 31.147,
+"end": 31.36
+},
+{
+"id": "w78",
+"text": "serious",
+"start": 31.52,
+"end": 31.84
+},
+{
+"id": "w79",
+"text": "builder",
+"start": 32.0,
+"end": 32.16
+},
+{
+"id": "w80",
+"text": "hai.\"",
+"start": 32.2,
+"end": 32.811
+},
+{
+"id": "w81",
+"text": "Aapki",
+"start": 32.88,
+"end": 33.2
+},
+{
+"id": "w82",
+"text": "website",
+"start": 33.4,
+"end": 33.6
+},
+{
+"id": "w83",
+"text": "buyer",
+"start": 33.68,
+"end": 33.92
+},
+{
+"id": "w84",
+"text": "ka",
+"start": 33.96,
+"end": 34.08
+},
+{
+"id": "w85",
+"text": "trust",
+"start": 34.28,
+"end": 34.48
+},
+{
+"id": "w86",
+"text": "jeet",
+"start": 34.56,
+"end": 34.72
+},
+{
+"id": "w87",
+"text": "rahi",
+"start": 34.8,
+"end": 34.96
+},
+{
+"id": "w88",
+"text": "hai",
+"start": 35.04,
+"end": 35.2
+},
+{
+"id": "w89",
+"text": "ya",
+"start": 35.28,
+"end": 35.36
+},
+{
+"id": "w90",
+"text": "kho",
+"start": 35.52,
+"end": 35.68
+},
+{
+"id": "w91",
+"text": "rahi",
+"start": 35.72,
+"end": 35.92
+},
+{
+"id": "w92",
+"text": "hai?",
+"start": 35.96,
+"end": 36.48
+},
+{
+"id": "w93",
+"text": "Comment",
+"start": 36.6,
+"end": 36.72
+},
+{
+"id": "w94",
+"text": "karo",
+"start": 36.8,
+"end": 37.04
+},
+{
+"id": "w95",
+"text": "TRUST.",
+"start": 37.2,
+"end": 37.92
+},
+{
+"id": "w96",
+"text": "Aur",
+"start": 37.96,
+"end": 38.08
+},
+{
+"id": "w97",
+"text": "Follow",
+"start": 38.16,
+"end": 38.4
+},
+{
+"id": "w98",
+"text": "AcrossMedia",
+"start": 38.6,
+"end": 39.12
+},
+{
+"id": "w99",
+"text": "for",
+"start": 39.2,
+"end": 39.28
+},
+{
+"id": "w100",
+"text": "more",
+"start": 39.44,
+"end": 39.6
+},
+{
+"id": "w101",
+"text": "insightful",
+"start": 39.72,
+"end": 40.08
+},
+{
+"id": "w102",
+"text": "tips.",
+"start": 40.16,
+"end": 40.88
+}
+]

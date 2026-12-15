@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s02-pulse">
+    
+<div id="s02-q" class="bub" style="left:150px;top:420px;width:780px;height:430px"><svg viewBox="0 0 780 430" width="780" height="430" style="position:absolute;left:0;top:0;overflow:visible"><ellipse cx="399.0" cy="225.0" rx="382.0" ry="207.0" fill="#0A0A0F"/><polygon points="203,400 94,500 328,408" fill="#fff" stroke="#0A0A0F" stroke-width="8" stroke-linejoin="round"/><ellipse cx="390.0" cy="215.0" rx="382.0" ry="207.0" fill="#fff" stroke="#0A0A0F" stroke-width="8"/><polygon points="203,400 94,500 328,408" fill="#fff"/></svg><span style="font-size:190px;color:#0A0A0F">KAISE?</span></div>
+<div id="s02-b" class="burst" style="left:130px;top:860px;width:820px;height:672px;"><svg viewBox="0 0 820 672" width="820" height="672" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="410.0,9.0 459.5,146.0 582.9,19.3 556.2,171.9 714.0,112.8 611.7,241.0 791.4,235.0 646.9,315.7 832.7,372.2 646.6,398.7 764.2,502.8 583.1,463.1 645.7,600.5 506.9,513.4 498.4,675.0 410.0,538.9 325.0,662.3 315.3,509.5 174.3,600.5 233.0,466.0 41.9,509.3 173.4,398.7 3.2,370.9 178.4,316.1 28.6,235.0 203.7,238.9 94.1,104.1 263.8,171.9 243.6,31.3 361.6,150.2" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="410.0,9.0 459.5,146.0 582.9,19.3 556.2,171.9 714.0,112.8 611.7,241.0 791.4,235.0 646.9,315.7 832.7,372.2 646.6,398.7 764.2,502.8 583.1,463.1 645.7,600.5 506.9,513.4 498.4,675.0 410.0,538.9 325.0,662.3 315.3,509.5 174.3,600.5 233.0,466.0 41.9,509.3 173.4,398.7 3.2,370.9 178.4,316.1 28.6,235.0 203.7,238.9 94.1,104.1 263.8,171.9 243.6,31.3 361.6,150.2" fill="#FFD400" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:210px;color:#0A0A0F">DEKHO!</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s02-pulse",{x:0,y:0},0);
+      tl.fromTo("#s02-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s02-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s02-q",{opacity:0,scale:.3,rotation:-16},{opacity:1,scale:1,rotation:-4,duration:0.36,ease:"back.out(2.6)"},0.05);
+tl.fromTo("#s02-b",{opacity:0,scale:2.6,rotation:-10},{opacity:1,scale:1,rotation:-5,duration:0.2,ease:"power4.in"},0.86);
+tl.to("#s02-pulse",{keyframes:[{x:-20,y:8,duration:.035},{x:17,y:-10,duration:.035},{x:-11,y:6,duration:.035},{x:6,y:-3,duration:.035},{x:0,y:0,duration:.04}]},1.06);
+tl.fromTo("#s02-q",{y:0},{y:-14,duration:.3,yoyo:true,repeat:3,ease:"sine.inOut"},.4);
+
+      tl.set({}, {}, 1.699);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

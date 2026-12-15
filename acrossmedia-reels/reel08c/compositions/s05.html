@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s05-pulse">
+    
+<div class="ch"><div class="ch1">Buyer nahi...</div><div class="ch1 red" id="s05-h2" style="font-size:140px">scroller!</div></div>
+<div id="s05-p" style="position:absolute;left:70px;top:820px"><svg viewBox="0 0 200 300" width="360" height="540"><g stroke="#0A0A0F" stroke-width="8" stroke-linejoin="round"><path d="M20 300 v-70 q0 -60 80 -60 q80 0 80 60 v70 z" fill="#9aa1b3"/><path d="M100 172 l-14 22 14 70 14 -70 z" fill="#56586a"/><circle cx="100" cy="100" r="62" fill="#F4C9A0"/><path d="M40 92 q10 -64 70 -58 q50 6 50 58 q-30 -26 -66 -20 q-30 4 -54 20z" fill="#0A0A0F"/><circle cx="80" cy="108" r="7" fill="#0A0A0F" stroke="none"/><circle cx="120" cy="108" r="7" fill="#0A0A0F" stroke="none"/><path d="M78 138 h44" fill="none"/></g></svg></div>
+<div id="s05-z" class="bub" style="left:60px;top:520px;width:420px;height:260px"><svg viewBox="0 0 420 260" width="420" height="260" style="position:absolute;left:0;top:0;overflow:visible"><ellipse cx="219.0" cy="140.0" rx="202.0" ry="122.0" fill="#0A0A0F"/><ellipse cx="210.0" cy="130.0" rx="202.0" ry="122.0" fill="#fff" stroke="#0A0A0F" stroke-width="8"/><circle cx="92" cy="282" r="18" fill="#fff" stroke="#0A0A0F" stroke-width="7"/><circle cx="68" cy="322" r="11" fill="#fff" stroke="#0A0A0F" stroke-width="6"/></svg><span style="font-size:100px;color:#0A0A0F">ZZZ…</span></div>
+<div id="s05-ph" class="box" style="left:560px;top:500px;width:420px;height:780px;border-radius:56px;background:#0A0A0F;padding:16px"><div style="position:absolute;inset:16px;border-radius:42px;overflow:hidden;background:#fff"><div id="s05-feed" style="position:absolute;left:0;right:0;top:0"><div style="height:300px;margin:18px;border-radius:20px;border:5px solid #0A0A0F;background:#FFD400"></div><div style="height:300px;margin:18px;border-radius:20px;border:5px solid #0A0A0F;background:#c9d3ff"></div><div style="height:300px;margin:18px;border-radius:20px;border:5px solid #0A0A0F;background:#ffd0d6"></div><div style="height:300px;margin:18px;border-radius:20px;border:5px solid #0A0A0F;background:#FFD400"></div><div style="height:300px;margin:18px;border-radius:20px;border:5px solid #0A0A0F;background:#c9d3ff"></div><div style="height:300px;margin:18px;border-radius:20px;border:5px solid #0A0A0F;background:#ffd0d6"></div><div style="height:300px;margin:18px;border-radius:20px;border:5px solid #0A0A0F;background:#FFD400"></div><div style="height:300px;margin:18px;border-radius:20px;border:5px solid #0A0A0F;background:#c9d3ff"></div></div></div><div style="position:absolute;left:150px;top:28px;width:120px;height:30px;border-radius:15px;background:#0A0A0F;z-index:4"></div></div>
+<div id="s05-sc" class="sfx" style="left:520px;top:1240px;font-size:96px">SCROLL! SCROLL!</div>
+<div id="s05-b" class="burst" style="left:520px;top:760px;width:480px;height:393px;"><svg viewBox="0 0 480 393" width="480" height="393" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="240.0,9.0 272.8,88.4 353.8,20.5 335.0,109.4 433.9,87.9 365.4,157.9 469.3,173.9 376.2,209.9 468.9,267.0 357.9,262.6 396.2,339.7 302.3,292.9 295.3,378.6 240.0,307.9 181.4,389.5 173.4,299.5 83.8,339.7 129.6,258.4 24.0,263.0 103.8,209.9 -3.1,172.5 106.0,155.3 46.1,87.9 151.0,115.0 132.6,30.5 207.2,88.4" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="240.0,9.0 272.8,88.4 353.8,20.5 335.0,109.4 433.9,87.9 365.4,157.9 469.3,173.9 376.2,209.9 468.9,267.0 357.9,262.6 396.2,339.7 302.3,292.9 295.3,378.6 240.0,307.9 181.4,389.5 173.4,299.5 83.8,339.7 129.6,258.4 24.0,263.0 103.8,209.9 -3.1,172.5 106.0,155.3 46.1,87.9 151.0,115.0 132.6,30.5 207.2,88.4" fill="#F2263F" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:66px;color:#fff">FORM BHAR DIYA!</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s05-pulse",{x:0,y:0},0);
+      tl.fromTo("#s05-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s05-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s05-p",{opacity:0,x:-300},{opacity:1,x:0,duration:.45,ease:"expo.out"},0.1);
+tl.fromTo("#s05-z",{opacity:0,scale:.3,rotation:-15},{opacity:1,scale:1,rotation:-3,duration:0.32,ease:"back.out(2.6)"},0.7);
+tl.fromTo("#s05-ph",{opacity:0,y:140},{opacity:1,y:0,duration:0.4,ease:"expo.out"},0.2);
+tl.fromTo("#s05-feed",{y:0},{y:-1600,duration:4.6,ease:"none"},0.2);
+tl.fromTo("#s05-sc",{opacity:0,scale:.3,rotation:-18},{opacity:1,scale:1,rotation:-6,duration:0.32,ease:"back.out(2.6)"},2.7);
+tl.fromTo("#s05-h2",{opacity:0,scale:2,rotation:-6},{opacity:1,scale:1,rotation:-3,duration:0.22,ease:"power4.in"},2.7);
+tl.fromTo("#s05-b",{opacity:0,scale:2.4,rotation:12},{opacity:1,scale:1,rotation:6,duration:0.22,ease:"power4.in"},3.95);
+tl.to("#s05-pulse",{keyframes:[{x:-14,y:6,duration:.035},{x:12,y:-7,duration:.035},{x:-8,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},4.15);
+
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},1.205);
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},3.235);
+      tl.set({}, {}, 4.799);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,43 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s03-pulse">
+    
+<div class="ch"><div class="ch1">Sasti leads</div><div class="ch2">ke peeche!</div></div>
+<div id="s03-sp" style="position:absolute;left:0;top:560px;width:1080px;height:760px;background:repeating-linear-gradient(0deg,transparent 0 46px,rgba(10,10,15,.14) 46px 52px)"></div>
+<div id="s03-run" style="position:absolute;left:80px;top:760px"><svg viewBox="0 0 200 300" width="330" height="495"><g stroke="#0A0A0F" stroke-width="8" stroke-linejoin="round"><path d="M20 300 v-70 q0 -60 80 -60 q80 0 80 60 v70 z" fill="#FFD400"/><path d="M100 172 l-14 22 14 70 14 -70 z" fill="#3D5CFF"/><circle cx="100" cy="100" r="62" fill="#F4C9A0"/><path d="M40 92 q10 -64 70 -58 q50 6 50 58 q-30 -26 -66 -20 q-30 4 -54 20z" fill="#0A0A0F"/><circle cx="80" cy="108" r="7" fill="#0A0A0F" stroke="none"/><circle cx="120" cy="108" r="7" fill="#0A0A0F" stroke="none"/><path d="M80 134 q20 16 40 0" fill="none"/></g></svg></div>
+<div id="s03-tag" style="position:absolute;left:600px;top:640px;width:380px;height:220px">
+  <svg viewBox="0 0 380 220" width="380" height="220" style="overflow:visible"><g stroke="#0A0A0F" stroke-width="10" stroke-linejoin="round">
+  <path d="M70 20 H360 V200 H70 L10 110 Z" fill="#0A0A0F" transform="translate(12 12)"/><path d="M70 20 H360 V200 H70 L10 110 Z" fill="#fff"/><circle cx="70" cy="110" r="16" fill="#FFD400"/></g>
+  <text x="225" y="104" font-family="Bangers" font-size="74" text-anchor="middle" fill="#F2263F">₹49</text><text x="225" y="168" font-family="Bangers" font-size="44" text-anchor="middle" fill="#0A0A0F">/ LEAD</text></svg></div>
+<div id="s03-ad" class="nbox" style="left:120px;top:690px;font-size:52px;background:#3D5CFF;color:#fff">REAL ESTATE ADS</div>
+<div id="s03-b" class="burst" style="left:560px;top:1000px;width:420px;height:344px;"><svg viewBox="0 0 420 344" width="420" height="344" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="210.0,9.0 238.6,78.0 309.0,19.0 292.7,96.3 378.7,77.6 319.2,138.4 409.5,152.4 328.5,183.7 409.2,233.3 312.6,229.4 346.0,296.4 264.3,255.8 258.1,330.3 210.0,268.8 159.0,339.8 152.0,261.5 74.0,296.4 113.9,225.8 22.1,229.8 91.5,183.7 -1.5,151.2 93.4,136.1 41.3,77.6 132.6,101.1 116.6,27.7 181.4,78.0" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="210.0,9.0 238.6,78.0 309.0,19.0 292.7,96.3 378.7,77.6 319.2,138.4 409.5,152.4 328.5,183.7 409.2,233.3 312.6,229.4 346.0,296.4 264.3,255.8 258.1,330.3 210.0,268.8 159.0,339.8 152.0,261.5 74.0,296.4 113.9,225.8 22.1,229.8 91.5,183.7 -1.5,151.2 93.4,136.1 41.3,77.6 132.6,101.1 116.6,27.7 181.4,78.0" fill="#F2263F" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:96px;color:#fff">CHEAP!</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s03-pulse",{x:0,y:0},0);
+      tl.fromTo("#s03-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s03-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s03-sp",{y:0},{y:-104,duration:.4,repeat:8,ease:"none"},0);
+tl.fromTo("#s03-run",{x:-500},{x:200,duration:3.6,ease:"power1.out"},0);
+tl.fromTo("#s03-run",{y:0},{y:-30,duration:.15,yoyo:true,repeat:23,ease:"sine.inOut"},0);
+tl.fromTo("#s03-ad",{x:-500},{x:200,duration:3.6,ease:"power1.out"},0);
+tl.fromTo("#s03-tag",{rotation:-10,y:0},{rotation:8,y:-20,duration:.3,yoyo:true,repeat:11,ease:"sine.inOut"},0);
+tl.fromTo("#s03-tag",{opacity:0},{opacity:1,duration:.2},0.3);
+tl.fromTo("#s03-b",{opacity:0,scale:2.4,rotation:-16},{opacity:1,scale:1,rotation:-8,duration:0.22,ease:"power4.in"},1.78);
+tl.to("#s03-pulse",{keyframes:[{x:-14,y:6,duration:.035},{x:12,y:-7,duration:.035},{x:-8,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},2.0);
+
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},1.555);
+      tl.set({}, {}, 3.699);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

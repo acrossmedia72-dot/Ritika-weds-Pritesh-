@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s07-pulse">
+    
+<div class="ch"><div class="ch1">Day in</div><div class="ch2">the life</div></div>
+<div id="s07-a" class="cp ht" style="left:70px;top:480px;width:940px;height:430px"><img src="assets/photos/l3.jpg" style="object-position:60% 40%"/><div class="plab" style="left:-14px;bottom:18px">SUBAH · CHAI ☕</div></div>
+<div id="s07-b" class="cp ht" style="left:70px;top:960px;width:940px;height:430px"><img src="assets/photos/t3.jpg" style="object-position:50% 75%"/><div class="plab" style="right:-14px;bottom:18px">SHAAM · KIDS PLAY</div></div>
+<div id="s07-sun" class="burst" style="left:830px;top:430px;width:200px;height:164px;"><svg viewBox="0 0 200 164" width="200" height="164" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="100.0,9.0 116.7,40.8 156.7,19.4 145.7,55.4 188.3,59.0 152.9,82.0 186.5,104.6 143.7,107.5 156.7,144.6 117.4,125.1 100.0,156.5 83.7,122.3 46.5,141.1 56.3,107.5 8.3,105.9 43.5,82.0 11.7,59.0 57.2,57.1 46.5,22.9 83.3,40.8" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="100.0,9.0 116.7,40.8 156.7,19.4 145.7,55.4 188.3,59.0 152.9,82.0 186.5,104.6 143.7,107.5 156.7,144.6 117.4,125.1 100.0,156.5 83.7,122.3 46.5,141.1 56.3,107.5 8.3,105.9 43.5,82.0 11.7,59.0 57.2,57.1 46.5,22.9 83.3,40.8" fill="#FFD400" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:60px;color:#0A0A0F">AM</span></div>
+<div id="s07-moon" class="burst" style="left:60px;top:910px;width:200px;height:164px;"><svg viewBox="0 0 200 164" width="200" height="164" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="100.0,9.0 116.7,40.8 156.7,19.4 145.7,55.4 188.3,59.0 152.9,82.0 186.5,104.6 143.7,107.5 156.7,144.6 117.4,125.1 100.0,156.5 83.7,122.3 46.5,141.1 56.3,107.5 8.3,105.9 43.5,82.0 11.7,59.0 57.2,57.1 46.5,22.9 83.3,40.8" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="100.0,9.0 116.7,40.8 156.7,19.4 145.7,55.4 188.3,59.0 152.9,82.0 186.5,104.6 143.7,107.5 156.7,144.6 117.4,125.1 100.0,156.5 83.7,122.3 46.5,141.1 56.3,107.5 8.3,105.9 43.5,82.0 11.7,59.0 57.2,57.1 46.5,22.9 83.3,40.8" fill="#3D5CFF" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:60px;color:#fff">PM</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s07-pulse",{x:0,y:0},0);
+      tl.fromTo("#s07-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s07-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s07-a",{opacity:0,x:-1100},{opacity:1,x:0,duration:.4,ease:"expo.out"},1.7);
+tl.fromTo("#s07-a img",{scale:1.2},{scale:1,duration:3.6,ease:"none"},1.7);
+tl.fromTo("#s07-sun",{opacity:0,scale:.3,rotation:-4},{opacity:1,scale:1,rotation:8,duration:0.32,ease:"back.out(2.6)"},2.2);
+tl.fromTo("#s07-b",{opacity:0,x:1100},{opacity:1,x:0,duration:.4,ease:"expo.out"},3.35);
+tl.fromTo("#s07-b img",{scale:1.25},{scale:1.05,duration:2,ease:"none"},3.35);
+tl.fromTo("#s07-moon",{opacity:0,scale:.3,rotation:-20},{opacity:1,scale:1,rotation:-8,duration:0.32,ease:"back.out(2.6)"},3.5);
+tl.to("#s07-pulse",{keyframes:[{x:-10,y:4,duration:.035},{x:8,y:-5,duration:.035},{x:-6,y:3,duration:.035},{x:3,y:-2,duration:.035},{x:0,y:0,duration:.04}]},3.6);
+
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},0.785);
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},2.825);
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},4.855);
+      tl.set({}, {}, 5.299);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

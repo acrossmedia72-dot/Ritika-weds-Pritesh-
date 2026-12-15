@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 800px; }
+    .drop{position:absolute;top:0;width:90px;height:110px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#3D5CFF;border:6px solid #0A0A0F;
+font-family:Bangers;font-size:60px;color:#fff;display:flex;align-items:center;justify-content:center}
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s02-pulse">
+    
+<div class="ch"><div class="ch1">Sabse bada</div><div class="ch1 red" id="s02-h2">leak!</div></div>
+<div id="s02-bk" style="position:absolute;left:220px;top:540px;width:640px;height:460px">
+  <svg viewBox="0 0 640 460" width="640" height="460" style="overflow:visible"><g stroke="#0A0A0F" stroke-width="12" stroke-linejoin="round">
+   <path d="M60 60 Q320 -20 580 60" fill="none"/>
+   <path d="M30 110 L610 110 L540 450 L100 450 Z" fill="#0A0A0F" transform="translate(14 14)"/>
+   <path d="M30 110 L610 110 L540 450 L100 450 Z" fill="#3D5CFF"/>
+   <ellipse cx="320" cy="110" rx="290" ry="34" fill="#FFD400"/></g>
+   <text x="320" y="320" font-family="Bangers" font-size="92" fill="#fff" text-anchor="middle" stroke="#0A0A0F" stroke-width="5" paint-order="stroke">AD BUDGET</text>
+   <g fill="#0A0A0F"><circle cx="210" cy="430" r="16"/><circle cx="330" cy="438" r="16"/><circle cx="440" cy="430" r="16"/></g></svg></div>
+<div id="s02-drops" style="position:absolute;left:0;top:990px;width:1080px;height:420px;overflow:hidden"><div class="drop" id="s02-d0" style="left:300px">₹</div><div class="drop" id="s02-d1" style="left:450px">₹</div><div class="drop" id="s02-d2" style="left:600px">₹</div><div class="drop" id="s02-d3" style="left:340px">₹</div><div class="drop" id="s02-d4" style="left:490px">₹</div><div class="drop" id="s02-d5" style="left:640px">₹</div></div>
+<div id="s02-b" class="burst" style="left:600px;top:380px;width:420px;height:344px;"><svg viewBox="0 0 420 344" width="420" height="344" style="position:absolute;left:0;top:0;overflow:visible"><polygon points="210.0,9.0 240.9,78.5 316.5,22.4 298.2,100.5 387.6,88.9 322.8,147.5 411.0,172.0 325.3,197.1 394.5,258.4 298.2,243.5 312.5,316.0 240.2,263.4 210.0,335.0 179.1,265.5 103.5,321.6 121.8,243.5 32.4,255.1 97.2,196.5 9.0,172.0 94.7,146.9 25.5,85.6 121.8,100.5 107.5,28.0 179.8,80.6" fill="#0A0A0F" transform="translate(10 12)"/><polygon points="210.0,9.0 240.9,78.5 316.5,22.4 298.2,100.5 387.6,88.9 322.8,147.5 411.0,172.0 325.3,197.1 394.5,258.4 298.2,243.5 312.5,316.0 240.2,263.4 210.0,335.0 179.1,265.5 103.5,321.6 121.8,243.5 32.4,255.1 97.2,196.5 9.0,172.0 94.7,146.9 25.5,85.6 121.8,100.5 107.5,28.0 179.8,80.6" fill="#FFD400" stroke="#0A0A0F" stroke-width="9" stroke-linejoin="round"/></svg><span style="font-size:96px;color:#0A0A0F">DRIP!</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#s02-pulse",{x:0,y:0},0);
+      tl.fromTo("#s02-pulse",{scale:1.14,rotation:-1.6},{scale:1,rotation:0,duration:.42,ease:"expo.out"},0);
+      tl.to("#s02-pulse",{keyframes:[{x:-12,y:5,duration:.035},{x:10,y:-6,duration:.035},{x:-7,y:4,duration:.035},{x:4,y:-2,duration:.035},{x:0,y:0,duration:.04}]},0.06);
+      
+tl.fromTo("#s02-bk",{opacity:0,y:100},{opacity:1,y:0,duration:0.4,ease:"expo.out"},0.0);
+for(let i=0;i<6;i++){ tl.fromTo("#s02-d"+i,{y:-120,opacity:1},{y:380,opacity:.2,duration:.8,ease:"power2.in",repeat:3},0.2+i*0.13); }
+tl.fromTo("#s02-b",{opacity:0,scale:.3,rotation:-2},{opacity:1,scale:1,rotation:10,duration:0.32,ease:"back.out(2.6)"},0.6);
+tl.fromTo("#s02-h2",{opacity:0,scale:2.6,rotation:-8},{opacity:1,scale:1,rotation:-4,duration:0.22,ease:"power4.in"},1.94);
+tl.to("#s02-pulse",{keyframes:[{x:-18,y:7,duration:.035},{x:15,y:-9,duration:.035},{x:-10,y:5,duration:.035},{x:5,y:-3,duration:.035},{x:0,y:0,duration:.04}]},2.16);
+tl.to("#s02-bk",{rotation:-3,duration:.08,yoyo:true,repeat:5},2.2);
+
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},0.785);
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.03,duration:.07,yoyo:true,repeat:1,ease:"power2.out"},2.815);
+      tl.set({}, {}, 3.299);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>
