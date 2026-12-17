@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .who{position:absolute;top:740px;width:260px;text-align:center} .who svg{display:block;margin:0 auto}
+.lab{font-size:28px;color:#FFD84A;margin-top:14px} .qq{font-family:Marker;font-size:130px;color:#F2F6FF}
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s04-pulse">
+    
+<div class="bh"><div class="bh1">Koi yaad</div><div class="bh2">nahi rakhta…</div></div>
+<div id="s04-a" class="who" style="left:70px"><svg viewBox="0 0 120 220" width="200" height="366"><g fill="none" stroke="#F2F6FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle class="pp" cx="60" cy="40" r="30"/><path class="pp" d="M10 210 V140 Q10 90 60 90 Q110 90 110 140 V210"/></g></svg><div class="mono lab">ARCHITECT</div></div>
+<div id="s04-b" class="who" style="left:410px"><svg viewBox="0 0 120 220" width="200" height="366"><g fill="none" stroke="#F2F6FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle class="pp" cx="60" cy="40" r="30"/><path class="pp" d="M10 210 V140 Q10 90 60 90 Q110 90 110 140 V210"/></g></svg><div class="mono lab">CONTRACTOR</div></div>
+<div id="s04-c" class="who" style="left:750px"><svg viewBox="0 0 120 220" width="200" height="366"><g fill="none" stroke="#F2F6FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle class="pp" cx="60" cy="40" r="30"/><path class="pp" d="M10 210 V140 Q10 90 60 90 Q110 90 110 140 V210"/></g></svg><div class="mono lab">HOMEOWNER</div></div>
+<div id="s04-q" style="position:absolute;left:0;width:1080px;top:560px;display:flex;justify-content:space-around;padding:0 80px">
+  <span class="qq">?</span><span class="qq">?</span><span class="qq">?</span></div>
+<div id="s04-st" class="stamp" style="left:200px;top:1180px;color:#FF5C6C;border-color:#FF5C6C;font-size:84px"><span style="display:inline-block;transform:rotate(-6deg)">BRAND FORGOTTEN</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s04-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s04-a .pp",{strokeDasharray:800,strokeDashoffset:800},{strokeDashoffset:0,duration:0.6,stagger:0.05,ease:"power2.inOut"},0.1);tl.fromTo("#s04-a .lab",{opacity:0,y:20},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.4);
+tl.fromTo("#s04-b .pp",{strokeDasharray:800,strokeDashoffset:800},{strokeDashoffset:0,duration:0.6,stagger:0.05,ease:"power2.inOut"},0.88);tl.fromTo("#s04-b .lab",{opacity:0,y:20},{opacity:1,y:0,duration:0.45,ease:"expo.out"},1.2);
+tl.fromTo("#s04-c .pp",{strokeDasharray:800,strokeDashoffset:800},{strokeDashoffset:0,duration:0.6,stagger:0.05,ease:"power2.inOut"},1.9);tl.fromTo("#s04-c .lab",{opacity:0,y:20},{opacity:1,y:0,duration:0.45,ease:"expo.out"},2.2);
+tl.fromTo("#s04-q .qq",{opacity:0,y:30},{opacity:1,y:0,duration:.3,stagger:.12,ease:"back.out(2)"},2.7);
+tl.fromTo("#s04-st",{opacity:0,scale:2.4,rotation:-16},{opacity:1,scale:1,rotation:-6,duration:.2,ease:"power4.in"},3.56);
+
+      tl.fromTo("#s04-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.305);
+      tl.fromTo("#s04-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.345);
+      tl.set({}, {}, 4.719);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

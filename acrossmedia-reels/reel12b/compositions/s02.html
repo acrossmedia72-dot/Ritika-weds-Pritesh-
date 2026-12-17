@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s02-pulse">
+    
+<div class="bh"><div class="bh1">Life ki sabse badi khareed</div><div class="bh2">trust pehle, building baad mein</div></div>
+<div id="s02-sc" style="position:absolute;left:90px;top:640px;width:900px;height:620px">
+  <svg viewBox="0 0 900 620" width="900" height="620"><g class="ln fat"><path d="M450 40 V560"/><path d="M200 560 H700"/><path d="M110 150 H790"/>
+   <path d="M110 150 L40 330 H180 Z"/><path d="M790 150 L720 330 H860 Z"/></g></svg>
+  <div id="s02-l" style="position:absolute;left:40px;top:250px;width:140px;text-align:center"><div style="transform:translateY(-60px)"><svg viewBox="0 0 300 480" width="140" height="224"><g class="tw" fill="none" stroke="#F2F6FF" stroke-width="6" stroke-linejoin="round"><path d="M40 470 V40 H260 V470 Z"/><path d="M10 470 H290"/><path d="M70 80 h30 v34 h-30 z"/><path d="M130 80 h30 v34 h-30 z"/><path d="M190 80 h30 v34 h-30 z"/><path d="M70 140 h30 v34 h-30 z"/><path d="M130 140 h30 v34 h-30 z"/><path d="M190 140 h30 v34 h-30 z"/><path d="M70 200 h30 v34 h-30 z"/><path d="M130 200 h30 v34 h-30 z"/><path d="M190 200 h30 v34 h-30 z"/><path d="M70 260 h30 v34 h-30 z"/><path d="M130 260 h30 v34 h-30 z"/><path d="M190 260 h30 v34 h-30 z"/><path d="M70 320 h30 v34 h-30 z"/><path d="M130 320 h30 v34 h-30 z"/><path d="M190 320 h30 v34 h-30 z"/><path d="M70 380 h30 v34 h-30 z"/><path d="M130 380 h30 v34 h-30 z"/><path d="M190 380 h30 v34 h-30 z"/><path d="M130 470 v-60 h40 v60"/></g></svg></div><div class="mono" style="font-size:24px;color:#F2F6FF">BUILDING</div></div>
+  <div id="s02-r" style="position:absolute;left:720px;top:150px;width:140px;text-align:center"><div style="font-family:Anton;font-size:84px;color:#FFD84A">♥</div><div class="mono" style="font-size:24px;color:#FFD84A">BUILDER<br>TRUST</div></div>
+</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s02-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s02-sc .ln path",{strokeDasharray:900,strokeDashoffset:900},{strokeDashoffset:0,duration:0.9,stagger:0.08,ease:"power2.inOut"},0.1);
+tl.fromTo("#s02-l",{opacity:0},{opacity:1,duration:0.3},0.7);tl.fromTo("#s02-r",{opacity:0},{opacity:1,duration:0.3},0.9);
+tl.fromTo("#s02-sc svg",{rotation:0},{rotation:-8,duration:.6,ease:"back.out(2)",transformOrigin:"450px 40px"},5.48);
+tl.fromTo("#s02-l",{y:0},{y:-130,duration:.6,ease:"back.out(2)"},5.48);
+tl.fromTo("#s02-r",{y:0},{y:120,duration:.6,ease:"back.out(2)"},5.48);
+
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.655);
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.685);
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},5.715);
+      tl.set({}, {}, 6.999);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

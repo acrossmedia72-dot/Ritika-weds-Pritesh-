@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .fms{position:absolute;left:70px;width:940px;top:470px;display:flex;gap:10px}
+.fm{flex:1;border:3px solid;padding:12px 6px;text-align:center;font-family:'JetBrains Mono';font-weight:500;font-size:24px;white-space:nowrap}
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s06-pulse">
+    
+<div class="bh"><div class="bh1">Site pe</div><div class="bh2">walk-and-talk reels</div></div>
+<div class="fms" id="fms1"><div class="fm" style="background:transparent;color:#F2F6FF;border-color:#FFD84A">FOUNDER STORY</div><div class="fm" style="background:#FFD84A;color:#071E70;border-color:#FFD84A">SITE WALK</div><div class="fm" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)">BUYER Q&A</div><div class="fm" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)">TEAM BTS</div></div>
+<div id="s06-p" class="print" style="left:160px;top:620px;width:760px;height:620px;padding:14px 14px 60px"><div style="position:relative;width:100%;height:100%;overflow:hidden"><img src="assets/photos/t2.jpg" style="object-position:50% 40%"/></div><div class="mono" style="position:absolute;left:0;right:0;bottom:-2px;height:58px;line-height:58px;padding-left:18px;font-size:26px;color:#071E70">SITE WALK · TOWER B</div><div style="position:absolute;left:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(-24deg)"></div><div style="position:absolute;right:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(24deg)"></div></div>
+<div id="s06-w" style="position:absolute;left:160px;top:960px;width:760px;height:12px"><svg viewBox="0 0 760 12" width="760" height="12"><path d="M0 6 H760" stroke="#FFD84A" stroke-width="6" stroke-dasharray="18 12"/></svg></div>
+<div id="s06-m" style="position:absolute;left:160px;top:860px"><svg viewBox="0 0 120 220" width="80" height="146"><g fill="none" stroke="#FFD84A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle class="pp" cx="60" cy="40" r="30"/><path class="pp" d="M10 210 V140 Q10 90 60 90 Q110 90 110 140 V210"/></g></svg></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s06-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s06-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#fms1 .fm",{opacity:0},{opacity:1,duration:.2},0.0);
+tl.fromTo("#s06-p",{opacity:0,y:80},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.1);
+tl.fromTo("#s06-m",{x:0},{x:620,duration:1.8,ease:"none"},0.2);
+
+      tl.set({}, {}, 1.999);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

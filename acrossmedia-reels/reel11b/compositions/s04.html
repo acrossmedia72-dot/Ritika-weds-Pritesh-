@@ -1,0 +1,30 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s04-pulse">
+    
+<div class="bh"><div class="bh1 nv">Isliye hum</div><div class="bh2 rd">launch se pehle shuru karte hain</div></div>
+<div id="s04-n" style="position:absolute;left:0;width:1080px;top:520px;text-align:center;font-family:Anton;font-size:520px;line-height:1;color:#071E70">30</div>
+<div id="s04-d" style="position:absolute;left:0;width:1080px;top:1080px;text-align:center"><span class="hl" style="font-family:Marker;font-size:96px">din pehle!</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s04-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s04-n",{opacity:0,scale:2.2},{opacity:1,scale:1,duration:.3,ease:"power4.in"},1.5);
+tl.fromTo("#s04-d",{opacity:0,y:40},{opacity:1,y:0,duration:.35,ease:"back.out(2)"},1.9);
+
+      tl.fromTo("#s04-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.085);
+      tl.set({}, {}, 3.399);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

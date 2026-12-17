@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .wks{position:absolute;left:70px;width:940px;top:470px;display:flex;gap:12px}
+.wk{flex:1;border:3px solid;padding:8px 12px;font-family:'JetBrains Mono';font-weight:500;letter-spacing:.06em}
+.wk b{display:block;font-size:30px} .wk span{display:block;font-size:22px;white-space:nowrap;overflow:hidden}
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s08-pulse">
+    
+<div class="bh"><div class="bh1">Week 4</div><div class="bh2">countdown + live</div></div>
+<div class="wks" id="wks4"><div class="wk" style="background:rgba(255,216,74,.35);color:#F2F6FF;border-color:#FFD84A"><b>WK 1</b><span>LOCATION</span></div><div class="wk" style="background:rgba(255,216,74,.35);color:#F2F6FF;border-color:#FFD84A"><b>WK 2</b><span>TEASERS</span></div><div class="wk" style="background:rgba(255,216,74,.35);color:#F2F6FF;border-color:#FFD84A"><b>WK 3</b><span>EARLY BIRD</span></div><div class="wk" style="background:#FFD84A;color:#071E70;border-color:#FFD84A"><b>WK 4</b><span>LAUNCH</span></div></div>
+<div id="s08-p" class="print" style="left:120px;top:640px;width:840px;height:620px;padding:14px 14px 60px"><div style="position:relative;width:100%;height:100%;overflow:hidden"><img src="assets/photos/t4.jpg" style="object-position:50% 50%"/></div><div class="mono" style="position:absolute;left:0;right:0;bottom:-2px;height:58px;line-height:58px;padding-left:18px;font-size:26px;color:#071E70">LAUNCH EVENT · LIVE</div><div style="position:absolute;left:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(-24deg)"></div><div style="position:absolute;right:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(24deg)"></div></div>
+<div id="s08-live" style="position:absolute;left:160px;top:680px;background:#FF5C6C;color:#fff;font-family:Anton;font-size:52px;padding:4px 22px">● LIVE</div>
+<div id="s08-cd" style="position:absolute;left:0;width:1080px;top:760px;text-align:center;font-family:Anton;font-size:360px;line-height:1;color:#F2F6FF;text-shadow:0 10px 40px rgba(0,8,50,.6)">3</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s08-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s08-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#wks4 .wk",{opacity:0,y:-20},{opacity:1,y:0,duration:.25,stagger:.06},0.1);
+tl.fromTo("#s08-p",{opacity:0,y:80},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.3);
+tl.set("#s08-cd",{textContent:"3"},0);tl.set("#s08-cd",{textContent:"2"},1.9);tl.set("#s08-cd",{textContent:"1"},2.4);
+tl.fromTo("#s08-cd",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:"power4.in"},1.4);
+tl.to("#s08-cd",{opacity:0,scale:.6,duration:.2},2.9);
+tl.fromTo("#s08-live",{opacity:0},{opacity:1,duration:.1},3.0);
+tl.to("#s08-live",{opacity:.4,duration:.3,yoyo:true,repeat:3,ease:"steps(1)"},3.2);
+
+      tl.fromTo("#s08-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.435);
+      tl.set({}, {}, 4.099);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

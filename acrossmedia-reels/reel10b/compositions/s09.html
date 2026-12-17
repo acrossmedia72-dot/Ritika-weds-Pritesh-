@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s09-pulse">
+    
+<div class="bh"><div class="bh1" style="font-size:112px">Ceramic ya stone?</div><div class="bh2">comparison carousels</div></div>
+<div id="s09-a" class="sheet" style="left:70px;top:540px;width:440px;height:560px"><div class="mono" style="position:absolute;left:0;right:0;top:0;height:64px;line-height:62px;padding-left:24px;font-size:26px;color:#071E70;border-bottom:3px solid #071E70">SLIDE 1 / 5</div><div style="position:absolute;left:110px;top:120px"><svg viewBox="0 0 180 180" width="220" height="220"><path class="ln n fat" d="M20 70 H160 Q160 140 90 140 Q20 140 20 70 Z"/><path class="ln n fat" d="M90 70 V40 H120"/><path class="ln n" d="M90 140 V170"/></svg></div><div style="position:absolute;left:0;right:0;bottom:40px;text-align:center;font-family:Anton;font-size:64px;color:#071E70">CERAMIC</div></div>
+<div id="s09-b" class="sheet" style="left:570px;top:540px;width:440px;height:560px"><div class="mono" style="position:absolute;left:0;right:0;top:0;height:64px;line-height:62px;padding-left:24px;font-size:26px;color:#071E70;border-bottom:3px solid #071E70">SLIDE 2 / 5</div><div style="position:absolute;left:110px;top:120px"><svg viewBox="0 0 180 180" width="220" height="220"><path class="ln n fat" d="M20 70 H160 Q160 140 90 140 Q20 140 20 70 Z"/><path class="ln n fat" d="M90 70 V40 H120"/><path class="ln n" d="M90 140 V170"/></svg></div><div style="position:absolute;left:0;right:0;bottom:40px;text-align:center;font-family:Anton;font-size:64px;color:#071E70">STONE</div></div>
+<div id="s09-vs" style="position:absolute;left:460px;top:740px;width:160px;height:160px;border-radius:50%;background:#FFD84A;font-family:Anton;font-size:72px;color:#071E70;text-align:center;line-height:160px">VS</div>
+<div id="s09-dots" style="position:absolute;left:0;width:1080px;top:1150px;display:flex;justify-content:center;gap:16px"><span style="width:22px;height:22px;border-radius:50%;background:#FFD84A;border:3px solid #FFD84A"></span><span style="width:22px;height:22px;border-radius:50%;background:transparent;border:3px solid #FFD84A"></span><span style="width:22px;height:22px;border-radius:50%;background:transparent;border:3px solid #FFD84A"></span><span style="width:22px;height:22px;border-radius:50%;background:transparent;border:3px solid #FFD84A"></span><span style="width:22px;height:22px;border-radius:50%;background:transparent;border:3px solid #FFD84A"></span><span class="mono" style="font-size:28px;color:#FFD84A;margin-left:18px">SWIPE →</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s09-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s09-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s09-a",{opacity:0,y:80},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.05);tl.fromTo("#s09-b",{opacity:0,y:80},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.82);
+tl.fromTo("#s09-vs",{opacity:0,scale:.4,rotation:-8},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.2)"},1.2);
+tl.fromTo("#s09-dots",{opacity:0},{opacity:1,duration:0.3},2.7);
+tl.to("#s09-a, #s09-b",{x:-30,duration:.25,yoyo:true,repeat:1,ease:"sine.inOut"},2.9);
+
+      tl.fromTo("#s09-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.435);
+      tl.set({}, {}, 3.649);
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>

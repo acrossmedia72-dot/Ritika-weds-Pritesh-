@@ -1,0 +1,32 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s11-pulse">
+    
+<div class="bh"><div class="bh1 nv">Catalogue nahi…</div><div class="bh2 rd" id="s11-h2">inspiration board!</div></div>
+<div id="s11-cat" class="sheet" style="left:200px;top:600px;width:680px;height:600px"><div class="mono" style="position:absolute;left:0;right:0;top:0;height:64px;line-height:62px;padding-left:24px;font-size:26px;color:#071E70;border-bottom:3px solid #071E70">OLD PAGE</div><div style="position:absolute;left:60px;top:120px;font-family:Anton;font-size:96px;color:#071E70">CATALOGUE</div><div class="mono" style="position:absolute;left:64px;top:250px;font-size:28px;color:#071E70">PG 01 · SKU 101-180</div></div>
+<svg id="s11-x" viewBox="0 0 680 600" width="680" height="600" style="position:absolute;left:200px;top:600px"><path class="ln r fat" d="M40 40 L640 560 M640 40 L40 560" style="stroke-width:16"/></svg>
+<div id="s11-p0" class="print" style="left:60px;top:560px;width:440px;height:360px;padding:14px 14px 14px"><div style="position:relative;width:100%;height:100%;overflow:hidden"><img src="assets/photos/l3.jpg" style="object-position:60% 40%"/></div><div style="position:absolute;left:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(-24deg)"></div><div style="position:absolute;right:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(24deg)"></div></div><div id="s11-p1" class="print" style="left:560px;top:520px;width:420px;height:380px;padding:14px 14px 14px"><div style="position:relative;width:100%;height:100%;overflow:hidden"><img src="assets/photos/l2.jpg" style="object-position:50% 40%"/></div><div style="position:absolute;left:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(-24deg)"></div><div style="position:absolute;right:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(24deg)"></div></div><div id="s11-p2" class="print" style="left:120px;top:960px;width:380px;height:330px;padding:14px 14px 14px"><div style="position:relative;width:100%;height:100%;overflow:hidden"><img src="assets/photos/l1.jpg" style="object-position:50% 30%"/></div><div style="position:absolute;left:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(-24deg)"></div><div style="position:absolute;right:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(24deg)"></div></div><div id="s11-p3" class="print" style="left:560px;top:940px;width:420px;height:340px;padding:14px 14px 14px"><div style="position:relative;width:100%;height:100%;overflow:hidden"><img src="assets/photos/t1.jpg" style="object-position:50% 40%"/></div><div style="position:absolute;left:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(-24deg)"></div><div style="position:absolute;right:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(24deg)"></div></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s11-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s11-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s11-cat",{opacity:0,y:60},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.05);
+tl.fromTo("#s11-x .ln",{strokeDasharray:900,strokeDashoffset:900},{strokeDashoffset:0,duration:0.4,stagger:0.12,ease:"power2.inOut"},1.65);
+tl.to("#s11-cat, #s11-x",{opacity:0,scale:.9,duration:.3},2.4);
+tl.fromTo("#s11-p0",{opacity:0,y:-300,rotation:-16},{opacity:1,y:0,rotation:-4,duration:.4,ease:"back.out(1.4)"},2.60);tl.fromTo("#s11-p1",{opacity:0,y:-300,rotation:12},{opacity:1,y:0,rotation:3,duration:.4,ease:"back.out(1.4)"},2.75);tl.fromTo("#s11-p2",{opacity:0,y:-300,rotation:12},{opacity:1,y:0,rotation:3,duration:.4,ease:"back.out(1.4)"},2.90);tl.fromTo("#s11-p3",{opacity:0,y:-300,rotation:-12},{opacity:1,y:0,rotation:-3,duration:.4,ease:"back.out(1.4)"},3.05);
+      tl.fromTo("#s11-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.515);
+      tl.set({}, {}, 4.549);
+      window.__timelines["s11"] = tl;
+    })();
+  </script>
+</template>

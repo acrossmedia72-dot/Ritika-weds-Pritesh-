@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s01-pulse">
+    
+<div class="bh"><div class="bh1">Bathroom pe <span class="hl">laakhon</span></div><div class="bh2" id="s01-h2">par page itna boring?</div></div>
+<div id="s01-d" style="position:absolute;left:140px;top:560px"><svg viewBox="0 0 800 640" width="800" height="640" style="overflow:visible">
+ <path class="ln" d="M20 620 H780"/><path class="ln th" d="M20 20 V620 M780 20 V620"/>
+ <path class="ln th" d="M40 80 H420 M40 140 H420 M40 200 H420 M40 260 H420 M40 320 H420 M120 20 V380 M220 20 V380 M320 20 V380"/>
+ <path class="ln fat" d="M40 420 H460 V470 Q460 600 330 600 H170 Q40 600 40 470 Z"/>
+ <path class="ln" d="M110 600 V620 M390 600 V620"/>
+ <path class="ln" d="M380 420 V120 Q380 70 330 70 H290"/><path class="ln fat" d="M250 60 H330 M290 60 V80"/>
+ <path class="ln y th" d="M260 100 L250 140 M290 100 L290 150 M320 100 L330 140"/>
+ <path class="ln fat" d="M560 360 H740 Q740 430 650 430 Q560 430 560 360 Z"/><path class="ln" d="M650 430 V620 M620 620 H680"/>
+ <path class="ln" d="M650 360 V320 H690"/><ellipse class="ln" cx="650" cy="180" rx="80" ry="110"/>
+</svg></div>
+<div id="s01-dw" class="dim" style="left:140px;top:1220px;width:800px;height:60px"><div class="dl-l" style="position:absolute;left:0;top:28px;width:100%;height:3px;background:#F2F6FF;transform-origin:0 50%"></div><div style="position:absolute;left:0;top:10px;width:3px;height:40px;background:#F2F6FF"></div><div class="dl-e" style="position:absolute;right:0;top:10px;width:3px;height:40px;background:#F2F6FF"></div><div class="dl-t mono" style="position:absolute;left:0;right:0;top:-12px;text-align:center"><span style="font-size:28px;color:#F2F6FF;background:#0B2C9E;padding:2px 10px">2400 MM</span></div></div>
+<div id="s01-dh" class="dim" style="left:960px;top:560px;width:60px;height:640px"><div class="dl-l" style="position:absolute;left:28px;top:0;width:3px;height:100%;background:#F2F6FF;transform-origin:50% 0"></div><div style="position:absolute;left:10px;top:0;width:40px;height:3px;background:#F2F6FF"></div><div class="dl-e" style="position:absolute;left:10px;bottom:0;width:40px;height:3px;background:#F2F6FF"></div><div class="dl-t mono" style="position:absolute;left:44px;top:50%;margin-top:-20px;font-size:28px;color:#F2F6FF;background:#0B2C9E;padding:2px 8px;white-space:nowrap">3000 MM</div></div>
+<div id="s01-st" class="stamp" style="left:330px;top:820px;color:#FF5C6C;border-color:#FF5C6C;font-size:130px"><span style="display:inline-block;transform:rotate(-10deg)">BORING</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s01-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s01-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s01-d .ln",{strokeDasharray:3000,strokeDashoffset:3000},{strokeDashoffset:0,duration:1.4,stagger:0.05,ease:"power2.inOut"},0.2);
+tl.fromTo("#s01-dw .dl-l",{scaleX:0},{scaleX:1,duration:0.5,ease:"power3.inOut"},1.2);tl.fromTo("#s01-dw .dl-e",{opacity:0},{opacity:1,duration:.05},1.65);tl.fromTo("#s01-dw .dl-t",{opacity:0,y:10},{opacity:1,y:0,duration:.25,ease:"back.out(2)"},1.50);tl.fromTo("#s01-dh .dl-l",{scaleY:0},{scaleY:1,duration:0.5,ease:"power3.inOut"},1.4);tl.fromTo("#s01-dh .dl-e",{opacity:0},{opacity:1,duration:.05},1.85);tl.fromTo("#s01-dh .dl-t",{opacity:0,y:10},{opacity:1,y:0,duration:.25,ease:"back.out(2)"},1.70);
+tl.fromTo("#s01-h2",{opacity:0,x:-40},{opacity:1,x:0,duration:.4,ease:"expo.out"},2.76);
+tl.fromTo("#s01-st",{opacity:0,scale:2.4,rotation:-20},{opacity:1,scale:1,rotation:-10,duration:.2,ease:"power4.in"},5.28);
+tl.to("#s01-d",{opacity:.35,duration:.3},5.3);
+
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.545);
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},4.585);
+      tl.set({}, {}, 6.599);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

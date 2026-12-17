@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s05-pulse">
+    
+<div class="bh"><div class="bh1 nv">Ab socho…</div><div class="bh2 rd">agar AcrossMedia handle kare?</div></div>
+<div id="s05-c" style="position:absolute;left:290px;top:560px;width:500px;height:500px;border-radius:50%;border:6px solid #071E70;display:flex;align-items:center;justify-content:center;background:#fff">
+  <svg viewBox="0 0 400 400" width="380" height="380"><path d="M200 70 L120 330 M200 70 L280 330" stroke="#071E70" stroke-width="30" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#1A45D0" stroke-width="24"/></svg></div>
+<svg id="s05-ring" viewBox="0 0 640 640" width="640" height="640" style="position:absolute;left:220px;top:490px"><circle cx="320" cy="320" r="310" fill="none" stroke="#071E70" stroke-width="3" stroke-dasharray="14 12"/></svg>
+<div id="s05-tag" class="mono" style="position:absolute;left:0;width:1080px;top:1170px;text-align:center;font-size:40px;color:#071E70">@YOURBATHBRAND × ACROSSMEDIA</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s05-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s05-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s05-c",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.5,ease:"back.out(1.8)"},0.9);
+tl.fromTo("#s05-ring",{rotation:0,opacity:0},{rotation:120,opacity:1,duration:3.6,ease:"none"},0.1);
+tl.fromTo("#s05-tag",{opacity:0,y:30},{opacity:1,y:0,duration:0.45,ease:"expo.out"},2.6);
+
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.655);
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.685);
+      tl.set({}, {}, 3.699);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

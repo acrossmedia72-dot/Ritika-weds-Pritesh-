@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .fms{position:absolute;left:70px;width:940px;top:470px;display:flex;gap:10px}
+.fm{flex:1;border:3px solid;padding:12px 6px;text-align:center;font-family:'JetBrains Mono';font-weight:500;font-size:24px;white-space:nowrap} .qa{position:absolute;font-family:Anton;font-size:50px;padding:18px 28px;border-radius:28px;max-width:640px}
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s07-pulse">
+    
+<div class="bh"><div class="bh1">Buyer Q&amp;A</div><div class="bh2">seedhe jawaab</div></div>
+<div class="fms" id="fms2"><div class="fm" style="background:transparent;color:#F2F6FF;border-color:#FFD84A">FOUNDER STORY</div><div class="fm" style="background:transparent;color:#F2F6FF;border-color:#FFD84A">SITE WALK</div><div class="fm" style="background:#FFD84A;color:#071E70;border-color:#FFD84A">BUYER Q&A</div><div class="fm" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)">TEAM BTS</div></div>
+<div class="qa" id="s07-q1" style="left:90px;top:620px;background:#F2F6FF;color:#071E70">Possession kab milega?</div>
+<div class="qa" id="s07-a1" style="left:300px;top:780px;background:#FFD84A;color:#071E70">Date RERA pe hai — check karo ✓</div>
+<div class="qa" id="s07-q2" style="left:90px;top:960px;background:#F2F6FF;color:#071E70">Hidden charges?</div>
+<div class="qa" id="s07-a2" style="left:420px;top:1120px;background:#FFD84A;color:#071E70">Zero. Full sheet yahan ✓</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s07-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#fms2 .fm",{opacity:0},{opacity:1,duration:.2},0.0);
+tl.fromTo("#s07-q1, #s07-a1, #s07-q2, #s07-a2",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.3,stagger:.45,ease:"back.out(2.4)"},0.15);
+
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.025);
+      tl.set({}, {}, 2.499);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

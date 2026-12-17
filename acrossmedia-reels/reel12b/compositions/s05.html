@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .fms{position:absolute;left:70px;width:940px;top:470px;display:flex;gap:10px}
+.fm{flex:1;border:3px solid;padding:12px 6px;text-align:center;font-family:'JetBrains Mono';font-weight:500;font-size:24px;white-space:nowrap}
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s05-pulse">
+    
+<div class="bh"><div class="bh1">Founder ki story</div><div class="bh2">kaise shuru hua</div></div>
+<div class="fms" id="fms0"><div class="fm" style="background:#FFD84A;color:#071E70;border-color:#FFD84A">FOUNDER STORY</div><div class="fm" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)">SITE WALK</div><div class="fm" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)">BUYER Q&A</div><div class="fm" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)">TEAM BTS</div></div>
+<div id="s05-p" class="print" style="left:160px;top:620px;width:760px;height:620px;padding:14px 14px 60px"><div style="position:relative;width:100%;height:100%;overflow:hidden"><img src="assets/photos/l1.jpg" style="object-position:50% 25%"/></div><div class="mono" style="position:absolute;left:0;right:0;bottom:-2px;height:58px;line-height:58px;padding-left:18px;font-size:26px;color:#071E70">EP. 01 · THE BEGINNING</div><div style="position:absolute;left:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(-24deg)"></div><div style="position:absolute;right:-26px;top:-16px;width:120px;height:40px;background:rgba(255,236,170,.75);transform:rotate(24deg)"></div></div>
+<div id="s05-n" class="note" style="left:600px;top:1250px;font-size:60px;color:#FFD84A"><svg width="90" height="40" style="position:absolute;left:-96px;top:18px;overflow:visible"><path d="M0 30 Q40 30 86 10" stroke="#FF5C6C" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="0" cy="30" r="9" fill="#FF5C6C"/></svg><span style="display:inline-block;transform:rotate(-4deg)">real story</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s05-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s05-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#fms0 .fm",{opacity:0,y:-20},{opacity:1,y:0,duration:.25,stagger:.06},0.05);
+tl.fromTo("#s05-p",{opacity:0,y:80},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.2);
+tl.fromTo("#s05-n",{opacity:0},{opacity:1,duration:0.3},1.6);
+
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.825);
+      tl.set({}, {}, 2.899);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

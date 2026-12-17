@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .tl{position:absolute;width:200px;height:164px;border:3px solid #071E70}
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s01-pulse">
+    
+<div class="bh"><div class="bh1">Launch aa raha…</div><div class="bh2">page pe sirf "Coming Soon"?</div></div>
+<div id="s01-ph" class="sheet" style="left:190px;top:540px;width:700px;height:800px"><div class="mono" style="position:absolute;left:0;right:0;top:0;height:64px;line-height:62px;padding-left:24px;font-size:26px;color:#071E70;border-bottom:3px solid #071E70">INSTAGRAM · PROFILE</div>
+  <div style="position:absolute;left:36px;top:90px;width:120px;height:120px;border-radius:50%;border:4px solid #071E70"></div>
+  <div style="position:absolute;left:184px;top:104px;font-family:Anton;font-size:50px;color:#071E70">@YOURPROJECT</div>
+  <div class="mono" style="position:absolute;left:186px;top:170px;font-size:28px;color:#3c4a86">1 POST · 38 FOLLOWERS</div>
+  <div class="tl" id="s01-t0" style="left:36px;top:250px;background:#FFD84A"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Anton;font-size:46px;line-height:1;color:#071E70">COMING<br>SOON</div></div><div class="tl" id="s01-t1" style="left:248px;top:250px;background:rgba(7,30,112,.08)"></div><div class="tl" id="s01-t2" style="left:460px;top:250px;background:rgba(7,30,112,.08)"></div><div class="tl" id="s01-t3" style="left:36px;top:426px;background:rgba(7,30,112,.08)"></div><div class="tl" id="s01-t4" style="left:248px;top:426px;background:rgba(7,30,112,.08)"></div><div class="tl" id="s01-t5" style="left:460px;top:426px;background:rgba(7,30,112,.08)"></div><div class="tl" id="s01-t6" style="left:36px;top:602px;background:rgba(7,30,112,.08)"></div><div class="tl" id="s01-t7" style="left:248px;top:602px;background:rgba(7,30,112,.08)"></div><div class="tl" id="s01-t8" style="left:460px;top:602px;background:rgba(7,30,112,.08)"></div></div>
+<div id="s01-n" class="note" style="left:620px;top:1240px;font-size:60px;color:#FFD84A"><svg width="90" height="40" style="position:absolute;left:-96px;top:18px;overflow:visible"><path d="M0 30 Q40 30 86 10" stroke="#FF5C6C" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="0" cy="30" r="9" fill="#FF5C6C"/></svg><span style="display:inline-block;transform:rotate(-4deg)">that's it?!</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s01-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s01-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s01-ph",{opacity:0,y:100},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.1);
+tl.fromTo("#s01-t0",{opacity:0,scale:.5},{opacity:1,scale:1,duration:.3,ease:"back.out(2.4)"},3.95);
+tl.fromTo("#s01-n",{opacity:0},{opacity:1,duration:0.3},4.5);
+
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.545);
+      tl.fromTo("#s01-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},4.585);
+      tl.set({}, {}, 5.379);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

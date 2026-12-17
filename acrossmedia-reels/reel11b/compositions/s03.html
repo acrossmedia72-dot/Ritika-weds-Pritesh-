@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s03-pulse">
+    
+<div class="bh"><div class="bh1">Launch day pe</div><div class="bh2">marketing shuru? late!</div></div>
+<div id="s03-tl" style="position:absolute;left:90px;top:640px;width:900px;height:200px">
+  <div class="tll" style="position:absolute;left:0;right:0;top:90px;height:4px;background:#F2F6FF;transform-origin:0 50%"></div>
+  <div class="mono tk" style="position:absolute;left:-40px;top:110px;width:80px;text-align:center;font-size:26px;color:#F2F6FF">D-30</div><div style="position:absolute;left:-2px;top:76px;width:4px;height:32px;background:#F2F6FF"></div><div class="mono tk" style="position:absolute;left:185px;top:110px;width:80px;text-align:center;font-size:26px;color:#F2F6FF">D-20</div><div style="position:absolute;left:223px;top:76px;width:4px;height:32px;background:#F2F6FF"></div><div class="mono tk" style="position:absolute;left:410px;top:110px;width:80px;text-align:center;font-size:26px;color:#F2F6FF">D-10</div><div style="position:absolute;left:448px;top:76px;width:4px;height:32px;background:#F2F6FF"></div><div class="mono tk" style="position:absolute;left:635px;top:110px;width:80px;text-align:center;font-size:26px;color:#F2F6FF">D-5</div><div style="position:absolute;left:673px;top:76px;width:4px;height:32px;background:#F2F6FF"></div><div class="mono tk" style="position:absolute;left:860px;top:110px;width:80px;text-align:center;font-size:26px;color:#F2F6FF">D-0</div><div style="position:absolute;left:898px;top:76px;width:4px;height:32px;background:#F2F6FF"></div>
+  <div id="s03-mk" style="position:absolute;left:840px;top:-10px;width:120px;text-align:center"><div style="width:30px;height:30px;margin:0 auto;border-radius:50%;background:#FF5C6C"></div>
+   <div class="mono" style="font-size:24px;color:#FF5C6C;margin-top:4px;white-space:nowrap;margin-left:-160px">MARKETING STARTS ▸</div></div>
+</div>
+<div id="s03-b" style="position:absolute;left:160px;top:900px"><svg viewBox="0 0 120 220" width="130" height="237"><g fill="none" stroke="#FFD84A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle class="pp" cx="60" cy="40" r="30"/><path class="pp" d="M10 210 V140 Q10 90 60 90 Q110 90 110 140 V210"/></g></svg></div>
+<div id="s03-o" class="sheet" style="left:520px;top:920px;width:480px;height:330px"><div class="mono" style="position:absolute;left:0;right:0;top:0;height:64px;line-height:62px;padding-left:24px;font-size:26px;color:#071E70;border-bottom:3px solid #071E70">COMPETITOR</div><div style="position:absolute;left:30px;top:84px;font-family:Anton;font-size:56px;color:#071E70">OTHER PROJECT</div><div class="mono" style="position:absolute;left:32px;top:166px;font-size:28px;color:#071E70">EOI FORM · ₹1,00,000</div><div id="s03-ok" class="mono" style="position:absolute;left:32px;top:226px;font-size:34px;color:#1a8a4a">✓ SUBMITTED</div></div>
+<div id="s03-st" class="stamp" style="left:130px;top:1275px;color:#FF5C6C;border-color:#FF5C6C;font-size:90px"><span style="display:inline-block;transform:rotate(-6deg)">TOO LATE</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s03-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s03-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s03-tl .tll",{scaleX:0},{scaleX:1,duration:.8,ease:"power3.inOut"},0.1);
+tl.fromTo("#s03-tl .tk",{opacity:0},{opacity:1,duration:.2,stagger:.1},0.4);
+tl.fromTo("#s03-mk",{opacity:0,scale:.4,rotation:-8},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.2)"},1.74);
+tl.fromTo("#s03-b .pp",{strokeDasharray:800,strokeDashoffset:800},{strokeDashoffset:0,duration:0.5,stagger:0.05,ease:"power2.inOut"},3.3);
+tl.fromTo("#s03-o",{opacity:0,y:60},{opacity:1,y:0,duration:0.45,ease:"expo.out"},4.4);
+tl.fromTo("#s03-b",{x:0},{x:250,duration:.8,ease:"power2.inOut"},4.8);
+tl.fromTo("#s03-ok",{opacity:0,scale:2},{opacity:1,scale:1,duration:.2,ease:"power4.in"},5.34);
+tl.fromTo("#s03-st",{opacity:0,scale:2.4,rotation:-16},{opacity:1,scale:1,rotation:-6,duration:.2,ease:"power4.in"},6.2);
+
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.955);
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.985);
+      tl.fromTo("#s03-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},5.015);
+      tl.set({}, {}, 6.999);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

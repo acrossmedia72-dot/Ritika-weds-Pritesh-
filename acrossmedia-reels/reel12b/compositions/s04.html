@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s04-pulse">
+    
+<div class="bh"><div class="bh1 nv">Hum laate hain</div><div class="bh2 rd">camera pe — bina awkward</div></div>
+<div id="s04-cam" style="position:absolute;left:240px;top:560px;width:600px;height:400px">
+  <svg viewBox="0 0 600 400" width="600" height="400"><g fill="none" stroke="#071E70" stroke-width="10" stroke-linejoin="round">
+   <path d="M40 110 H420 V350 H40 Z"/><path d="M420 180 L560 110 V350 L420 280"/><circle cx="130" cy="60" r="44"/><circle cx="290" cy="60" r="44"/></g>
+   <circle id="s04-rec" cx="90" cy="160" r="18" fill="#FF5C6C"/></svg></div>
+<div id="s04-r" style="position:absolute;left:0;width:1080px;top:1040px;text-align:center"><span class="hl" style="font-family:Marker;font-size:90px">REC ● natural</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s04-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s04-cam",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.4,ease:"back.out(2)"},0.1);
+tl.fromTo("#s04-rec",{opacity:1},{opacity:.2,duration:.35,yoyo:true,repeat:7,ease:"steps(1)"},0.6);
+tl.fromTo("#s04-r",{opacity:0,y:40},{opacity:1,y:0,duration:.35,ease:"back.out(2)"},2.06);
+
+      tl.fromTo("#s04-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.985);
+      tl.set({}, {}, 3.199);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

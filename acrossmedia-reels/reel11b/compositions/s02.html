@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s02-pulse">
+    
+<div class="bh"><div class="bh1">Launch day pe</div><div class="bh2">bheed kahan se aayegi?</div></div>
+<svg id="s02-v" viewBox="0 0 900 640" width="900" height="640" style="position:absolute;left:90px;top:560px">
+  <path class="ln fat" d="M200 40 H700 V150 H200 Z"/><path class="ln" d="M240 150 V190 M660 150 V190"/>
+  <text x="450" y="112" text-anchor="middle" font-family="Anton" font-size="54" fill="#F2F6FF">GRAND LAUNCH</text><path class="ln th" d="M80 240 h50 v40 M80 240 v60"/><path class="ln th" d="M180 240 h50 v40 M180 240 v60"/><path class="ln th" d="M280 240 h50 v40 M280 240 v60"/><path class="ln th" d="M380 240 h50 v40 M380 240 v60"/><path class="ln th" d="M480 240 h50 v40 M480 240 v60"/><path class="ln th" d="M580 240 h50 v40 M580 240 v60"/><path class="ln th" d="M680 240 h50 v40 M680 240 v60"/><path class="ln th" d="M780 240 h50 v40 M780 240 v60"/><path class="ln th" d="M80 330 h50 v40 M80 330 v60"/><path class="ln th" d="M180 330 h50 v40 M180 330 v60"/><path class="ln th" d="M280 330 h50 v40 M280 330 v60"/><path class="ln th" d="M380 330 h50 v40 M380 330 v60"/><path class="ln th" d="M480 330 h50 v40 M480 330 v60"/><path class="ln th" d="M580 330 h50 v40 M580 330 v60"/><path class="ln th" d="M680 330 h50 v40 M680 330 v60"/><path class="ln th" d="M780 330 h50 v40 M780 330 v60"/><path class="ln th" d="M80 420 h50 v40 M80 420 v60"/><path class="ln th" d="M180 420 h50 v40 M180 420 v60"/><path class="ln th" d="M280 420 h50 v40 M280 420 v60"/><path class="ln th" d="M380 420 h50 v40 M380 420 v60"/><path class="ln th" d="M480 420 h50 v40 M480 420 v60"/><path class="ln th" d="M580 420 h50 v40 M580 420 v60"/><path class="ln th" d="M680 420 h50 v40 M680 420 v60"/><path class="ln th" d="M780 420 h50 v40 M780 420 v60"/><path class="ln th" d="M80 510 h50 v40 M80 510 v60"/><path class="ln th" d="M180 510 h50 v40 M180 510 v60"/><path class="ln th" d="M280 510 h50 v40 M280 510 v60"/><path class="ln th" d="M380 510 h50 v40 M380 510 v60"/><path class="ln th" d="M480 510 h50 v40 M480 510 v60"/><path class="ln th" d="M580 510 h50 v40 M580 510 v60"/><path class="ln th" d="M680 510 h50 v40 M680 510 v60"/><path class="ln th" d="M780 510 h50 v40 M780 510 v60"/></svg>
+<div id="s02-c" class="mono" style="position:absolute;left:0;width:1080px;top:1230px;text-align:center;font-size:44px;color:#FFD84A">VISITORS: 0</div>
+<div id="s02-n" class="note" style="left:640px;top:1120px;font-size:56px;color:#F2F6FF"><svg width="90" height="40" style="position:absolute;left:-96px;top:18px;overflow:visible"><path d="M0 30 Q40 30 86 10" stroke="#FF5C6C" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="0" cy="30" r="9" fill="#FF5C6C"/></svg><span style="display:inline-block;transform:rotate(-3deg)">…crickets</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s02-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s02-v .ln",{strokeDasharray:400,strokeDashoffset:400},{strokeDashoffset:0,duration:0.9,stagger:0.015,ease:"power2.inOut"},0.05);
+tl.fromTo("#s02-c",{opacity:0},{opacity:1,duration:0.3},1.0);tl.fromTo("#s02-n",{opacity:0},{opacity:1,duration:0.3},1.4);
+
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.235);
+      tl.set({}, {}, 2.319);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

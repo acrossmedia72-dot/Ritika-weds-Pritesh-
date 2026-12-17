@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s10-pulse">
+    
+<div class="bh"><div class="bh1">Launch aa raha?</div><div class="bh2">30-din plan lo!</div></div>
+<div id="s10-cm" class="sheet" style="left:80px;top:560px;width:920px;height:250px">
+  <div style="position:absolute;left:34px;top:48px;width:150px;height:150px;border-radius:50%;border:5px solid #071E70;background:#fff"></div>
+  <div class="mono" style="position:absolute;left:214px;top:46px;font-size:26px;color:#3c4a86">ADD A COMMENT…</div>
+  <div style="position:absolute;left:212px;top:92px;font-family:Anton;font-size:104px;line-height:1;color:#071E70"><span id="s10-ty" class="hl"></span><span id="s10-car">|</span></div></div>
+<div id="s10-st" class="stamp" style="left:560px;top:760px;color:#FF5C6C;border-color:#FF5C6C;font-size:66px"><span style="display:inline-block;transform:rotate(-8deg)">COMMENT LAUNCH</span></div>
+<div id="s10-f" style="position:absolute;left:120px;top:1000px;width:840px;height:330px;border:4px solid #F2F6FF;background:rgba(7,30,112,.7)">
+  <div style="position:absolute;left:36px;top:40px;width:150px;height:150px;border-radius:50%;border:4px solid #F2F6FF;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 400 400" width="118" height="118"><path d="M200 70 L120 330 M200 70 L280 330" stroke="#F2F6FF" stroke-width="30" stroke-linecap="round" fill="none"/><ellipse cx="200" cy="215" rx="170" ry="58" transform="rotate(-14 200 215)" fill="none" stroke="#FFD84A" stroke-width="22"/></svg></div>
+  <div style="position:absolute;left:220px;top:40px;font-family:Anton;font-size:76px;line-height:1;color:#F2F6FF">ACROSSMEDIA</div>
+  <div class="mono" style="position:absolute;left:222px;top:130px;font-size:26px;color:#FFD84A">REAL ESTATE MARKETING TIPS</div>
+  <div id="s10-btn" style="position:absolute;left:220px;top:196px;width:330px;height:92px;background:#FFD84A;font-family:Anton;font-size:52px;text-align:center;line-height:92px;color:#071E70">FOLLOW</div>
+</div>
+<div id="s10-cur" style="position:absolute;left:600px;top:1240px"><svg viewBox="0 0 24 24" width="100" height="100"><path d="M4 2l16 9-7 2-3 7z" fill="#fff" stroke="#071E70" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s10-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s10-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s10-cm",{opacity:0,y:80},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.15);
+tl.set("#s10-ty",{textContent:""},0);["L", "LA", "LAU", "LAUN", "LAUNC", "LAUNCH"].forEach((s,i)=>tl.set("#s10-ty",{textContent:s},2.06+i*0.08));
+tl.fromTo("#s10-car",{opacity:1},{opacity:0,duration:.3,yoyo:true,repeat:14,ease:"steps(1)"},0.3);
+tl.fromTo("#s10-st",{opacity:0,scale:2.4,rotation:-18},{opacity:1,scale:1,rotation:-8,duration:.2,ease:"power4.in"},2.46);
+tl.fromTo("#s10-f",{opacity:0,y:140},{opacity:1,y:0,duration:0.45,ease:"expo.out"},5.840000000000001);
+tl.fromTo("#s10-cur",{opacity:0,x:260,y:200},{opacity:1,x:-170,y:0,duration:.5,ease:"power3.out"},6.49);
+tl.fromTo("#s10-btn",{scale:1},{scale:.88,duration:.08,yoyo:true,repeat:1},7.040000000000001);
+tl.set("#s10-btn",{textContent:"FOLLOWING ✓",background:"#F2F6FF",fontSize:"42px"},7.140000000000001);
+
+      tl.fromTo("#s10-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.695);
+      tl.fromTo("#s10-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.735);
+      tl.fromTo("#s10-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},4.765);
+      tl.fromTo("#s10-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},6.795);
+      tl.fromTo("#s10-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},8.835);
+      tl.set({}, {}, 9.399);
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>

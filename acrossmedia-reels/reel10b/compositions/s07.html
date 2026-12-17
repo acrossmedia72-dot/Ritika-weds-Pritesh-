@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .ft{position:absolute;top:640px;width:250px} #s07-lid{transform-origin:40px 160px}
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s07-pulse">
+    
+<div class="bh"><div class="bh1">Satisfying reels</div><div class="bh2">slow-mo, ASMR, loops</div></div>
+<div class="ft" id="s07-f1" style="left:60px"><svg viewBox="0 0 200 240" width="250" height="300"><path class="ln fat" d="M30 40 H170"/><path class="ln" d="M100 10 V40"/><path class="drp ln y" id="s07-d0" d="M45 60 V80"/><path class="drp ln y" id="s07-d1" d="M67 60 V80"/><path class="drp ln y" id="s07-d2" d="M89 60 V80"/><path class="drp ln y" id="s07-d3" d="M111 60 V80"/><path class="drp ln y" id="s07-d4" d="M133 60 V80"/><path class="drp ln y" id="s07-d5" d="M155 60 V80"/></svg><div class="mono" style="font-size:26px;color:#FFD84A;text-align:center;margin-top:10px">RAIN SHOWER</div></div>
+<div class="ft" id="s07-f2" style="left:415px"><svg viewBox="0 0 200 240" width="250" height="300"><path class="ln fat" d="M30 170 H170 Q170 220 100 220 Q30 220 30 170 Z"/><g id="s07-lid"><path class="ln fat" d="M30 160 H170"/></g><path class="ln" d="M40 170 V140"/></svg><div class="mono" style="font-size:26px;color:#FFD84A;text-align:center;margin-top:10px">SOFT-CLOSE SEAT</div></div>
+<div class="ft" id="s07-f3" style="left:770px"><svg viewBox="0 0 200 240" width="250" height="300"><path class="ln fat" d="M20 60 H120 Q150 60 150 90 V110"/><path class="ln fat" d="M50 60 V30"/><circle class="ln y" cx="90" cy="45" r="6"/><path class="sw ln y th" d="M150 130 V140"/><path class="sw ln y th" d="M150 150 V160"/><path class="sw ln y th" d="M150 170 V180"/><path class="sw ln y th" d="M150 190 V200"/></svg><div class="mono" style="font-size:26px;color:#FFD84A;text-align:center;margin-top:10px">SENSOR TAP</div></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s07-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s07-f1",{opacity:0,scale:.4,rotation:-8},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.2)"},0.05);tl.fromTo("#s07-f2",{opacity:0,scale:.4,rotation:-8},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.2)"},1.0);tl.fromTo("#s07-f3",{opacity:0,scale:.4,rotation:-8},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.2)"},2.1);
+for(let i=0;i<6;i++){ tl.fromTo("#s07-d"+i,{y:0,opacity:1},{y:120,opacity:0,duration:.6,repeat:4,ease:"power1.in"},0.1+i*.09); }
+tl.fromTo("#s07-lid",{rotation:-80},{rotation:0,duration:1.4,ease:"power1.inOut"},1.2);
+tl.fromTo("#s07-f3 .sw",{opacity:0},{opacity:1,duration:.1,stagger:.1,repeat:2,yoyo:true},2.3);
+
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.525);
+      tl.set({}, {}, 3.149);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .tagb{position:absolute;top:24px;font-size:28px;padding:6px 16px;background:#071E70;color:#F2F6FF}
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s06-pulse">
+    
+<div class="bh"><div class="bh1">Luxury makeovers</div><div class="bh2">before → after</div></div>
+<div id="s06-box" style="position:absolute;left:100px;top:540px;width:880px;height:740px;border:4px solid #F2F6FF;overflow:hidden">
+  <div style="position:absolute;left:40px;top:40px;opacity:.75"><svg viewBox="0 0 800 640" width="800" height="640" style="overflow:visible">
+ <path class="ln" d="M20 620 H780"/><path class="ln th" d="M20 20 V620 M780 20 V620"/>
+ <path class="ln th" d="M40 80 H420 M40 140 H420 M40 200 H420 M40 260 H420 M40 320 H420 M120 20 V380 M220 20 V380 M320 20 V380"/>
+ <path class="ln fat" d="M40 420 H460 V470 Q460 600 330 600 H170 Q40 600 40 470 Z"/>
+ <path class="ln" d="M110 600 V620 M390 600 V620"/>
+ <path class="ln" d="M380 420 V120 Q380 70 330 70 H290"/><path class="ln fat" d="M250 60 H330 M290 60 V80"/>
+ <path class="ln y th" d="M260 100 L250 140 M290 100 L290 150 M320 100 L330 140"/>
+ <path class="ln fat" d="M560 360 H740 Q740 430 650 430 Q560 430 560 360 Z"/><path class="ln" d="M650 430 V620 M620 620 H680"/>
+ <path class="ln" d="M650 360 V320 H690"/><ellipse class="ln" cx="650" cy="180" rx="80" ry="110"/>
+</svg></div>
+  <div id="s06-after" style="position:absolute;inset:0"><div style="position:absolute;inset:0;background:linear-gradient(160deg,#2a1e14 0%,#6b4a2a 55%,#c89a5a 100%)"></div>
+<div style="position:absolute;left:300px;top:0;width:300px;height:360px;background:radial-gradient(ellipse at 50% 0,rgba(255,220,150,.8),transparent 70%)"></div>
+<div style="position:absolute;left:40px;top:40px"><svg viewBox="0 0 800 640" width="800" height="640" style="overflow:visible">
+ <path style="stroke:#FFD9A0" class="ln" d="M20 620 H780"/><path style="stroke:#FFD9A0" class="ln th" d="M20 20 V620 M780 20 V620"/>
+ <path style="stroke:#FFD9A0" class="ln th" d="M40 80 H420 M40 140 H420 M40 200 H420 M40 260 H420 M40 320 H420 M120 20 V380 M220 20 V380 M320 20 V380"/>
+ <path style="stroke:#FFD9A0" class="ln fat" d="M40 420 H460 V470 Q460 600 330 600 H170 Q40 600 40 470 Z"/>
+ <path style="stroke:#FFD9A0" class="ln" d="M110 600 V620 M390 600 V620"/>
+ <path style="stroke:#FFD9A0" class="ln" d="M380 420 V120 Q380 70 330 70 H290"/><path style="stroke:#FFD9A0" class="ln fat" d="M250 60 H330 M290 60 V80"/>
+ <path style="stroke:#FFD9A0" class="ln y th" d="M260 100 L250 140 M290 100 L290 150 M320 100 L330 140"/>
+ <path style="stroke:#FFD9A0" class="ln fat" d="M560 360 H740 Q740 430 650 430 Q560 430 560 360 Z"/><path style="stroke:#FFD9A0" class="ln" d="M650 430 V620 M620 620 H680"/>
+ <path style="stroke:#FFD9A0" class="ln" d="M650 360 V320 H690"/><ellipse style="stroke:#FFD9A0" class="ln" cx="650" cy="180" rx="80" ry="110"/>
+</svg></div></div>
+  <div id="s06-bar" style="position:absolute;left:0;top:0;width:8px;height:740px;background:#FFD84A;box-shadow:0 0 30px #FFD84A"></div>
+  <div class="mono tagb" style="left:24px">BEFORE</div><div class="mono tagb" id="s06-at" style="right:24px;background:#FFD84A;color:#071E70">AFTER</div>
+</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s06-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s06-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s06-box",{opacity:0,y:100},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.05);
+tl.fromTo("#s06-after",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.6,ease:"power2.inOut"},1.9);
+tl.fromTo("#s06-bar",{x:0},{x:872,duration:1.6,ease:"power2.inOut"},1.9);
+tl.fromTo("#s06-at",{opacity:0},{opacity:1,duration:0.3},3.3);
+
+      tl.fromTo("#s06-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},1.025);
+      tl.fromTo("#s06-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},3.055);
+      tl.set({}, {}, 4.599);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

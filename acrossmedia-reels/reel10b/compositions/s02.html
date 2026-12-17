@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s02-pulse">
+    
+<div class="bh"><div class="bh1">White background</div><div class="bh2">tap · shower · basin</div></div>
+<div id="s02-s" class="sheet" style="left:80px;top:520px;width:920px;height:720px"><div class="mono" style="position:absolute;left:0;right:0;top:0;height:64px;line-height:62px;padding-left:24px;font-size:26px;color:#071E70;border-bottom:3px solid #071E70">SHEET A-02 · CATALOGUE</div><div id="s02-t1" style="position:absolute;left:40px;top:110px;width:260px;height:360px;background:#fff;border:3px solid #071E70"><div style="position:absolute;left:45px;top:50px"><svg viewBox="0 0 180 180" width="170" height="170"><path class="ln n fat" d="M30 70 H110 Q140 70 140 100 V120"/><path class="ln n fat" d="M60 70 V40 M40 40 H80"/><path class="ln n" d="M140 135 V160"/></svg></div><div class="mono" style="position:absolute;left:0;right:0;bottom:20px;text-align:center;font-size:24px;color:#071E70">TAP · SKU 101</div></div><div id="s02-t2" style="position:absolute;left:330px;top:110px;width:260px;height:360px;background:#fff;border:3px solid #071E70"><div style="position:absolute;left:45px;top:50px"><svg viewBox="0 0 180 180" width="170" height="170"><path class="ln n fat" d="M30 160 V40 Q30 20 50 20 H110"/><path class="ln n fat" d="M90 20 H150 L140 40 H100 Z"/><path class="ln n th" d="M105 55 L100 80 M120 55 V85 M135 55 L140 80"/></svg></div><div class="mono" style="position:absolute;left:0;right:0;bottom:20px;text-align:center;font-size:24px;color:#071E70">SHOWER · SKU 102</div></div><div id="s02-t3" style="position:absolute;left:620px;top:110px;width:260px;height:360px;background:#fff;border:3px solid #071E70"><div style="position:absolute;left:45px;top:50px"><svg viewBox="0 0 180 180" width="170" height="170"><path class="ln n fat" d="M20 70 H160 Q160 140 90 140 Q20 140 20 70 Z"/><path class="ln n fat" d="M90 70 V40 H120"/><path class="ln n" d="M90 140 V170"/></svg></div><div class="mono" style="position:absolute;left:0;right:0;bottom:20px;text-align:center;font-size:24px;color:#071E70">BASIN · SKU 103</div></div><div class="mono" style="position:absolute;left:40px;top:520px;font-size:30px;color:#071E70">PRODUCT CATALOGUE · PAGE 01 OF 80</div><div style="position:absolute;left:40px;top:580px;width:840px;height:12px;background:rgba(7,30,112,.15)"></div><div style="position:absolute;left:40px;top:610px;width:600px;height:12px;background:rgba(7,30,112,.15)"></div></div>
+<div id="s02-n" class="note" style="left:640px;top:1250px;font-size:60px;color:#FFD84A"><svg width="90" height="40" style="position:absolute;left:-96px;top:18px;overflow:visible"><path d="M0 30 Q40 30 86 10" stroke="#FF5C6C" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="0" cy="30" r="9" fill="#FF5C6C"/></svg><span style="display:inline-block;transform:rotate(-4deg)">yawn…</span></div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s02-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#s02-s",{opacity:0,y:100},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.05);
+tl.fromTo("#s02-t1",{opacity:0,scale:.4,rotation:-8},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.2)"},1.54);tl.fromTo("#s02-t2",{opacity:0,scale:.4,rotation:-8},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.2)"},2.26);tl.fromTo("#s02-t3",{opacity:0,scale:.4,rotation:-8},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.2)"},3.22);
+tl.fromTo("#s02-n",{opacity:0},{opacity:1,duration:0.3},3.6);
+
+      tl.fromTo("#s02-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.055);
+      tl.set({}, {}, 4.199);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .wks{position:absolute;left:70px;width:940px;top:470px;display:flex;gap:12px}
+.wk{flex:1;border:3px solid;padding:8px 12px;font-family:'JetBrains Mono';font-weight:500;letter-spacing:.06em}
+.wk b{display:block;font-size:30px} .wk span{display:block;font-size:22px;white-space:nowrap;overflow:hidden}
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s05-pulse">
+    
+<div class="bh"><div class="bh1">Week 1</div><div class="bh2">location ki story</div></div>
+<div class="wks" id="wks1"><div class="wk" style="background:#FFD84A;color:#071E70;border-color:#FFD84A"><b>WK 1</b><span>LOCATION</span></div><div class="wk" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)"><b>WK 2</b><span>TEASERS</span></div><div class="wk" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)"><b>WK 3</b><span>EARLY BIRD</span></div><div class="wk" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)"><b>WK 4</b><span>LAUNCH</span></div></div>
+<div id="s05-m" style="position:absolute;left:90px;top:620px;width:900px;height:640px;border:4px solid #F2F6FF;overflow:hidden">
+  <svg viewBox="0 0 900 640" width="900" height="640"><path class="ln th" d="M0 160 H900 M0 460 H900 M280 0 V640 M620 0 V640 M0 600 L900 40"/>
+   <path id="s05-g" class="ln y fat" d="M80 560 L260 470 L420 490 L600 330 L820 120"/><path id="s05-ga" class="ln y fat" d="M770 120 H820 V170"/></svg>
+  <div style="position:absolute;left:420px;top:280px;width:60px;height:60px"><div style="position:absolute;inset:0;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#FF5C6C;border:5px solid #F2F6FF"></div></div>
+  <div class="mono" id="s05-l" style="position:absolute;left:520px;top:440px;background:#FFD84A;color:#071E70;font-size:30px;padding:8px 14px">AREA GROWTH +38%</div>
+</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s05-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s05-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#wks1 .wk",{opacity:0,y:-20},{opacity:1,y:0,duration:.25,stagger:.06},0.1);
+tl.fromTo("#s05-m",{opacity:0,y:80},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.3);
+tl.fromTo("#s05-m .th",{strokeDasharray:1400,strokeDashoffset:1400},{strokeDashoffset:0,duration:0.8,stagger:0.05,ease:"power2.inOut"},0.6);
+tl.fromTo("#s05-g, #s05-ga",{strokeDasharray:1200,strokeDashoffset:1200},{strokeDashoffset:0,duration:1.1,stagger:0.9,ease:"power2.inOut"},2.4);
+tl.fromTo("#s05-l",{opacity:0,scale:.4,rotation:-8},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.2)"},3.0);
+
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.725);
+      tl.fromTo("#s05-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.755);
+      tl.set({}, {}, 4.099);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

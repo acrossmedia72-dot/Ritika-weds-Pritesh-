@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; }
+    .pulse { position:absolute; inset:0; transform-origin:540px 860px; }
+    .wks{position:absolute;left:70px;width:940px;top:470px;display:flex;gap:12px}
+.wk{flex:1;border:3px solid;padding:8px 12px;font-family:'JetBrains Mono';font-weight:500;letter-spacing:.06em}
+.wk b{display:block;font-size:30px} .wk span{display:block;font-size:22px;white-space:nowrap;overflow:hidden} .rw{position:absolute;left:30px;right:30px;height:84px;border-bottom:2px solid rgba(7,30,112,.2);display:flex;align-items:center;gap:22px;font-family:Anton;font-size:48px;color:#071E70}
+.rw i{margin-left:auto;font-style:normal;font-family:'JetBrains Mono';font-size:26px;background:#FFD84A;padding:4px 10px} .ck{width:56px;height:56px;border-radius:50%;background:#1a8a4a;color:#fff;font-size:34px;display:flex;align-items:center;justify-content:center}
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div class="pulse" id="s07-pulse">
+    
+<div class="bh"><div class="bh1">Week 3</div><div class="bh2">early bird list</div></div>
+<div class="wks" id="wks3"><div class="wk" style="background:rgba(255,216,74,.35);color:#F2F6FF;border-color:#FFD84A"><b>WK 1</b><span>LOCATION</span></div><div class="wk" style="background:rgba(255,216,74,.35);color:#F2F6FF;border-color:#FFD84A"><b>WK 2</b><span>TEASERS</span></div><div class="wk" style="background:#FFD84A;color:#071E70;border-color:#FFD84A"><b>WK 3</b><span>EARLY BIRD</span></div><div class="wk" style="background:transparent;color:#F2F6FF;border-color:rgba(242,246,255,.5)"><b>WK 4</b><span>LAUNCH</span></div></div>
+<div id="s07-s" class="sheet" style="left:120px;top:620px;width:840px;height:650px"><div class="mono" style="position:absolute;left:0;right:0;top:0;height:64px;line-height:62px;padding-left:24px;font-size:26px;color:#071E70;border-bottom:3px solid #071E70">EARLY BIRD · BROADCAST LIST</div><div class="rw" id="s07-r0" style="top:90px"><span class="ck">✓</span>Rohit · 3BHK<i>INTERESTED</i></div><div class="rw" id="s07-r1" style="top:190px"><span class="ck">✓</span>Priya · 2BHK<i>INTERESTED</i></div><div class="rw" id="s07-r2" style="top:290px"><span class="ck">✓</span>Amit · 3BHK<i>INTERESTED</i></div><div class="rw" id="s07-r3" style="top:390px"><span class="ck">✓</span>Neha · 2BHK<i>INTERESTED</i></div><div class="rw" id="s07-r4" style="top:490px"><span class="ck">✓</span>Karan · 4BHK<i>INTERESTED</i></div></div>
+<div id="s07-c" style="position:absolute;left:0;width:1080px;top:1290px;text-align:center;font-family:Anton;font-size:72px;color:#FFD84A">POOL: <span id="s07-n">0</span> BUYERS</div>
+
+    </div>
+  </div>
+  <script>
+    (function(){
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-pulse",{y:90,scale:1.04},{y:0,scale:1,duration:.55,ease:"expo.out"},0);
+      tl.fromTo("#s07-pulse .bh1",{opacity:0,y:40},{opacity:1,y:0,duration:.4,ease:"expo.out",stagger:.08},0.05);
+      
+tl.fromTo("#wks3 .wk",{opacity:0,y:-20},{opacity:1,y:0,duration:.25,stagger:.06},0.1);
+tl.fromTo("#s07-s",{opacity:0,y:80},{opacity:1,y:0,duration:0.45,ease:"expo.out"},0.3);
+tl.fromTo("#s07-s .rw",{opacity:0,x:-60},{opacity:1,x:0,duration:.25,stagger:.35,ease:"back.out(2)"},1.2);
+tl.fromTo("#s07-c",{opacity:0},{opacity:1,duration:0.3},2.9);
+[0,40,90,150,210,248].forEach((n,i)=>tl.set("#s07-n",{textContent:n},3.0+i*.12));
+
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},0.895);
+      tl.fromTo("#s07-pulse",{scale:1},{scale:1.018,duration:.08,yoyo:true,repeat:1,ease:"power2.out"},2.925);
+      tl.set({}, {}, 4.559);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>
